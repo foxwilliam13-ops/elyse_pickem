@@ -1,0 +1,6777 @@
+{
+ "season": 2026,
+ "week": 13,
+ "season_type": "regular",
+ "title": "Week 13",
+ "generated_at": "2026-11-26T14:22:21.630965+00:00",
+ "generated_label": "Thu, Nov 26 at 8:22 AM CT",
+ "news_status": "113 of 134 teams checked, stopped early: Gemini busy or down",
+ "sp_teams": 138,
+ "games": [
+  {
+   "id": 401866470,
+   "anchor": "game-401866470",
+   "start": "2026-11-25T00:00:00+00:00",
+   "day": "Tuesday, Nov 24",
+   "time": "6:00 PM CT",
+   "kickoff": "Tue, Nov 24 · 6:00 PM CT",
+   "neutral": false,
+   "venue": "Rynearson Stadium, Ypsilanti, MI",
+   "final": "Final: Kent State 12, Eastern Michigan 17",
+   "spread": "Eastern Michigan −7",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "Game finished",
+   "flags": [
+    "Eastern Michigan: one win from bowl eligibility"
+   ],
+   "away": {
+    "name": "Kent State",
+    "rank": "",
+    "record": "3–9",
+    "ats": "ATS 4–7",
+    "sp": {
+     "overall": 132,
+     "offense": 135,
+     "defense": 121
+    },
+    "last": [
+     {
+      "result": "L 3–20",
+      "opponent": "vs Miami (OH)",
+      "opp_record": "(8–4, SP+ #85)"
+     },
+     {
+      "result": "L 28–33",
+      "opponent": "at Bowling Green",
+      "opp_record": "(3–8, SP+ #127)"
+     },
+     {
+      "result": "L 10–31",
+      "opponent": "at Sacramento State",
+      "opp_record": "(2–9, SP+ #137)"
+     },
+     {
+      "result": "W 35–20",
+      "opponent": "vs Akron",
+      "opp_record": "(2–9, SP+ #135)"
+     }
+    ],
+    "win_pct": 31,
+    "news": null
+   },
+   "home": {
+    "name": "Eastern Michigan",
+    "rank": "",
+    "record": "5–7",
+    "ats": "ATS 5–6",
+    "sp": {
+     "overall": 128,
+     "offense": 129,
+     "defense": 113
+    },
+    "last": [
+     {
+      "result": "L 27–34",
+      "opponent": "at Western Michigan",
+      "opp_record": "(8–4, SP+ #68)"
+     },
+     {
+      "result": "L 7–35",
+      "opponent": "vs Central Michigan (neutral)",
+      "opp_record": "(5–6, SP+ #113)"
+     },
+     {
+      "result": "L 20–24",
+      "opponent": "at Ohio",
+      "opp_record": "(8–3, SP+ #82)"
+     },
+     {
+      "result": "L 14–34",
+      "opponent": "vs Toledo",
+      "opp_record": "(9–2, SP+ #54)"
+     }
+    ],
+    "win_pct": 69,
+    "news": null
+   }
+  },
+  {
+   "id": 401866471,
+   "anchor": "game-401866471",
+   "start": "2026-11-25T00:00:00+00:00",
+   "day": "Tuesday, Nov 24",
+   "time": "6:00 PM CT",
+   "kickoff": "Tue, Nov 24 · 6:00 PM CT",
+   "neutral": false,
+   "venue": "Waldo Stadium, Kalamazoo, MI",
+   "final": "Final: Miami (OH) 28, Western Michigan 24",
+   "spread": "Western Michigan −4",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "Game finished",
+   "flags": [],
+   "away": {
+    "name": "Miami (OH)",
+    "rank": "",
+    "record": "8–4",
+    "ats": "ATS 6–5",
+    "sp": {
+     "overall": 85,
+     "offense": 86,
+     "defense": 77
+    },
+    "last": [
+     {
+      "result": "W 20–3",
+      "opponent": "at Kent State",
+      "opp_record": "(3–9, SP+ #132)"
+     },
+     {
+      "result": "W 34–17",
+      "opponent": "vs Ohio",
+      "opp_record": "(8–3, SP+ #82)"
+     },
+     {
+      "result": "L 31–34",
+      "opponent": "vs Buffalo",
+      "opp_record": "(8–3, SP+ #105)"
+     },
+     {
+      "result": "W 28–27",
+      "opponent": "at Central Michigan",
+      "opp_record": "(5–6, SP+ #113)"
+     }
+    ],
+    "win_pct": 36,
+    "news": null
+   },
+   "home": {
+    "name": "Western Michigan",
+    "rank": "",
+    "record": "8–4",
+    "ats": "ATS 4–7",
+    "sp": {
+     "overall": 68,
+     "offense": 83,
+     "defense": 49
+    },
+    "last": [
+     {
+      "result": "W 34–27",
+      "opponent": "vs Eastern Michigan",
+      "opp_record": "(5–7, SP+ #128)"
+     },
+     {
+      "result": "W 42–14",
+      "opponent": "at Akron",
+      "opp_record": "(2–9, SP+ #135)"
+     },
+     {
+      "result": "W 23–10",
+      "opponent": "vs Bowling Green",
+      "opp_record": "(3–8, SP+ #127)"
+     },
+     {
+      "result": "L 38–45",
+      "opponent": "at Toledo",
+      "opp_record": "(9–2, SP+ #54)"
+     }
+    ],
+    "win_pct": 64,
+    "news": null
+   }
+  },
+  {
+   "id": 401856879,
+   "anchor": "game-401856879",
+   "start": "2026-11-27T01:00:00+00:00",
+   "day": "Thursday, Nov 26",
+   "time": "7:00 PM CT",
+   "kickoff": "Thu, Nov 26 · 7:00 PM CT",
+   "neutral": false,
+   "venue": "Jones AT&T Stadium, Lubbock, TX",
+   "final": null,
+   "spread": "Texas Tech −15.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "44°F · Wind 6 mph · Rain or snow 0%",
+   "flags": [
+    "TCU: one win from bowl eligibility",
+    "TCU: short week (played Sat)",
+    "Texas Tech: ranked #11 (CFP)",
+    "Texas Tech: short week (played Sat)"
+   ],
+   "away": {
+    "name": "TCU",
+    "rank": "",
+    "record": "5–6",
+    "ats": "ATS 4–7",
+    "sp": {
+     "overall": 40,
+     "offense": 88,
+     "defense": 16
+    },
+    "last": [
+     {
+      "result": "L 17–38",
+      "opponent": "vs Utah",
+      "opp_record": "(11–0, SP+ #10)"
+     },
+     {
+      "result": "W 20–10",
+      "opponent": "vs Kansas State",
+      "opp_record": "(4–7, SP+ #52)"
+     },
+     {
+      "result": "L 28–29",
+      "opponent": "at Arizona",
+      "opp_record": "(8–3, SP+ #20)"
+     },
+     {
+      "result": "W 22–16",
+      "opponent": "vs Kansas",
+      "opp_record": "(4–7, SP+ #50)"
+     }
+    ],
+    "win_pct": 16,
+    "news": []
+   },
+   "home": {
+    "name": "Texas Tech",
+    "rank": "#11",
+    "record": "10–1",
+    "ats": "ATS 6–5",
+    "sp": {
+     "overall": 13,
+     "offense": 6,
+     "defense": 33
+    },
+    "last": [
+     {
+      "result": "W 20–10",
+      "opponent": "at Baylor",
+      "opp_record": "(6–5, SP+ #32)"
+     },
+     {
+      "result": "W 52–27",
+      "opponent": "at Oklahoma State",
+      "opp_record": "(7–4, SP+ #25)"
+     },
+     {
+      "result": "W 53–48",
+      "opponent": "vs West Virginia",
+      "opp_record": "(5–6, SP+ #81)"
+     },
+     {
+      "result": "W 34–26",
+      "opponent": "vs Arizona",
+      "opp_record": "(8–3, SP+ #20)"
+     }
+    ],
+    "win_pct": 84,
+    "news": []
+   }
+  },
+  {
+   "id": 401866472,
+   "anchor": "game-401866472",
+   "start": "2026-11-27T17:00:00+00:00",
+   "day": "Friday, Nov 27",
+   "time": "11:00 AM CT",
+   "kickoff": "Fri, Nov 27 · 11:00 AM CT",
+   "neutral": false,
+   "venue": "InfoCision Stadium, Akron, OH",
+   "final": null,
+   "spread": "Buffalo −7.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "42°F · Wind 8 mph · Rain 52%",
+   "flags": [],
+   "away": {
+    "name": "Buffalo",
+    "rank": "",
+    "record": "8–3",
+    "ats": "ATS 7–4",
+    "sp": {
+     "overall": 105,
+     "offense": 118,
+     "defense": 85
+    },
+    "last": [
+     {
+      "result": "W 40–21",
+      "opponent": "vs Central Michigan",
+      "opp_record": "(5–6, SP+ #113)"
+     },
+     {
+      "result": "W 28–7",
+      "opponent": "at Ball State",
+      "opp_record": "(3–8, SP+ #130)"
+     },
+     {
+      "result": "W 34–31",
+      "opponent": "at Miami (OH)",
+      "opp_record": "(8–4, SP+ #85)"
+     },
+     {
+      "result": "W 31–24",
+      "opponent": "vs Bowling Green",
+      "opp_record": "(3–8, SP+ #127)"
+     }
+    ],
+    "win_pct": 72,
+    "news": [
+     {
+      "text": "There is a weather forecast for the upcoming Buffalo-Akron game.",
+      "sources": [
+       {
+        "title": "Akron Football Weather: Buffalo-Akron Forecast (Nov. 27)",
+        "source": "sports.betmgm.com",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOFg1VEdGQVFuVUZZWjRtcUNDNVU1UWNWRHRaX2EwR1BlUXVJVjlzc3BvbzNKZU9vOTlIY3NoRjc0cWhOczM5MHFvVUlTUUpSc3JRTUtTMThxcDlHdUU2bjE5NkhOU2NQVnd2UFZweUJzNkxCUmJ6N1ZLbXF3NXdNNFhKX1NBNEJEMUVpSDRRY2hTbUZtbWFsM3dHWUE3NzRvcWQ2bkF3WDN1bkhiR2c?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   "home": {
+    "name": "Akron",
+    "rank": "",
+    "record": "2–9",
+    "ats": "ATS 5–6",
+    "sp": {
+     "overall": 135,
+     "offense": 132,
+     "defense": 135
+    },
+    "last": [
+     {
+      "result": "W 34–33",
+      "opponent": "at Massachusetts",
+      "opp_record": "(5–6, SP+ #109)"
+     },
+     {
+      "result": "L 14–42",
+      "opponent": "vs Western Michigan",
+      "opp_record": "(8–4, SP+ #68)"
+     },
+     {
+      "result": "L 20–28",
+      "opponent": "vs Ohio",
+      "opp_record": "(8–3, SP+ #82)"
+     },
+     {
+      "result": "L 20–35",
+      "opponent": "at Kent State",
+      "opp_record": "(3–9, SP+ #132)"
+     }
+    ],
+    "win_pct": 28,
+    "news": []
+   }
+  },
+  {
+   "id": 401858536,
+   "anchor": "game-401858536",
+   "start": "2026-11-27T17:00:00+00:00",
+   "day": "Friday, Nov 27",
+   "time": "11:00 AM CT",
+   "kickoff": "Fri, Nov 27 · 11:00 AM CT",
+   "neutral": false,
+   "venue": "Kinnick Stadium, Iowa City, IA",
+   "final": null,
+   "spread": "Iowa −4.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "36°F · Wind 11 mph · Rain or snow 0%",
+   "flags": [
+    "Nebraska: ranked #25 (CFP)",
+    "Iowa: ranked #13 (CFP)"
+   ],
+   "away": {
+    "name": "Nebraska",
+    "rank": "#25",
+    "record": "7–4",
+    "ats": "ATS 8–3",
+    "sp": {
+     "overall": 18,
+     "offense": 40,
+     "defense": 9
+    },
+    "last": [
+     {
+      "result": "W 31–28",
+      "opponent": "vs Ohio State",
+      "opp_record": "(7–4, SP+ #4)"
+     },
+     {
+      "result": "W 31–0",
+      "opponent": "at Rutgers",
+      "opp_record": "(3–8, SP+ #114)"
+     },
+     {
+      "result": "L 13–24",
+      "opponent": "at Illinois",
+      "opp_record": "(6–5, SP+ #44)"
+     },
+     {
+      "result": "L 10–17",
+      "opponent": "vs Washington",
+      "opp_record": "(7–4, SP+ #37)"
+     }
+    ],
+    "win_pct": 36,
+    "news": []
+   },
+   "home": {
+    "name": "Iowa",
+    "rank": "#13",
+    "record": "9–2",
+    "ats": "ATS 8–3",
+    "sp": {
+     "overall": 16,
+     "offense": 52,
+     "defense": 4
+    },
+    "last": [
+     {
+      "result": "W 34–17",
+      "opponent": "at Illinois",
+      "opp_record": "(6–5, SP+ #44)"
+     },
+     {
+      "result": "W 28–7",
+      "opponent": "vs Purdue",
+      "opp_record": "(3–8, SP+ #91)"
+     },
+     {
+      "result": "W 24–10",
+      "opponent": "at Northwestern",
+      "opp_record": "(6–5, SP+ #32)"
+     },
+     {
+      "result": "W 30–0",
+      "opponent": "vs Wisconsin",
+      "opp_record": "(7–4, SP+ #39)"
+     }
+    ],
+    "win_pct": 64,
+    "news": []
+   }
+  },
+  {
+   "id": 401866473,
+   "anchor": "game-401866473",
+   "start": "2026-11-27T17:00:00+00:00",
+   "day": "Friday, Nov 27",
+   "time": "11:00 AM CT",
+   "kickoff": "Fri, Nov 27 · 11:00 AM CT",
+   "neutral": false,
+   "venue": "Peden Stadium, Athens, OH",
+   "final": null,
+   "spread": "Toledo −3",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "41°F · Wind 14 mph · Rain or snow 9%",
+   "flags": [],
+   "away": {
+    "name": "Toledo",
+    "rank": "",
+    "record": "9–2",
+    "ats": "ATS 6–4–1",
+    "sp": {
+     "overall": 54,
+     "offense": 67,
+     "defense": 42
+    },
+    "last": [
+     {
+      "result": "W 19–0",
+      "opponent": "vs Bowling Green",
+      "opp_record": "(3–8, SP+ #127)"
+     },
+     {
+      "result": "W 24–0",
+      "opponent": "vs Massachusetts",
+      "opp_record": "(5–6, SP+ #109)"
+     },
+     {
+      "result": "W 20–17",
+      "opponent": "at Sacramento State",
+      "opp_record": "(2–9, SP+ #137)"
+     },
+     {
+      "result": "W 45–38",
+      "opponent": "vs Western Michigan",
+      "opp_record": "(8–4, SP+ #68)"
+     }
+    ],
+    "win_pct": 58,
+    "news": []
+   },
+   "home": {
+    "name": "Ohio",
+    "rank": "",
+    "record": "8–3",
+    "ats": "ATS 4–7",
+    "sp": {
+     "overall": 82,
+     "offense": 91,
+     "defense": 71
+    },
+    "last": [
+     {
+      "result": "W 35–28",
+      "opponent": "vs Ball State",
+      "opp_record": "(3–8, SP+ #130)"
+     },
+     {
+      "result": "L 17–34",
+      "opponent": "at Miami (OH)",
+      "opp_record": "(8–4, SP+ #85)"
+     },
+     {
+      "result": "W 28–20",
+      "opponent": "at Akron",
+      "opp_record": "(2–9, SP+ #135)"
+     },
+     {
+      "result": "W 24–20",
+      "opponent": "vs Eastern Michigan",
+      "opp_record": "(5–7, SP+ #128)"
+     }
+    ],
+    "win_pct": 42,
+    "news": []
+   }
+  },
+  {
+   "id": 401856762,
+   "anchor": "game-401856762",
+   "start": "2026-11-27T17:00:00+00:00",
+   "day": "Friday, Nov 27",
+   "time": "11:00 AM CT",
+   "kickoff": "Fri, Nov 27 · 11:00 AM CT",
+   "neutral": false,
+   "venue": "Vaught-Hemingway Stadium, Oxford, MS",
+   "final": null,
+   "spread": "Ole Miss −18.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "40°F · Wind 9 mph · Rain or snow 0%",
+   "flags": [
+    "Mississippi State: one win from bowl eligibility",
+    "Ole Miss: ranked #22 (CFP)"
+   ],
+   "away": {
+    "name": "Mississippi State",
+    "rank": "",
+    "record": "5–6",
+    "ats": "ATS 4–7",
+    "sp": {
+     "overall": 71,
+     "offense": 67,
+     "defense": 74
+    },
+    "last": [
+     {
+      "result": "W 34–16",
+      "opponent": "vs Tennessee Tech",
+      "opp_record": "(9–3)"
+     },
+     {
+      "result": "L 9–41",
+      "opponent": "vs Auburn",
+      "opp_record": "(7–4, SP+ #49)"
+     },
+     {
+      "result": "L 23–25",
+      "opponent": "vs Vanderbilt",
+      "opp_record": "(4–7, SP+ #80)"
+     },
+     {
+      "result": "L 3–31",
+      "opponent": "at Texas",
+      "opp_record": "(9–2, SP+ #8)"
+     }
+    ],
+    "win_pct": 12,
+    "news": []
+   },
+   "home": {
+    "name": "Ole Miss",
+    "rank": "#22",
+    "record": "7–4",
+    "ats": "ATS 4–7",
+    "sp": {
+     "overall": 24,
+     "offense": 18,
+     "defense": 48
+    },
+    "last": [
+     {
+      "result": "W 59–17",
+      "opponent": "vs Wofford",
+      "opp_record": "(5–7)"
+     },
+     {
+      "result": "L 17–24",
+      "opponent": "at Oklahoma",
+      "opp_record": "(7–4, SP+ #41)"
+     },
+     {
+      "result": "L 7–42",
+      "opponent": "vs Georgia",
+      "opp_record": "(10–1, SP+ #1)"
+     },
+     {
+      "result": "W 45–15",
+      "opponent": "vs Auburn",
+      "opp_record": "(7–4, SP+ #49)"
+     }
+    ],
+    "win_pct": 88,
+    "news": []
+   }
+  },
+  {
+   "id": 401862840,
+   "anchor": "game-401862840",
+   "start": "2026-11-27T17:00:00+00:00",
+   "day": "Friday, Nov 27",
+   "time": "11:00 AM CT",
+   "kickoff": "Fri, Nov 27 · 11:00 AM CT",
+   "neutral": false,
+   "venue": "Alamodome, San Antonio, TX",
+   "final": null,
+   "spread": "UTSA −1.5",
+   "line_source": "DraftKings",
+   "tossup": true,
+   "prob_source": "betting odds",
+   "weather": "Indoors (dome): weather not a factor",
+   "flags": [],
+   "away": {
+    "name": "Tulsa",
+    "rank": "",
+    "record": "7–4",
+    "ats": "ATS 7–4",
+    "sp": {
+     "overall": 64,
+     "offense": 45,
+     "defense": 75
+    },
+    "last": [
+     {
+      "result": "W 42–14",
+      "opponent": "vs Charlotte",
+      "opp_record": "(1–10, SP+ #134)"
+     },
+     {
+      "result": "W 38–21",
+      "opponent": "vs Florida Atlantic",
+      "opp_record": "(7–4, SP+ #86)"
+     },
+     {
+      "result": "W 60–10",
+      "opponent": "at Tulane",
+      "opp_record": "(6–5, SP+ #112)"
+     },
+     {
+      "result": "L 35–38",
+      "opponent": "vs Army",
+      "opp_record": "(5–5, SP+ #79)"
+     }
+    ],
+    "win_pct": 49,
+    "news": []
+   },
+   "home": {
+    "name": "UTSA",
+    "rank": "",
+    "record": "9–2",
+    "ats": "ATS 6–5",
+    "sp": {
+     "overall": 61,
+     "offense": 32,
+     "defense": 95
+    },
+    "last": [
+     {
+      "result": "W 19–17",
+      "opponent": "at UAB",
+      "opp_record": "(6–5, SP+ #95)"
+     },
+     {
+      "result": "W 35–16",
+      "opponent": "vs North Texas",
+      "opp_record": "(7–4, SP+ #67)"
+     },
+     {
+      "result": "L 29–60",
+      "opponent": "at Florida Atlantic",
+      "opp_record": "(7–4, SP+ #86)"
+     },
+     {
+      "result": "W 42–19",
+      "opponent": "at Tulane",
+      "opp_record": "(6–5, SP+ #112)"
+     }
+    ],
+    "win_pct": 51,
+    "news": [
+     {
+      "text": "Baylor targets UTSA head coach Jeff Traylor and could finalize a deal before the week ends.",
+      "sources": [
+       {
+        "title": "Baylor targets UTSA HC Jeff Traylor and could finalize deal before week’s end",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcnZyWFd6VkxReWE4b0o1S2ljWS1fSGhCVTFDbGxxbmVlOW9sYmZLMjA5NUk3NldsUzl3dV9WMGp3ZXVVZ3drU2UteUtKNWFzTVNORFBGWUdHczR4M0prOHR3d3dFSFpGSF96UjJvQy01NVJKbzZkT3NBZnVhT0xQeWl1VGJaWWlqX0dzbjluTmxyeHduMmZScw?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 401869930,
+   "anchor": "game-401869930",
+   "start": "2026-11-27T20:00:00+00:00",
+   "day": "Friday, Nov 27",
+   "time": "2:00 PM CT",
+   "kickoff": "Fri, Nov 27 · 2:00 PM CT",
+   "neutral": false,
+   "venue": "Hancock Whitney Stadium, Mobile, AL",
+   "final": null,
+   "spread": "South Alabama −3.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "55°F · Wind 8 mph · Rain or snow 0%",
+   "flags": [],
+   "away": {
+    "name": "App State",
+    "rank": "",
+    "record": "7–4",
+    "ats": "ATS 6–5",
+    "sp": {
+     "overall": 94,
+     "offense": 95,
+     "defense": 86
+    },
+    "last": [
+     {
+      "result": "W 17–16",
+      "opponent": "vs UL Monroe",
+      "opp_record": "(2–9, SP+ #133)"
+     },
+     {
+      "result": "W 20–16",
+      "opponent": "at Marshall",
+      "opp_record": "(6–5, SP+ #116)"
+     },
+     {
+      "result": "L 23–39",
+      "opponent": "vs Georgia State",
+      "opp_record": "(5–6, SP+ #104)"
+     },
+     {
+      "result": "L 3–19",
+      "opponent": "at Georgia Southern",
+      "opp_record": "(7–4, SP+ #62)"
+     }
+    ],
+    "win_pct": 40,
+    "news": []
+   },
+   "home": {
+    "name": "South Alabama",
+    "rank": "",
+    "record": "6–5",
+    "ats": "ATS 6–5",
+    "sp": {
+     "overall": 107,
+     "offense": 71,
+     "defense": 129
+    },
+    "last": [
+     {
+      "result": "W 40–35",
+      "opponent": "at Southern Miss",
+      "opp_record": "(3–8, SP+ #128)"
+     },
+     {
+      "result": "W 27–14",
+      "opponent": "vs Troy",
+      "opp_record": "(4–7, SP+ #123)"
+     },
+     {
+      "result": "L 26–28",
+      "opponent": "at Louisiana",
+      "opp_record": "(8–3, SP+ #54)"
+     },
+     {
+      "result": "L 20–35",
+      "opponent": "vs Louisiana Tech",
+      "opp_record": "(9–2, SP+ #53)"
+     }
+    ],
+    "win_pct": 60,
+    "news": []
+   }
+  },
+  {
+   "id": 401856759,
+   "anchor": "game-401856759",
+   "start": "2026-11-27T20:30:00+00:00",
+   "day": "Friday, Nov 27",
+   "time": "2:30 PM CT",
+   "kickoff": "Fri, Nov 27 · 2:30 PM CT",
+   "neutral": false,
+   "venue": "Doak Campbell Stadium, Tallahassee, FL",
+   "final": null,
+   "spread": "Florida −6.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "57°F · Wind 10 mph · Rain or snow 0%",
+   "flags": [
+    "Florida: ranked #20 (CFP)",
+    "Florida State: one win from bowl eligibility"
+   ],
+   "away": {
+    "name": "Florida",
+    "rank": "#20",
+    "record": "7–4",
+    "ats": "ATS 5–6",
+    "sp": {
+     "overall": 47,
+     "offense": 46,
+     "defense": 51
+    },
+    "last": [
+     {
+      "result": "W 34–27",
+      "opponent": "vs Vanderbilt",
+      "opp_record": "(4–7, SP+ #80)"
+     },
+     {
+      "result": "W 21–14",
+      "opponent": "at Kentucky",
+      "opp_record": "(7–4, SP+ #42)"
+     },
+     {
+      "result": "L 7–23",
+      "opponent": "vs Oklahoma",
+      "opp_record": "(7–4, SP+ #41)"
+     },
+     {
+      "result": "L 8–27",
+      "opponent": "vs Georgia (neutral)",
+      "opp_record": "(10–1, SP+ #1)"
+     }
+    ],
+    "win_pct": 68,
+    "news": []
+   },
+   "home": {
+    "name": "Florida State",
+    "rank": "",
+    "record": "5–6",
+    "ats": "ATS 5–5–1",
+    "sp": {
+     "overall": 48,
+     "offense": 36,
+     "defense": 66
+    },
+    "last": [
+     {
+      "result": "L 10–28",
+      "opponent": "vs NC State",
+      "opp_record": "(5–6, SP+ #78)"
+     },
+     {
+      "result": "W 16–10",
+      "opponent": "at Pittsburgh",
+      "opp_record": "(6–5, SP+ #38)"
+     },
+     {
+      "result": "W 31–24",
+      "opponent": "at Boston College",
+      "opp_record": "(5–6, SP+ #103)"
+     },
+     {
+      "result": "L 24–36",
+      "opponent": "vs Clemson",
+      "opp_record": "(7–4, SP+ #68)"
+     }
+    ],
+    "win_pct": 32,
+    "news": [
+     {
+      "text": "Glenn Schumann was named FSU's coach.",
+      "sources": [
+       {
+        "title": "What Glenn Schumann said after being named FSU's coach",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOVJXTy1fZkl4cHZLUFZjWVhzemlBNFF0UmtyUjc3QUxWM2hYYVZmRTZfUEd3MmVSSFFFS0xxWWluZnBQZ0Z6ODNKMEJ2dnNJdU1MRDVHd2lhS19PbXBaTUo4a1VaVjFYSUppTnlwdmhXVjRlaGZyb0ZRNm5TWmNzb04yX1NLMjlmc1VzRWpvQXRiOTNDVGZRYTZCZ1lyZw?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 401862838,
+   "anchor": "game-401862838",
+   "start": "2026-11-27T20:30:00+00:00",
+   "day": "Friday, Nov 27",
+   "time": "2:30 PM CT",
+   "kickoff": "Fri, Nov 27 · 2:30 PM CT",
+   "neutral": false,
+   "venue": "Simmons Bank Liberty Stadium, Memphis, TN",
+   "final": null,
+   "spread": "Memphis −18.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "44°F · Wind 9 mph · Rain or snow 1%",
+   "flags": [],
+   "away": {
+    "name": "Temple",
+    "rank": "",
+    "record": "2–9",
+    "ats": "ATS 5–5–1",
+    "sp": {
+     "overall": 115,
+     "offense": 97,
+     "defense": 124
+    },
+    "last": [
+     {
+      "result": "L 27–31",
+      "opponent": "vs Rice",
+      "opp_record": "(2–9, SP+ #126)"
+     },
+     {
+      "result": "L 10–36",
+      "opponent": "vs UAB",
+      "opp_record": "(6–5, SP+ #95)"
+     },
+     {
+      "result": "L 35–42",
+      "opponent": "at Navy",
+      "opp_record": "(4–6, SP+ #88)"
+     },
+     {
+      "result": "L 9–17",
+      "opponent": "at East Carolina",
+      "opp_record": "(7–4, SP+ #88)"
+     }
+    ],
+    "win_pct": 13,
+    "news": []
+   },
+   "home": {
+    "name": "Memphis",
+    "rank": "",
+    "record": "8–3",
+    "ats": "ATS 6–5",
+    "sp": {
+     "overall": 36,
+     "offense": 14,
+     "defense": 80
+    },
+    "last": [
+     {
+      "result": "L 34–38",
+      "opponent": "at Navy",
+      "opp_record": "(4–6, SP+ #88)"
+     },
+     {
+      "result": "W 52–41",
+      "opponent": "at South Florida",
+      "opp_record": "(6–5, SP+ #60)"
+     },
+     {
+      "result": "W 49–22",
+      "opponent": "vs Army",
+      "opp_record": "(5–5, SP+ #79)"
+     },
+     {
+      "result": "W 41–34",
+      "opponent": "vs East Carolina",
+      "opp_record": "(7–4, SP+ #88)"
+     }
+    ],
+    "win_pct": 87,
+    "news": [
+     {
+      "text": "Memphis coach Charles Huff publicly shut down rumors linking him to Maryland and stated he is committed to remaining with the team.",
+      "sources": [
+       {
+        "title": "Ed Scott ‘excited’ about Charles Huff’s commitment to Memphis",
+        "source": "Daily Memphian",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQemdqY1VNMDZic0Jpb3Z6bTAtSVlRR2JNLUR1U0cyVzNiY2VTNUh0aTRDVmR1dUgtb196RVNRR2NiNlYyN2lsMnA1SE5zQ2xfTXoxZml0d09rWkJOb0dzTXlEX3hQWVpmV3NlblRDcFdfM3M1V2RjYXc3bVlmZThvRFY2ZjRNVlkybzNIeEstMnMyVnZXM0IzTmk3M3FDaWpaME14M05uT0xqNkNuNzhWRnNSUF9TT01ReUlHV0RIMkZCQ2Q4WG5QT2tOa3BEZw?oc=5"
+       },
+       {
+        "title": "Memphis football coach says he’s not leaving for another job",
+        "source": "Action News 5",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWGNaMWlNOWljSVRMUmJ6Z1hudk0xdFhkOHdiSGg5Z2NBMU1vYnlicUZzd3F0ZmFJZENGSlVWNGc1WThVWERxdU42T0d3dW9ZOXdlemNndllRQUluN3RkaFptdkRINDViUGJwWUtFVzVENVJRWGRVbG9TWUVZZnNTd05NTzcxczRvblg5bW1uZS1lb2ZFRDBtRzlnUdIBrwFBVV95cUxQbWNUVHRHRFRtX3g5VTJPM1NPV0hCZGsxdE5TMEtocVlHTllieHhpMDJCZnp5SWRCaFpTNkdOTmZjdUdEejk5SG42WkZJdWhMbHJnNEZYZmpLQ0FfSkJZWUVYTmtWNUlRR0lvNlNreGl4bDFRX1ozblBHNFZNNExaSVBTSTdrbHU1enNXZ043YUplbTJ2TEtuc0h6UVlXTHZRZ2FiQ3ExeHlYeDFvTDRr?oc=5"
+       },
+       {
+        "title": "Memphis coach publicly shuts down Maryland rumors",
+        "source": "Larry Brown Sports",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQ3FrTFhWRVRjdzlVSGFXeHBwaVMzUXhrSUI5SFdRZmtSUHNJM25EQ2Zna3VGQlMwQW1hWGdIS05ONEk1LURxN1U2RWVPYnRDRUNsenBvd1pBa2NnRF9uZ21lYkxzUU1SZGFsMGdReTFOVTJDWlRoYi1mOU1OMFpZSWI1cFV6OVhiQkVtcW9zWS03RGRaUXdlOG9mVUhFaGpIWE1TVDNSdVF1bl9fS1h5bm5UX2MzZw?oc=5"
+       },
+       {
+        "title": "Charles Huff says he's committed to Memphis ahead of Black Friday game",
+        "source": "The Daily Helmsman",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcEJzT1JhUE5pby02WFo3OVM4eHhXSjlzWkJKTU4xcTNiWTJYUXdNWGh3ZEJEV2NrNEl3al81ZThETWNPT0ZJUFVIM0dHOGJfTGhRRFlSOVBOSnl4OExnbERvYXJkUEI0YkhzRDZvTjgtMGlUZjJnVnpVUElsRHVhRTFpNjUtYzI1a3M0M0d3ZXNSejV2VG01dk9UOFBKeEE5U0tjY2QwcEFvQ3c5Q05ldFRKZm9oeHc?oc=5"
+       },
+       {
+        "title": "Charles Huff ends Maryland rumors, says he'll remain Memphis football coach in 2027",
+        "source": "The Commercial Appeal",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTl9VSHhTM2l4S3hvMEpoVFZDVmRXU2cyRDRoLWZxT2Z5dmNoVUJuZzl4dDQtTzBUelFHbjBFa3dlSzRzWENKUjZ4eEotYlZlMmVyRXJCTFJPU1RuXzRvYl9VQXNramx0aG9FTXRaMlFPMmZPaHB4Wll6WC12YW5HM2NwcXhhYTZiOFB0NDdLbHN1T2xsT2pESEMzYnJnM2lMZktEeFBrNHZKTnpON3NxdExLaTI0QzY4akxnQnBNZjJ4WUcxTXBYb0FGdFl3Tmt5QUJrRw?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 401864549,
+   "anchor": "game-401864549",
+   "start": "2026-11-27T20:30:00+00:00",
+   "day": "Friday, Nov 27",
+   "time": "2:30 PM CT",
+   "kickoff": "Fri, Nov 27 · 2:30 PM CT",
+   "neutral": false,
+   "venue": "CEFCU Stadium, San Jose, CA",
+   "final": null,
+   "spread": "North Dakota State −7.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "61°F · Wind 3 mph · Rain or snow 0%",
+   "flags": [
+    "San José State: one win from bowl eligibility"
+   ],
+   "away": {
+    "name": "North Dakota State",
+    "rank": "",
+    "record": "9–2",
+    "ats": "ATS 4–7",
+    "sp": {
+     "overall": 31,
+     "offense": 81,
+     "defense": 13
+    },
+    "last": [
+     {
+      "result": "W 31–25",
+      "opponent": "vs Northern Illinois",
+      "opp_record": "(0–11, SP+ #138)"
+     },
+     {
+      "result": "W 21–13",
+      "opponent": "at Hawai'i",
+      "opp_record": "(3–8, SP+ #109)"
+     },
+     {
+      "result": "W 31–7",
+      "opponent": "vs UTEP",
+      "opp_record": "(1–10, SP+ #135)"
+     },
+     {
+      "result": "L 16–21",
+      "opponent": "at New Mexico",
+      "opp_record": "(9–2, SP+ #23)"
+     }
+    ],
+    "win_pct": 74,
+    "news": []
+   },
+   "home": {
+    "name": "San José State",
+    "rank": "",
+    "record": "5–7",
+    "ats": "ATS 6–6",
+    "sp": {
+     "overall": 118,
+     "offense": 131,
+     "defense": 67
+    },
+    "last": [
+     {
+      "result": "L 22–24",
+      "opponent": "vs UNLV",
+      "opp_record": "(7–4, SP+ #84)"
+     },
+     {
+      "result": "L 3–24",
+      "opponent": "at Air Force",
+      "opp_record": "(9–2, SP+ #65)"
+     },
+     {
+      "result": "W 30–19",
+      "opponent": "vs Northern Illinois",
+      "opp_record": "(0–11, SP+ #138)"
+     },
+     {
+      "result": "L 16–21",
+      "opponent": "vs New Mexico",
+      "opp_record": "(9–2, SP+ #23)"
+     }
+    ],
+    "win_pct": 26,
+    "news": []
+   }
+  },
+  {
+   "id": 401864546,
+   "anchor": "game-401864546",
+   "start": "2026-11-27T21:30:00+00:00",
+   "day": "Friday, Nov 27",
+   "time": "3:30 PM CT",
+   "kickoff": "Fri, Nov 27 · 3:30 PM CT",
+   "neutral": false,
+   "venue": "University Stadium (NM), Albuquerque, NM",
+   "final": null,
+   "spread": "New Mexico −6.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "62°F · Wind 8 mph · Rain or snow 0%",
+   "flags": [],
+   "away": {
+    "name": "Air Force",
+    "rank": "",
+    "record": "9–2",
+    "ats": "ATS 8–3",
+    "sp": {
+     "overall": 65,
+     "offense": 62,
+     "defense": 63
+    },
+    "last": [
+     {
+      "result": "W 52–3",
+      "opponent": "vs UTEP",
+      "opp_record": "(1–10, SP+ #135)"
+     },
+     {
+      "result": "W 24–3",
+      "opponent": "vs San José State",
+      "opp_record": "(5–7, SP+ #118)"
+     },
+     {
+      "result": "W 24–21",
+      "opponent": "at Army",
+      "opp_record": "(5–5, SP+ #79)"
+     },
+     {
+      "result": "W 35–26",
+      "opponent": "vs UConn",
+      "opp_record": "(6–5, SP+ #70)"
+     }
+    ],
+    "win_pct": 31,
+    "news": []
+   },
+   "home": {
+    "name": "New Mexico",
+    "rank": "",
+    "record": "9–2",
+    "ats": "ATS 7–4",
+    "sp": {
+     "overall": 23,
+     "offense": 66,
+     "defense": 11
+    },
+    "last": [
+     {
+      "result": "W 24–17",
+      "opponent": "at Wyoming",
+      "opp_record": "(7–4, SP+ #90)"
+     },
+     {
+      "result": "L 17–21",
+      "opponent": "vs UNLV",
+      "opp_record": "(7–4, SP+ #84)"
+     },
+     {
+      "result": "W 31–3",
+      "opponent": "at Nevada",
+      "opp_record": "(5–6, SP+ #92)"
+     },
+     {
+      "result": "W 21–16",
+      "opponent": "at San José State",
+      "opp_record": "(5–7, SP+ #118)"
+     }
+    ],
+    "win_pct": 69,
+    "news": []
+   }
+  },
+  {
+   "id": 401856756,
+   "anchor": "game-401856756",
+   "start": "2026-11-28T00:30:00+00:00",
+   "day": "Friday, Nov 27",
+   "time": "6:30 PM CT",
+   "kickoff": "Fri, Nov 27 · 6:30 PM CT",
+   "neutral": false,
+   "venue": "Kyle Field, College Station, TX",
+   "final": null,
+   "spread": "Texas −10.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "56°F · Wind 6 mph · Rain or snow 0%",
+   "flags": [
+    "Texas: ranked #3 (CFP)"
+   ],
+   "away": {
+    "name": "Texas",
+    "rank": "#3",
+    "record": "9–2",
+    "ats": "ATS 6–5",
+    "sp": {
+     "overall": 8,
+     "offense": 22,
+     "defense": 5
+    },
+    "last": [
+     {
+      "result": "W 45–3",
+      "opponent": "vs Arkansas",
+      "opp_record": "(4–7, SP+ #76)"
+     },
+     {
+      "result": "W 22–21",
+      "opponent": "at LSU",
+      "opp_record": "(6–5, SP+ #9)"
+     },
+     {
+      "result": "W 34–20",
+      "opponent": "at Missouri",
+      "opp_record": "(7–4, SP+ #32)"
+     },
+     {
+      "result": "W 31–3",
+      "opponent": "vs Mississippi State",
+      "opp_record": "(5–6, SP+ #71)"
+     }
+    ],
+    "win_pct": 79,
+    "news": [
+     {
+      "text": "Texas A&M is missing key pieces at the worst possible time heading into the matchup.",
+      "sources": [
+       {
+        "title": "Texas A&M Is Missing Key Pieces at the Worst Possible Time",
+        "source": "Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUDNLVC1NZW16d0hFOG5pdmRHenNjbmRySmZQMTNkNWRYcWJlMjRldlA3eFpuNy1yR3ZvNjdDaEkzdmdSNlNXbGdGazFrMG5WVGxFTkFHTG1qQUlPUjJaS2MxY1JZRGNBMG1fTUhBVjVCMmhpSmtSY0NxdlpDMHZJNVJDRnhXMzE4RU5IV0ZnaklOczR4VXNZc2dWczB5TVE?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   "home": {
+    "name": "Texas A&M",
+    "rank": "",
+    "record": "4–7",
+    "ats": "ATS 4–7",
+    "sp": {
+     "overall": 44,
+     "offense": 77,
+     "defense": 29
+    },
+    "last": [
+     {
+      "result": "L 7–28",
+      "opponent": "at Oklahoma",
+      "opp_record": "(7–4, SP+ #41)"
+     },
+     {
+      "result": "L 7–22",
+      "opponent": "vs Tennessee",
+      "opp_record": "(9–2, SP+ #11)"
+     },
+     {
+      "result": "L 9–17",
+      "opponent": "at South Carolina",
+      "opp_record": "(6–5, SP+ #30)"
+     },
+     {
+      "result": "L 20–31",
+      "opponent": "at Alabama",
+      "opp_record": "(9–2, SP+ #6)"
+     }
+    ],
+    "win_pct": 21,
+    "news": []
+   }
+  },
+  {
+   "id": 401858544,
+   "anchor": "game-401858544",
+   "start": "2026-11-28T00:30:00+00:00",
+   "day": "Friday, Nov 27",
+   "time": "6:30 PM CT",
+   "kickoff": "Fri, Nov 27 · 6:30 PM CT",
+   "neutral": false,
+   "venue": "Camp Randall Stadium, Madison, WI",
+   "final": null,
+   "spread": "Wisconsin −8.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "38°F · Wind 9 mph · Rain or snow 0%",
+   "flags": [],
+   "away": {
+    "name": "Minnesota",
+    "rank": "",
+    "record": "6–5",
+    "ats": "ATS 7–4",
+    "sp": {
+     "overall": 77,
+     "offense": 109,
+     "defense": 40
+    },
+    "last": [
+     {
+      "result": "W 20–17",
+      "opponent": "vs Northwestern",
+      "opp_record": "(6–5, SP+ #32)"
+     },
+     {
+      "result": "L 14–42",
+      "opponent": "at Penn State",
+      "opp_record": "(6–5, SP+ #27)"
+     },
+     {
+      "result": "L 20–34",
+      "opponent": "vs UCLA",
+      "opp_record": "(10–1, SP+ #12)"
+     },
+     {
+      "result": "L 16–23",
+      "opponent": "at Indiana",
+      "opp_record": "(9–2, SP+ #5)"
+     }
+    ],
+    "win_pct": 28,
+    "news": []
+   },
+   "home": {
+    "name": "Wisconsin",
+    "rank": "",
+    "record": "7–4",
+    "ats": "ATS 6–5",
+    "sp": {
+     "overall": 39,
+     "offense": 91,
+     "defense": 16
+    },
+    "last": [
+     {
+      "result": "W 42–10",
+      "opponent": "at Purdue",
+      "opp_record": "(3–8, SP+ #91)"
+     },
+     {
+      "result": "L 21–24",
+      "opponent": "at Maryland",
+      "opp_record": "(4–7, SP+ #75)"
+     },
+     {
+      "result": "W 31–10",
+      "opponent": "vs Rutgers",
+      "opp_record": "(3–8, SP+ #114)"
+     },
+     {
+      "result": "L 0–30",
+      "opponent": "at Iowa",
+      "opp_record": "(9–2, SP+ #16)"
+     }
+    ],
+    "win_pct": 72,
+    "news": [
+     {
+      "text": "Wisconsin has a lineup controversy and a shaken-up lineup.",
+      "sources": [
+       {
+        "title": "Three Wisconsin Takeaways: Badgers have a lineup controversy",
+        "source": "Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZVNQMVFJMzN0TGtKTmJFX2lMdUMzVGdyV19tMlFTV1U2eHN6YnFEVzJaRF95NkFWdkZfVFUtbXBFUmdNeklJNmdwV1k3TktJN3FVaHAxbmowT0RoSmFHSlBNUTlzRUo1T1BvRDRrTE1DRlpqM3NJYlp0aDdjbFJNdDg1SlJUdVVsX0ptcjFVbDB3dFIwbGJIRFBOMFVIUjdhci1qWmhVdzlzWWM?oc=5"
+       },
+       {
+        "title": "A shaken-up lineup helps Wisconsin Badgers get back to winning against Northeastern",
+        "source": "Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTVNnSG9TRUdEQ3VtWEJ0amNoZjZIZG1tYURVaGZtTXNXdUlRdlFKV21Pdm9Qd3ZkTkYwVkw1SFN6NGtJekdBTzhYdGdYMW5lRGZWX2ZESjVpdXhpU21NMVlRbFhoTG1OelJqTjdDTHRNaVl5Z0d4YjMtUTVad0VUaXFYb05iREFSbjgycHBxZzd6VDBtZlo0Z1FnQmxRcWRFVFBubTFZMm42NHFpS3BKTTJQS2Q5LUpWMzZzdFdhYnpNZG1HR1NxWlpSWQ?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 401856880,
+   "anchor": "game-401856880",
+   "start": "2026-11-28T02:00:00+00:00",
+   "day": "Friday, Nov 27",
+   "time": "8:00 PM CT",
+   "kickoff": "Fri, Nov 27 · 8:00 PM CT",
+   "neutral": false,
+   "venue": "Rice-Eccles Stadium, Salt Lake City, UT",
+   "final": null,
+   "spread": "Utah −26.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "50°F · Wind 6 mph · Rain or snow 8%",
+   "flags": [
+    "West Virginia: one win from bowl eligibility",
+    "Utah: ranked #2 (CFP)"
+   ],
+   "away": {
+    "name": "West Virginia",
+    "rank": "",
+    "record": "5–6",
+    "ats": "ATS 6–4–1",
+    "sp": {
+     "overall": 81,
+     "offense": 28,
+     "defense": 127
+    },
+    "last": [
+     {
+      "result": "L 31–34",
+      "opponent": "vs Houston",
+      "opp_record": "(8–3, SP+ #25)"
+     },
+     {
+      "result": "L 14–37",
+      "opponent": "vs Kansas",
+      "opp_record": "(4–7, SP+ #50)"
+     },
+     {
+      "result": "L 48–53",
+      "opponent": "at Texas Tech",
+      "opp_record": "(10–1, SP+ #13)"
+     },
+     {
+      "result": "W 24–20",
+      "opponent": "at TCU",
+      "opp_record": "(5–6, SP+ #40)"
+     }
+    ],
+    "win_pct": 7,
+    "news": [
+     {
+      "text": "West Virginia is scouting its quarterbacks ahead of the upcoming matchup against Utah.",
+      "sources": [
+       {
+        "title": "Scouting West Virginia's Quarterbacks Ahead of Black Friday Matchup",
+        "source": "On3",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUnVFZHJ3c0xNc0dJUVJScW0wZjljUU9nQmgxM3BTMHZJU1pZa0lIcmhOSXdBYmR6RnV2NXRaZ3h4TVplUS1OYTJ1X0xET1ZMbzFDLXdEaS1rdGtpaElnd2k5UUJaTU9mem1QYjE1SGRNOWdzUGFJMU1jczA0ZFhlV1hQVDF5Z0ZhXzZzVU9Kc3EwM3VTZjEwV1pvUXgtVDFBQjNYQ3Nqbk5jM25Z?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   "home": {
+    "name": "Utah",
+    "rank": "#2",
+    "record": "11–0",
+    "ats": "ATS 9–2",
+    "sp": {
+     "overall": 10,
+     "offense": 4,
+     "defense": 23
+    },
+    "last": [
+     {
+      "result": "W 38–17",
+      "opponent": "at TCU",
+      "opp_record": "(5–6, SP+ #40)"
+     },
+     {
+      "result": "W 40–39",
+      "opponent": "at Arizona",
+      "opp_record": "(8–3, SP+ #20)"
+     },
+     {
+      "result": "W 28–20",
+      "opponent": "vs BYU",
+      "opp_record": "(9–2, SP+ #15)"
+     },
+     {
+      "result": "W 49–25",
+      "opponent": "at Cincinnati",
+      "opp_record": "(6–5, SP+ #72)"
+     }
+    ],
+    "win_pct": 93,
+    "news": [
+     {
+      "text": "Two key Utah playmakers are listed as questionable for the game against West Virginia.",
+      "sources": [
+       {
+        "title": "Two Key Utah Playmakers Listed as \"Questionable\" vs. WVU",
+        "source": "Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObWZGNmNXcUVmclFoY3VjcUJMZXdSTlVRY1lqX05ZZ2txQUR0dXdVeTMyLVNBRnk0RTF1YlpuNXp5T2hqNVctNjY2RlBOa0FPVWxfdHhjdDdPcnJnaTRxSHFuQXZ0RHFiZ1ZVNExXX3JmbWpSYWg3YWZRekRBTWVZWDBFdWhsSUJNM1dZSHdCc3RZaGlxdkotdnZHN0dyemxySzlNcg?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 401866474,
+   "anchor": "game-401866474",
+   "start": "2026-11-28T17:00:00+00:00",
+   "day": "Saturday, Nov 28",
+   "time": "11:00 AM CT",
+   "kickoff": "Sat, Nov 28 · 11:00 AM CT",
+   "neutral": false,
+   "venue": "Scheumann Stadium, Muncie, IN",
+   "final": null,
+   "spread": "Central Michigan −4",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "43°F · Wind 13 mph · Rain or snow 1%",
+   "flags": [
+    "Central Michigan: one win from bowl eligibility",
+    "Ball State: off a bye week"
+   ],
+   "away": {
+    "name": "Central Michigan",
+    "rank": "",
+    "record": "5–6",
+    "ats": "ATS 6–5",
+    "sp": {
+     "overall": 113,
+     "offense": 120,
+     "defense": 87
+    },
+    "last": [
+     {
+      "result": "L 21–40",
+      "opponent": "at Buffalo",
+      "opp_record": "(8–3, SP+ #105)"
+     },
+     {
+      "result": "W 28–7",
+      "opponent": "vs Sacramento State",
+      "opp_record": "(2–9, SP+ #137)"
+     },
+     {
+      "result": "W 35–7",
+      "opponent": "vs Eastern Michigan (neutral)",
+      "opp_record": "(5–7, SP+ #128)"
+     },
+     {
+      "result": "L 27–28",
+      "opponent": "vs Miami (OH)",
+      "opp_record": "(8–4, SP+ #85)"
+     }
+    ],
+    "win_pct": 63,
+    "news": []
+   },
+   "home": {
+    "name": "Ball State",
+    "rank": "",
+    "record": "3–8",
+    "ats": "ATS 7–4",
+    "sp": {
+     "overall": 130,
+     "offense": 121,
+     "defense": 132
+    },
+    "last": [
+     {
+      "result": "L 28–35",
+      "opponent": "at Ohio",
+      "opp_record": "(8–3, SP+ #82)"
+     },
+     {
+      "result": "L 7–28",
+      "opponent": "vs Buffalo",
+      "opp_record": "(8–3, SP+ #105)"
+     },
+     {
+      "result": "L 30–31",
+      "opponent": "at Massachusetts",
+      "opp_record": "(5–6, SP+ #109)"
+     },
+     {
+      "result": "W 34–17",
+      "opponent": "vs Sacramento State",
+      "opp_record": "(2–9, SP+ #137)"
+     }
+    ],
+    "win_pct": 37,
+    "news": []
+   }
+  },
+  {
+   "id": 401862842,
+   "anchor": "game-401862842",
+   "start": "2026-11-28T17:00:00+00:00",
+   "day": "Saturday, Nov 28",
+   "time": "11:00 AM CT",
+   "kickoff": "Sat, Nov 28 · 11:00 AM CT",
+   "neutral": false,
+   "venue": "Jerry Richardson Stadium, Charlotte, NC",
+   "final": null,
+   "spread": "Navy −16.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "55°F · Wind 6 mph · Rain or snow 0%",
+   "flags": [],
+   "away": {
+    "name": "Navy",
+    "rank": "",
+    "record": "4–6",
+    "ats": "ATS 4–6",
+    "sp": {
+     "overall": 88,
+     "offense": 43,
+     "defense": 115
+    },
+    "last": [
+     {
+      "result": "W 38–34",
+      "opponent": "vs Memphis",
+      "opp_record": "(8–3, SP+ #36)"
+     },
+     {
+      "result": "W 42–35",
+      "opponent": "vs Temple",
+      "opp_record": "(2–9, SP+ #115)"
+     },
+     {
+      "result": "L 13–35",
+      "opponent": "vs Notre Dame (neutral)",
+      "opp_record": "(10–1, SP+ #2)"
+     },
+     {
+      "result": "L 39–49",
+      "opponent": "vs North Texas",
+      "opp_record": "(7–4, SP+ #67)"
+     }
+    ],
+    "win_pct": 86,
+    "news": []
+   },
+   "home": {
+    "name": "Charlotte",
+    "rank": "",
+    "record": "1–10",
+    "ats": "ATS 5–6",
+    "sp": {
+     "overall": 134,
+     "offense": 130,
+     "defense": 136
+    },
+    "last": [
+     {
+      "result": "L 14–42",
+      "opponent": "at Tulsa",
+      "opp_record": "(7–4, SP+ #64)"
+     },
+     {
+      "result": "L 16–17",
+      "opponent": "vs East Carolina",
+      "opp_record": "(7–4, SP+ #88)"
+     },
+     {
+      "result": "L 12–23",
+      "opponent": "at UAB",
+      "opp_record": "(6–5, SP+ #95)"
+     },
+     {
+      "result": "L 31–38",
+      "opponent": "vs Tulane",
+      "opp_record": "(6–5, SP+ #112)"
+     }
+    ],
+    "win_pct": 14,
+    "news": []
+   }
+  },
+  {
+   "id": 401869954,
+   "anchor": "game-401869954",
+   "start": "2026-11-28T17:00:00+00:00",
+   "day": "Saturday, Nov 28",
+   "time": "11:00 AM CT",
+   "kickoff": "Sat, Nov 28 · 11:00 AM CT",
+   "neutral": false,
+   "venue": "Allen E. Paulson Stadium, Statesboro, GA",
+   "final": null,
+   "spread": "Georgia Southern −2.5",
+   "line_source": "DraftKings",
+   "tossup": true,
+   "prob_source": "betting odds",
+   "weather": "60°F · Wind 11 mph · Rain or snow 0%",
+   "flags": [],
+   "away": {
+    "name": "Louisiana Tech",
+    "rank": "",
+    "record": "9–2",
+    "ats": "ATS 10–1",
+    "sp": {
+     "overall": 53,
+     "offense": 48,
+     "defense": 59
+    },
+    "last": [
+     {
+      "result": "W 48–3",
+      "opponent": "vs Arkansas State",
+      "opp_record": "(4–7, SP+ #100)"
+     },
+     {
+      "result": "W 63–31",
+      "opponent": "vs Southern Miss",
+      "opp_record": "(3–8, SP+ #128)"
+     },
+     {
+      "result": "W 41–17",
+      "opponent": "at Troy",
+      "opp_record": "(4–7, SP+ #123)"
+     },
+     {
+      "result": "W 35–20",
+      "opponent": "at South Alabama",
+      "opp_record": "(6–5, SP+ #107)"
+     }
+    ],
+    "win_pct": 45,
+    "news": []
+   },
+   "home": {
+    "name": "Georgia Southern",
+    "rank": "",
+    "record": "7–4",
+    "ats": "ATS 10–1",
+    "sp": {
+     "overall": 62,
+     "offense": 64,
+     "defense": 54
+    },
+    "last": [
+     {
+      "result": "W 45–7",
+      "opponent": "at Troy",
+      "opp_record": "(4–7, SP+ #123)"
+     },
+     {
+      "result": "W 34–17",
+      "opponent": "at Georgia State",
+      "opp_record": "(5–6, SP+ #104)"
+     },
+     {
+      "result": "W 49–13",
+      "opponent": "vs Marshall",
+      "opp_record": "(6–5, SP+ #116)"
+     },
+     {
+      "result": "W 19–3",
+      "opponent": "vs App State",
+      "opp_record": "(7–4, SP+ #94)"
+     }
+    ],
+    "win_pct": 55,
+    "news": []
+   }
+  },
+  {
+   "id": 401856761,
+   "anchor": "game-401856761",
+   "start": "2026-11-28T17:00:00+00:00",
+   "day": "Saturday, Nov 28",
+   "time": "11:00 AM CT",
+   "kickoff": "Sat, Nov 28 · 11:00 AM CT",
+   "neutral": false,
+   "venue": "Kroger Field, Lexington, KY",
+   "final": null,
+   "spread": "Louisville −3",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "45°F · Wind 15 mph · Rain or snow 0%",
+   "flags": [
+    "Louisville: ranked #19 (CFP)"
+   ],
+   "away": {
+    "name": "Louisville",
+    "rank": "#19",
+    "record": "8–3",
+    "ats": "ATS 7–4",
+    "sp": {
+     "overall": 17,
+     "offense": 4,
+     "defense": 40
+    },
+    "last": [
+     {
+      "result": "W 42–10",
+      "opponent": "vs Pittsburgh",
+      "opp_record": "(6–5, SP+ #38)"
+     },
+     {
+      "result": "W 16–14",
+      "opponent": "at North Carolina",
+      "opp_record": "(5–6, SP+ #50)"
+     },
+     {
+      "result": "W 44–17",
+      "opponent": "at Georgia Tech",
+      "opp_record": "(3–8, SP+ #97)"
+     },
+     {
+      "result": "W 52–24",
+      "opponent": "vs Stanford",
+      "opp_record": "(6–5, SP+ #106)"
+     }
+    ],
+    "win_pct": 56,
+    "news": []
+   },
+   "home": {
+    "name": "Kentucky",
+    "rank": "",
+    "record": "7–4",
+    "ats": "ATS 7–4",
+    "sp": {
+     "overall": 42,
+     "offense": 39,
+     "defense": 45
+    },
+    "last": [
+     {
+      "result": "L 14–28",
+      "opponent": "at Missouri",
+      "opp_record": "(7–4, SP+ #32)"
+     },
+     {
+      "result": "L 14–21",
+      "opponent": "vs Florida",
+      "opp_record": "(7–4, SP+ #47)"
+     },
+     {
+      "result": "L 6–34",
+      "opponent": "at Tennessee",
+      "opp_record": "(9–2, SP+ #11)"
+     },
+     {
+      "result": "W 34–17",
+      "opponent": "vs Vanderbilt",
+      "opp_record": "(4–7, SP+ #80)"
+     }
+    ],
+    "win_pct": 44,
+    "news": []
+   }
+  },
+  {
+   "id": 401858311,
+   "anchor": "game-401858311",
+   "start": "2026-11-28T17:00:00+00:00",
+   "day": "Saturday, Nov 28",
+   "time": "11:00 AM CT",
+   "kickoff": "Sat, Nov 28 · 11:00 AM CT",
+   "neutral": false,
+   "venue": "Hard Rock Stadium, Miami Gardens, FL",
+   "final": null,
+   "spread": "Miami −25.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "72°F · Wind 6 mph · Rain or snow 0%",
+   "flags": [
+    "Boston College: one win from bowl eligibility",
+    "Miami: ranked #7 (CFP)"
+   ],
+   "away": {
+    "name": "Boston College",
+    "rank": "",
+    "record": "5–6",
+    "ats": "ATS 6–5",
+    "sp": {
+     "overall": 103,
+     "offense": 105,
+     "defense": 91
+    },
+    "last": [
+     {
+      "result": "W 27–15",
+      "opponent": "vs Syracuse",
+      "opp_record": "(5–6, SP+ #83)"
+     },
+     {
+      "result": "L 7–41",
+      "opponent": "at Notre Dame",
+      "opp_record": "(10–1, SP+ #2)"
+     },
+     {
+      "result": "L 24–31",
+      "opponent": "vs Florida State",
+      "opp_record": "(5–6, SP+ #48)"
+     },
+     {
+      "result": "L 2–47",
+      "opponent": "at Duke",
+      "opp_record": "(7–4, SP+ #28)"
+     }
+    ],
+    "win_pct": 7,
+    "news": []
+   },
+   "home": {
+    "name": "Miami",
+    "rank": "#7",
+    "record": "10–1",
+    "ats": "ATS 6–5",
+    "sp": {
+     "overall": 3,
+     "offense": 1,
+     "defense": 26
+    },
+    "last": [
+     {
+      "result": "W 28–20",
+      "opponent": "vs Virginia Tech",
+      "opp_record": "(6–5, SP+ #59)"
+     },
+     {
+      "result": "W 36–25",
+      "opponent": "vs Duke",
+      "opp_record": "(7–4, SP+ #28)"
+     },
+     {
+      "result": "L 24–31",
+      "opponent": "at Notre Dame",
+      "opp_record": "(10–1, SP+ #2)"
+     },
+     {
+      "result": "W 38–35",
+      "opponent": "at North Carolina",
+      "opp_record": "(5–6, SP+ #50)"
+     }
+    ],
+    "win_pct": 93,
+    "news": [
+     {
+      "text": "Miami star receiver Malachi Toney has been upgraded to doubtful on the injury report for the game against Boston College.",
+      "sources": [
+       {
+        "title": "Malachi Toney Watch: UM's star receiver takes a step toward a postseason return and is upgraded to doubtful",
+        "source": "247Sports",
+        "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNSHVvbW5EQmtIemduY0czT2EzNy0xd0NOVHhZMi1heV95Q2ZoZThGOXVvX1VVQzlwR3FZenNObVllT1pucTFJWGNsUW1OTjd1QlVWR0V2OU56cUJCMmJidXp2cUt1bHR5UExJZDBQSXU1SG54YUFXNVp3Sl8zNEczTTRnenJKbFlxRVIyVzNjUlgzbk5UcnROa3RValBmaHJUaTNUN095TWQzOTA3YlRnaXlJQ084SHAyVkNibW1qeXR0TjZWOXdselEyUHk5NUdYVzRucWhjSlVTMFVjWGR2R29CZkRnV3E4R3dCeUJhbTdLN2U1UVhuc2FEY3lMQ0x6ZVFrWUJDN1R3TXR4eF94dlVjTDRCR0xlV0R3Wmhn?oc=5"
+       },
+       {
+        "title": "Miami Hurricanes' Malachi Toney Upgraded in Initial Injury Report For Boston College",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSHI1ODd0SHBOeUhscmotOS1kdG5KZGN5VWM5a0F6Wk5adXJNbHhaWVdSUnVtdHlCaUFfbHpOQ1Y5X2YzTTZpUmhzSW03bTg5SVd3NzVuX0prOEtsc01CWHphTEN1YjRCSVZxOG5aQ3NzMUJUY0pYNG9BR3JuQWhsUG13UzJKUU1fOXJ4bzZXMlo0bVJ1VUpzVEVCUUowZ2NhcFRGUlhDbHo?oc=5"
+       },
+       {
+        "title": "Miami Lists Malachi Toney Listed As Doubtful In the First ACC Availability Report",
+        "source": "Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdFFmZ0c3UkhwS0RhSzBsRFJnN3RFNHh0ZUlVYzFnd2l5SG9FV2hPdDNhVEFqdE96S1M5NHFsUDItcWlCb1FzQnNZU09kTmFEWHZQQlAwa3hSWlEyc3ViYXpBNXk2VG1lVWJ4dmxyS2RPZ2d5aWxPWEpmUGxJcmxvYUVYY05qSXFmT3ROUk51eE9hT0pPUHhqa3R3TUJoNTQ5bGdKcDFCRFI2WXhmLVR0dHltU1g1WC12eXZMdUpQelg?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "There are key updates regarding the Miami offensive line for the regular season finale against Boston College.",
+      "sources": [
+       {
+        "title": "2 Key Updates on the Miami Hurricanes’ Offensive Line for the Boston College Regular Season Finale",
+        "source": "Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcHJfWlFyckV0X05wc0hCanJtSlE2QjdEZXRRVVROYjJaekplNlV1UVBPT01XUGZnNXlueTJOU2p5SjM1M3hMcGxyOHBVcGlLYmI5ZHktWENSNVhvVDlHVllOZjhFWVd4Z2ZLOHNBM1pNb0U1QU9IaWlnOTEzU2VCWFdWb04tUmNGU1ZicHoyRks5WWk3NmtpRVJhMHpwLV9DY2Zyak8ybWM1dzlaZVcyMmg4ZDc5TV90bkFleFM0ZFpOWnNPR0x5WGlYek8tbkxVeUx2YUhYbW9JWWdEbmYzLTZWaGNtUGs?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 401858313,
+   "anchor": "game-401858313",
+   "start": "2026-11-28T17:00:00+00:00",
+   "day": "Saturday, Nov 28",
+   "time": "11:00 AM CT",
+   "kickoff": "Sat, Nov 28 · 11:00 AM CT",
+   "neutral": false,
+   "venue": "Kenan Stadium, Chapel Hill, NC",
+   "final": null,
+   "spread": "North Carolina −6",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "57°F · Wind 8 mph · Rain or snow 0%",
+   "flags": [
+    "NC State: one win from bowl eligibility",
+    "North Carolina: one win from bowl eligibility"
+   ],
+   "away": {
+    "name": "NC State",
+    "rank": "",
+    "record": "5–6",
+    "ats": "ATS 4–6–1",
+    "sp": {
+     "overall": 78,
+     "offense": 54,
+     "defense": 105
+    },
+    "last": [
+     {
+      "result": "W 28–10",
+      "opponent": "at Florida State",
+      "opp_record": "(5–6, SP+ #48)"
+     },
+     {
+      "result": "L 31–34",
+      "opponent": "vs Syracuse",
+      "opp_record": "(5–6, SP+ #83)"
+     },
+     {
+      "result": "L 3–41",
+      "opponent": "vs Duke",
+      "opp_record": "(7–4, SP+ #28)"
+     },
+     {
+      "result": "W 31–10",
+      "opponent": "vs California",
+      "opp_record": "(3–8, SP+ #119)"
+     }
+    ],
+    "win_pct": 34,
+    "news": [
+     {
+      "text": "NC State added a former NFL wide receiver to coaching staff.",
+      "sources": [
+       {
+        "title": "Former Carolina Panthers WR Joining Philip Rivers' Staff at NC State",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWEhvVWtRb3N4VUNjRDdEMHdEc3pBRUM5eWVkazcxU2kwWEhDcmkxTExwVWgtekt6eTJHSjFNaEMwZk5EcWNPNGpFSU9SZmEwTDNTVnJQVEZuR1Q4MEVHaFVlSm9EQ1pfY3ZDWG81bGgwUjFCUTA0R2EwWDlUOHpTeVRTVmVlMEpMOUFUMUxyQUNOd21maVdvQ0FYMkg3S1FnNHJR?oc=5"
+       },
+       {
+        "title": "NC State football adds former NFL wide receiver to coaching staff",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQnphUmVSYmcyX2NvTWtGemZnZnZIVVFHRHMxa3E5MTlUeUJZdHpaYmxrRWhwNHJxY1A3a0FDZk1fTjdQdWp3UV9wTklMc1ZZeGRpS0JfSEtVM2xqWW03cW4yM3F3Y0o0MXdBdU5iSmFLMl93MVRWc3pXZGY1ZUdzbjFOQWxmR2lsRG9MQW9BemZhX1pwdGw5Z1ZxZw?oc=5"
+       },
+       {
+        "title": "NC State coach Philip Rivers reunites with new WR coach Jerricho Cotchery",
+        "source": "On3",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQUtCSU5ZNTFBSGpRT0JWTnAtZ0JUakNRdnZUZ1A3ZGpXa21zZUQ1aWtoTi1GbG5PbXNZaHR0M2FUUUpxV3l5cGpGUS1CR0ZSSXhoQ19YRmFhM2RZMGNVVEx6RWpPb0djU2FYc2ppVlhJRU5hOUpNelNuTDVpeVlfMVlYM3ZSRUlXRnptdTA3QlZHU2V6Q3JCR21QMXN5M1ZnYzVTVGk0b1dnSkVFODJLSm5pTE5SZnFyeUotUHFTeWs?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "Philip Rivers returns to lead NC State football.",
+      "sources": [
+       {
+        "title": "Philip Rivers Returns to Lead NC State Football",
+        "source": "NGSC Sports -",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9KSGpsZy1xVm5weWEzX2xJYkwzTk5oRFZncE5iTHNKaHNEdGVxWGgycXVkcm54UWlWVThwZkdUNEo2QjdCMkY2WVdYc1FRLVA5eUd5aUZsUjJMVlVZazR4eVBRdGdzSm1ZN0pFX1QzMG1IeDk0LWV6NmxGWQ?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   "home": {
+    "name": "North Carolina",
+    "rank": "",
+    "record": "5–6",
+    "ats": "ATS 7–4",
+    "sp": {
+     "overall": 50,
+     "offense": 57,
+     "defense": 46
+    },
+    "last": [
+     {
+      "result": "L 24–41",
+      "opponent": "at Virginia",
+      "opp_record": "(6–5, SP+ #56)"
+     },
+     {
+      "result": "L 14–16",
+      "opponent": "vs Louisville",
+      "opp_record": "(8–3, SP+ #17)"
+     },
+     {
+      "result": "W 38–21",
+      "opponent": "at UConn",
+      "opp_record": "(6–5, SP+ #70)"
+     },
+     {
+      "result": "L 35–38",
+      "opponent": "vs Miami",
+      "opp_record": "(10–1, SP+ #3)"
+     }
+    ],
+    "win_pct": 66,
+    "news": [
+     {
+      "text": "An injury report has been released for the upcoming game against NC State.",
+      "sources": [
+       {
+        "title": "UNC Football Injury Update: First Report for NC State Game",
+        "source": "On3",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOT3ZqWElTc1RBemhYVEQxU015V2Y4aERCdW5uelBiRkdpUC1GRTIxc2tqMS1JNkFyS1kwRWFFTVIxYVhZRVk2b1h2dmk2bkh2S0gxV1JnME9Zb2NlZGprWTZ6bXNfRUVWdUJLVUZ3YWs4WHJHS0NsRzdxVzRsWTdTc3JmbzJCWWxCMzhpNWJYWm1TM2M2dGM4OXMtNmdDX0Rkal9QUzNYbV9QY05ua3RnVDRqSVg?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 401858540,
+   "anchor": "game-401858540",
+   "start": "2026-11-28T17:00:00+00:00",
+   "day": "Saturday, Nov 28",
+   "time": "11:00 AM CT",
+   "kickoff": "Sat, Nov 28 · 11:00 AM CT",
+   "neutral": false,
+   "venue": "Ohio Stadium, Columbus, OH",
+   "final": null,
+   "spread": "Ohio State −10.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "44°F · Wind 10 mph · Rain or snow 1%",
+   "flags": [
+    "Ohio State: ranked #21 (CFP)"
+   ],
+   "away": {
+    "name": "Michigan",
+    "rank": "",
+    "record": "6–5",
+    "ats": "ATS 4–7",
+    "sp": {
+     "overall": 43,
+     "offense": 103,
+     "defense": 7
+    },
+    "last": [
+     {
+      "result": "W 18–16",
+      "opponent": "vs UCLA",
+      "opp_record": "(10–1, SP+ #12)"
+     },
+     {
+      "result": "L 7–31",
+      "opponent": "at Oregon",
+      "opp_record": "(8–3, SP+ #14)"
+     },
+     {
+      "result": "L 6–15",
+      "opponent": "vs Michigan State",
+      "opp_record": "(3–8, SP+ #86)"
+     },
+     {
+      "result": "W 28–21",
+      "opponent": "at Rutgers",
+      "opp_record": "(3–8, SP+ #114)"
+     }
+    ],
+    "win_pct": 22,
+    "news": [
+     {
+      "text": "Michigan released its initial injury report prior to facing Ohio State.",
+      "sources": [
+       {
+        "title": "Michigan Football midweek injury report prior to facing Ohio State",
+        "source": "Maize n Brew",
+        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPREZpWjd5R0pmZTA4MHBKbzdScGFmZkdMdGMxcWFGNURnWjlPc1hLc0NGN1pCR2Q1Tk5RWnptYnAxcGNaOVFsMkUwMFd0THg0T1FEVVdyTkRwd0xJaGkxVW9MWngydU5wMzd3NVNrZjVETVhraVpqWTllRWQ4WTJYczVTSWxQeGdra29RMXpMY1ZZVXJCTDhhVS1tVEtScUZtNDh6alJFbW5obk9EWWlfTnNCV2xlNEhJSlhIUmNpWjVwUDFVWHFicllpNHhoMDNEdXdxaVRoUm5ibjNYYkh5ZFZrZTQ3bk1zVDJTQm5UaWswai1R?oc=5"
+       },
+       {
+        "title": "Bryce Underwood, Rod Moore Headline Michigan Football's Initial Injury Report vs. Ohio State",
+        "source": "Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQVVNa25UcVNPNG1oWU9nb3Z6MXBLcDVjX002REIwN3M0M1h4ZlNDUVc5eU9wX1J3MzczVE8xaFI5TXlvQXgzN01UWVhzd2szTTdSTVg5aHpwMnZTYnhZVmNZSWVmdnh6UGpETVNKMzQxamNDSjJmQVp6Mk5TY01jTk44VlZNaUNJeG9iNTB3ZkU2SkJQRi1YWDdWOE5Fd0ozRkV4UEFva3N4RXBNSDlCazJiWHNlUmdLcm5sM3d3ak51U0RkV0hYbjI2M21HQQ?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "Quarterback Bryce Underwood is featured on Michigan's first player and injury report for the Ohio State game.",
+      "sources": [
+       {
+        "title": "QB Bryce Underwood on Michigan’s first player report for Ohio State",
+        "source": "MLive.com",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQkRtMUd3UlJaSkJrckllR29nQ1JfVTR5YXB2TmJzc1ZaM3lBU1hFb0F1YlktSHZpUWR2VTRvVGZRci12bjZyOWJnRFNydWtTX05TUkZZSzNtS2hMejRwX3RMM1JfQVBRVFlvOHBSRmZGa3paSUpseWlxcVU4WDREQ2ZhLXpHa1JjVlkzY2lNelBpY0xDLW1zbUpFdzRzZFA1ZktaeDZHVlMtM0JrZnZSdi0xVy1TQXhSNEVKN1pB0gHSAUFVX3lxTFBhVEZsQVZHdXFYdzJmUGlGZ2RRRWN4NDRYR2VucHhvWU15Q3YtdnhKN0xlSTQ2NWt0ZTRKUlRyUW1tZmpiWU5fdmQ1Nko4b0ZISEJsTjJ0YXV5ZnptWnZ1c2NXWHlHNXBzOUpZSEd0R3ZLdnBTQXNoaUlGX0xVbjNleWdpR2FmUEhaMTdySDRJTEl6UE1hTTVLSUVnV0Q0eG8xZ2s3OGZNcnpsdWQ3VEFoOEMwOVlhMTFYc2JYUXZHd000cU1GX0NiMTNkaWYzem1iZw?oc=5"
+       },
+       {
+        "title": "Bryce Underwood, Rod Moore Headline Michigan Football's Initial Injury Report vs. Ohio State",
+        "source": "Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQVVNa25UcVNPNG1oWU9nb3Z6MXBLcDVjX002REIwN3M0M1h4ZlNDUVc5eU9wX1J3MzczVE8xaFI5TXlvQXgzN01UWVhzd2szTTdSTVg5aHpwMnZTYnhZVmNZSWVmdnh6UGpETVNKMzQxamNDSjJmQVp6Mk5TY01jTk44VlZNaUNJeG9iNTB3ZkU2SkJQRi1YWDdWOE5Fd0ozRkV4UEFva3N4RXBNSDlCazJiWHNlUmdLcm5sM3d3ak51U0RkV0hYbjI2M21HQQ?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   "home": {
+    "name": "Ohio State",
+    "rank": "#21",
+    "record": "7–4",
+    "ats": "ATS 5–6",
+    "sp": {
+     "overall": 4,
+     "offense": 10,
+     "defense": 8
+    },
+    "last": [
+     {
+      "result": "L 28–31",
+      "opponent": "at Nebraska",
+      "opp_record": "(7–4, SP+ #18)"
+     },
+     {
+      "result": "W 28–19",
+      "opponent": "vs Northwestern",
+      "opp_record": "(6–5, SP+ #32)"
+     },
+     {
+      "result": "L 28–41",
+      "opponent": "vs Oregon",
+      "opp_record": "(8–3, SP+ #14)"
+     },
+     {
+      "result": "L 18–30",
+      "opponent": "at USC",
+      "opp_record": "(8–3, SP+ #21)"
+     }
+    ],
+    "win_pct": 78,
+    "news": [
+     {
+      "text": "Ohio State could be without its most irreplaceable defensive starter for The Game.",
+      "sources": [
+       {
+        "title": "Ohio State could be without its most irreplaceable defensive starter for The Game",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUllVNDFGQ0hwNzQ1cjk5OWh0NDBLdVF5VXB0QThSY0xCQ1dTeGNsbmhfWS1YdmRFbjNJTVlpZnFxdTNmaGtlS3NsQzAtUjV0YVEyYmF0YjlINmdrbWU1R040TTRsU3J4ZGRKWjhNQnhGQjJYZDlMWGFOX3RuWEVXaGZRek5SaW1saWRZSHYxVVZfdGJ5Qjd1bWpQaw?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "Ohio State linebacker Christian Alliegro is ruled out and will not play against Michigan.",
+      "sources": [
+       {
+        "title": "Ohio State football linebacker Christian Alliegro ruled out against Michigan",
+        "source": "The Columbus Dispatch",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbDUxcUQwQjFIaHltakhyOEtkbnFCX05xNGl2VnEzcVRhSzB0S2JwN3Z6Y0hURE42QjBBQk9NMEJlbWxoSHpCS2F5b2lhaGotbG1Fb2xoOG1wYzVMbVgzeGNScTZzMWdhRTYtQmd1OEMyeWNraDdIVElRLWloUFhqcXpUVlE5UURFb3Y3UENSelpsUDNGTWNZSzZCTnAtLUEwR2E3V2p6ejFFVDc4QVVqREYxZ0pJRDJwQW05enZCcWRJZDFubmxGb19SREZfLXo4bnZyQXgxUTlFTXlkdDAxMWZMdw?oc=5"
+       },
+       {
+        "title": "Ohio State will be without starting LB Christian Alliegro when it faces Michigan on Saturday",
+        "source": "Cleveland.com",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPU25DVXRkWnhnRUtyUGs5T2dSMWpsZjFtVFprS0pQZTJ5cTNDOXEzT2thS3NLX0xycEhTdUhjZXctTlA1eEZpRmhPRVVzNGdkaVg0MDQySy1zRkNoQ0IwdGFGMHE0WmdPTWdsY1I4ckhzYWlHWG5OdFBSM0pxVVFRSW5lUFh4U0ZYMVVhLWtLdVB0aTNCUDZvRlRteGVtcTB3aG82eDJhemVvblpKTzlCX1QtSC05OGcxQ2hqTVlnZDRBbVBkMVV1Wm1B?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 401858314,
+   "anchor": "game-401858314",
+   "start": "2026-11-28T17:00:00+00:00",
+   "day": "Saturday, Nov 28",
+   "time": "11:00 AM CT",
+   "kickoff": "Sat, Nov 28 · 11:00 AM CT",
+   "neutral": false,
+   "venue": "JMA Wireless Dome, Syracuse, NY",
+   "final": null,
+   "spread": "Notre Dame −25.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "Indoors (dome): weather not a factor",
+   "flags": [
+    "Notre Dame: ranked #4 (CFP)",
+    "Syracuse: one win from bowl eligibility"
+   ],
+   "away": {
+    "name": "Notre Dame",
+    "rank": "#4",
+    "record": "10–1",
+    "ats": "ATS 6–5",
+    "sp": {
+     "overall": 2,
+     "offense": 3,
+     "defense": 14
+    },
+    "last": [
+     {
+      "result": "W 24–3",
+      "opponent": "vs SMU",
+      "opp_record": "(7–4, SP+ #28)"
+     },
+     {
+      "result": "W 41–7",
+      "opponent": "vs Boston College",
+      "opp_record": "(5–6, SP+ #103)"
+     },
+     {
+      "result": "W 31–24",
+      "opponent": "vs Miami",
+      "opp_record": "(10–1, SP+ #3)"
+     },
+     {
+      "result": "W 35–13",
+      "opponent": "vs Navy (neutral)",
+      "opp_record": "(4–6, SP+ #88)"
+     }
+    ],
+    "win_pct": 93,
+    "news": [
+     {
+      "text": "Notre Dame quarterback CJ Carr impacts a transfer decision.",
+      "sources": [
+       {
+        "title": "Notre Dame QB CJ Carr Impacts Transfer Decision",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNR3dRblpaMkZUQ09SOW5zYkp2YmtaS1V1eFJJWUhGWXhpQl95SnhQWk9wZEhNMkxjZTAteTdobWU2cXBSbk90VXdOTG01bDluNXlDaHN5UnMyVWQtZTJZeU5CNUltTmNwNTZ3eXQwX0ZZWkc3dHpWcWFQRHNxWlRFd1R6Q25wczYtdXc2ckJabkQ?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   "home": {
+    "name": "Syracuse",
+    "rank": "",
+    "record": "5–6",
+    "ats": "ATS 5–5–1",
+    "sp": {
+     "overall": 83,
+     "offense": 75,
+     "defense": 90
+    },
+    "last": [
+     {
+      "result": "L 15–27",
+      "opponent": "at Boston College",
+      "opp_record": "(5–6, SP+ #103)"
+     },
+     {
+      "result": "W 34–31",
+      "opponent": "at NC State",
+      "opp_record": "(5–6, SP+ #78)"
+     },
+     {
+      "result": "L 13–18",
+      "opponent": "vs Clemson",
+      "opp_record": "(7–4, SP+ #68)"
+     },
+     {
+      "result": "W 30–27",
+      "opponent": "vs SMU",
+      "opp_record": "(7–4, SP+ #28)"
+     }
+    ],
+    "win_pct": 7,
+    "news": []
+   }
+  },
+  {
+   "id": 401861969,
+   "anchor": "game-401861969",
+   "start": "2026-11-28T17:00:00+00:00",
+   "day": "Saturday, Nov 28",
+   "time": "11:00 AM CT",
+   "kickoff": "Sat, Nov 28 · 11:00 AM CT",
+   "neutral": false,
+   "venue": "War Memorial Stadium, Laramie, WY",
+   "final": null,
+   "spread": "UConn −3",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "39°F · Wind 22 mph · Snow 54%",
+   "flags": [],
+   "away": {
+    "name": "UConn",
+    "rank": "",
+    "record": "6–5",
+    "ats": "ATS 6–5",
+    "sp": {
+     "overall": 70,
+     "offense": 38,
+     "defense": 99
+    },
+    "last": [
+     {
+      "result": "W 29–21",
+      "opponent": "vs Old Dominion",
+      "opp_record": "(3–8, SP+ #124)"
+     },
+     {
+      "result": "W 46–22",
+      "opponent": "vs James Madison",
+      "opp_record": "(8–3, SP+ #35)"
+     },
+     {
+      "result": "L 21–38",
+      "opponent": "vs North Carolina",
+      "opp_record": "(5–6, SP+ #50)"
+     },
+     {
+      "result": "L 26–35",
+      "opponent": "at Air Force",
+      "opp_record": "(9–2, SP+ #65)"
+     }
+    ],
+    "win_pct": 58,
+    "news": []
+   },
+   "home": {
+    "name": "Wyoming",
+    "rank": "",
+    "record": "7–4",
+    "ats": "ATS 7–4",
+    "sp": {
+     "overall": 90,
+     "offense": 103,
+     "defense": 59
+    },
+    "last": [
+     {
+      "result": "L 17–24",
+      "opponent": "vs New Mexico",
+      "opp_record": "(9–2, SP+ #23)"
+     },
+     {
+      "result": "W 27–15",
+      "opponent": "at UTEP",
+      "opp_record": "(1–10, SP+ #135)"
+     },
+     {
+      "result": "W 41–35",
+      "opponent": "at UNLV",
+      "opp_record": "(7–4, SP+ #84)"
+     },
+     {
+      "result": "W 28–14",
+      "opponent": "vs Air Force",
+      "opp_record": "(9–2, SP+ #65)"
+     }
+    ],
+    "win_pct": 42,
+    "news": [
+     {
+      "text": "Wyoming and Liberty were penalized with NCAA tampering penalties ahead of their season finales.",
+      "sources": [
+       {
+        "title": "Wyoming, Liberty Hit With NCAA Tampering Penalties Ahead Of Season Finales",
+        "source": "FOX Sports",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPS0ItZnVvenZ6Z1VVQmhvVnBvTEZkUVNYOV84aWZ0M3pFRWhYMmdJU0sxSnlaWE9kQ2ZDaE5Ic0JMeEgwRUV5dDFMWnI1SmxLMkRQLXUxb1RadTlWc1d5dllsSUZQcVRMQWp3djZadGFRbWRXYkRmdFJJYlFMaWVIYzBqb0dVOTdLYkhEVWQ0ZHJneDVMS3VHMmtLSlNiUmZManFrLTBaYnVVLTB4b2t4MlFfM0hZWnpxX3ZubE00bkNDRm4tdWVvcVZNamhqLWlI?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "Wyoming suspended head coach Jay Sawvel for the regular season finale against UConn due to NCAA tampering violations.",
+      "sources": [
+       {
+        "title": "Why Wyoming suspended head coach for regular season finale game vs. UConn",
+        "source": "ClutchPoints",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdFdIX2xNZEZpWEoxTGdiUmhuWmRRRkJSQ0JDdXEwblZEcUd5R216S1IybllBSTJENlZEOV9sbUJCU3piU1laWU1oUUJ1U3RDUlhrZkdubUNCZnpQTFhqZGJ6dHAzNkxSalQ5bWFwOFRzMDdta1o2X1EwRjdhdjZBYlNKMTE5U2ZwVld3a18wM25lQlFWOW9TMkdFQVZoY3EzYnEtZVIzOVRrWlJTRWhSbkJUX3NCZFJrdGl2ZXZmTGRwUUZM?oc=5"
+       },
+       {
+        "title": "Wyoming suspends coach Jay Sawvel vs. UConn for tampering violations - The Athletic",
+        "source": "The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOa2JTZzZOVjhjZkxXOG5Samx4ZGJqVGNpcjRDY2ZGVUpWWG1ZVV9hNnFJNjdQaVZrM1RLS1hMdF9yX2gydkxEcmJ3Ykt5Q3N5WEVFcGNRZGhwNmoxRTZhNS1sM1lQYUItdUhyQWxkdUg5WWVXdDZFSU9WTkoxZUZJMnE0NnBXX3BUd3lhbmZqcll3THZ2WkZXdGZKTW1PSDNVVjhHaWM5Y3ZoX00?oc=5"
+       },
+       {
+        "title": "Wyoming's Jay Sawvel gets self-imposed 1-game ban over tampering violations",
+        "source": "ESPN",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNM1haRWVMdTcxaXA2aS1KTTByeGh0eEJBX3JfT2wyZUVLa0lGWWFERG8ydDloZ2lXRk1ORTA3M3p1d2xFS0RtZVRETHBZY1FfRHM4YldSQkk5ekVXUTZrTUpVUEM5VTJZNUdEVFhiZzJidmZBZEx6d0FjaUNfNi1fWnJZUWZBVjR2bDFxNzFJZlhtdGR0VkJ6S1JHYmRaU1Zvc05Sd1hhOVJZYUY0dHFhUjRaMHZ6RmlQc0E?oc=5"
+       },
+       {
+        "title": "Wyoming football coach Jay Sawvel suspended for season finale for NCAA tampering violations",
+        "source": "Yahoo",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOeGZJc25nSDFjYlQwaUNTOWZENTlhVjBEc3lWX1FKckFVZGMtYXRELUZYZUswRXJUcDRyYWdqUU9uVWZRMVZ0c2ViSm9RclRydTNCeEZsTGxZb0FReDhMVHZWY0FnUkpqU3RBUHRONU9VZXAxTEwyU3JZUU0xRzF3dTlibWZrSU53clhGVjN0UTZOdVlIX0xrUHBBN2RaeW5XZUd3V3k2TS1MYVg1RmYzYWdnSktHV1NMYTQwM1JhOERrNW43VnVwTmtvdURUNVdVOXBiSTBR?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 401858537,
+   "anchor": "game-401858537",
+   "start": "2026-11-28T17:30:00+00:00",
+   "day": "Saturday, Nov 28",
+   "time": "11:30 AM CT",
+   "kickoff": "Sat, Nov 28 · 11:30 AM CT",
+   "neutral": false,
+   "venue": "Ryan Field, Evanston, IL",
+   "final": null,
+   "spread": "Northwestern −2.5",
+   "line_source": "DraftKings",
+   "tossup": true,
+   "prob_source": "betting odds",
+   "weather": "46°F · Wind 11 mph · Rain or snow 1%",
+   "flags": [],
+   "away": {
+    "name": "Illinois",
+    "rank": "",
+    "record": "6–5",
+    "ats": "ATS 5–5–1",
+    "sp": {
+     "overall": 44,
+     "offense": 52,
+     "defense": 43
+    },
+    "last": [
+     {
+      "result": "L 17–34",
+      "opponent": "vs Iowa",
+      "opp_record": "(9–2, SP+ #16)"
+     },
+     {
+      "result": "L 14–22",
+      "opponent": "at UCLA",
+      "opp_record": "(10–1, SP+ #12)"
+     },
+     {
+      "result": "W 24–13",
+      "opponent": "vs Nebraska",
+      "opp_record": "(7–4, SP+ #18)"
+     },
+     {
+      "result": "W 20–17",
+      "opponent": "at Maryland",
+      "opp_record": "(4–7, SP+ #75)"
+     }
+    ],
+    "win_pct": 44,
+    "news": [
+     {
+      "text": "Ethan Brown has a broken nose and there is positive news regarding David Mirkovic.",
+      "sources": [
+       {
+        "title": "Illinois Injury Update: Ethan Brown Has Broken Nose; Positive David Mirkovic News",
+        "source": "Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSzFVWHV3ejllQ29nVDVHelBXNXFlSmFpR0J3Y1VnS205UXhkTWpXMlhaN05YbHN1YjhUMnRzSDdhc000a09VdlZnV2g5bXdVZjA2MEVSVUpJbF95elpQRnVZYUNhODFGVWR2aHQzZ2U5R0Y3b0xmYmtBRHpKZVVEYzdHSEJqeUoyejhaNHlNekRmMU8zQ2wxV1pxajZQaXZEbnB3VHZKYUtLZkRhTFVlQXF1WmVHb2NyWjF0T2xORDYtTHdF?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   "home": {
+    "name": "Northwestern",
+    "rank": "",
+    "record": "6–5",
+    "ats": "ATS 6–5",
+    "sp": {
+     "overall": 32,
+     "offense": 36,
+     "defense": 32
+    },
+    "last": [
+     {
+      "result": "L 17–20",
+      "opponent": "at Minnesota",
+      "opp_record": "(6–5, SP+ #77)"
+     },
+     {
+      "result": "L 19–28",
+      "opponent": "at Ohio State",
+      "opp_record": "(7–4, SP+ #4)"
+     },
+     {
+      "result": "L 10–24",
+      "opponent": "vs Iowa",
+      "opp_record": "(9–2, SP+ #16)"
+     },
+     {
+      "result": "L 26–34",
+      "opponent": "at Oregon",
+      "opp_record": "(8–3, SP+ #14)"
+     }
+    ],
+    "win_pct": 56,
+    "news": [
+     {
+      "text": "Northwestern and quarterback Aidan Chiles face a transfer decision.",
+      "sources": [
+       {
+        "title": "Northwestern, QB Aidan Chiles Face Transfer Decision",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdGJ5NGhPMmN1bUpNYWZ6U1Z4akNidWNjdGp5S0dENFM1czBDN1ltYnFOWXJ3bGRtYzBIVEVJTy03Snk3QUVpd3M4M3A4VkQ4TnY5Q0t3ajNUZ1JIMmljOHdfMVNsX0hRTFVOSmFHaG5WY1J3LXYxUmRRVlh0aGkzVm9aTncteV8yZGc?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 401856758,
+   "anchor": "game-401856758",
+   "start": "2026-11-28T17:45:00+00:00",
+   "day": "Saturday, Nov 28",
+   "time": "11:45 AM CT",
+   "kickoff": "Sat, Nov 28 · 11:45 AM CT",
+   "neutral": false,
+   "venue": "Razorback Stadium, Fayetteville, AR",
+   "final": null,
+   "spread": "LSU −14.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "58°F · Wind 6 mph · Rain or snow 0%",
+   "flags": [],
+   "away": {
+    "name": "LSU",
+    "rank": "",
+    "record": "6–5",
+    "ats": "ATS 4–7",
+    "sp": {
+     "overall": 9,
+     "offense": 15,
+     "defense": 10
+    },
+    "last": [
+     {
+      "result": "L 13–27",
+      "opponent": "at Tennessee",
+      "opp_record": "(9–2, SP+ #11)"
+     },
+     {
+      "result": "L 21–22",
+      "opponent": "vs Texas",
+      "opp_record": "(9–2, SP+ #8)"
+     },
+     {
+      "result": "L 13–31",
+      "opponent": "vs Alabama",
+      "opp_record": "(9–2, SP+ #6)"
+     },
+     {
+      "result": "W 38–17",
+      "opponent": "at Auburn",
+      "opp_record": "(7–4, SP+ #49)"
+     }
+    ],
+    "win_pct": 83,
+    "news": [
+     {
+      "text": "Jackson Harris is listed as questionable on the LSU football versus Arkansas injury report.",
+      "sources": [
+       {
+        "title": "LSU football vs Arkansas injury report | Jackson Harris questionable",
+        "source": "The Daily Advertiser | Lafayette, Louisiana",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVXZMUG5YOVAxQThtb2Y3blJVRDdZYmt1eTBoeHdHQjBtMGNobFNIak05Y3IwT093ZkRkcWJvSlF4ekRjbGhXd3EtemJVQ1hrQXB5Mm93bnFRbEE2RmRJTE03THItSndMNkk2VVkwcUs0Z0s5bWJWY2JrdGRJNldaUXRCb1piMXR0eTFzUGMzbUFsVVBtYm91U21MakJVRC1JQW1SYWVwU3FaS0cyU2lRZy1pR2dTRWdfMXREYThfbTcyQVVfZmNsbFJsSG8?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "An availability report for Arkansas was released for the LSU game week.",
+      "sources": [
+       {
+        "title": "Arkansas Football Availability Report: LSU week (Wednesday)",
+        "source": "On3",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQnEzUF9ubkVqbnJvRUNXaktKdjRVVHpoSXFHX254Ni1TS0JKQVFROUt5bjZYWUoyelNRTWdYYUZlR0tvVXltSnVXS21sVV9GN3NLZHhNYl9BdWEtMVBOaTBnazdKMTU3clBCckU1OXRRUkNCTTJzS2dsYnVsMUhycnBWZF8wTkdhcFhWZ3BHTHFyVWFoVnZQTHkwT1ZONlE?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   "home": {
+    "name": "Arkansas",
+    "rank": "",
+    "record": "4–7",
+    "ats": "ATS 5–6",
+    "sp": {
+     "overall": 76,
+     "offense": 81,
+     "defense": 73
+    },
+    "last": [
+     {
+      "result": "L 3–45",
+      "opponent": "at Texas",
+      "opp_record": "(9–2, SP+ #8)"
+     },
+     {
+      "result": "W 34–6",
+      "opponent": "vs South Carolina",
+      "opp_record": "(6–5, SP+ #30)"
+     },
+     {
+      "result": "L 23–26",
+      "opponent": "at Auburn",
+      "opp_record": "(7–4, SP+ #49)"
+     },
+     {
+      "result": "L 10–34",
+      "opponent": "vs Missouri",
+      "opp_record": "(7–4, SP+ #32)"
+     }
+    ],
+    "win_pct": 17,
+    "news": []
+   }
+  },
+  {
+   "id": 401862837,
+   "anchor": "game-401862837",
+   "start": "2026-11-28T18:00:00+00:00",
+   "day": "Saturday, Nov 28",
+   "time": "12:00 PM CT",
+   "kickoff": "Sat, Nov 28 · 12:00 PM CT",
+   "neutral": false,
+   "venue": "Dowdy-Ficklen Stadium, Greenville, NC",
+   "final": null,
+   "spread": "East Carolina −1.5",
+   "line_source": "DraftKings",
+   "tossup": true,
+   "prob_source": "betting odds",
+   "weather": "58°F · Wind 12 mph · Rain or snow 0%",
+   "flags": [],
+   "away": {
+    "name": "Florida Atlantic",
+    "rank": "",
+    "record": "7–4",
+    "ats": "ATS 7–4",
+    "sp": {
+     "overall": 86,
+     "offense": 35,
+     "defense": 126
+    },
+    "last": [
+     {
+      "result": "W 35–14",
+      "opponent": "vs South Florida",
+      "opp_record": "(6–5, SP+ #60)"
+     },
+     {
+      "result": "L 21–38",
+      "opponent": "at Tulsa",
+      "opp_record": "(7–4, SP+ #64)"
+     },
+     {
+      "result": "W 60–29",
+      "opponent": "vs UTSA",
+      "opp_record": "(9–2, SP+ #61)"
+     },
+     {
+      "result": "L 41–48",
+      "opponent": "at North Texas",
+      "opp_record": "(7–4, SP+ #67)"
+     }
+    ],
+    "win_pct": 48,
+    "news": []
+   },
+   "home": {
+    "name": "East Carolina",
+    "rank": "",
+    "record": "7–4",
+    "ats": "ATS 6–5",
+    "sp": {
+     "overall": 88,
+     "offense": 111,
+     "defense": 51
+    },
+    "last": [
+     {
+      "result": "W 10–6",
+      "opponent": "at Army",
+      "opp_record": "(5–5, SP+ #79)"
+     },
+     {
+      "result": "W 17–16",
+      "opponent": "at Charlotte",
+      "opp_record": "(1–10, SP+ #134)"
+     },
+     {
+      "result": "W 20–17",
+      "opponent": "vs South Florida",
+      "opp_record": "(6–5, SP+ #60)"
+     },
+     {
+      "result": "W 17–9",
+      "opponent": "vs Temple",
+      "opp_record": "(2–9, SP+ #115)"
+     }
+    ],
+    "win_pct": 52,
+    "news": []
+   }
+  },
+  {
+   "id": 401871103,
+   "anchor": "game-401871103",
+   "start": "2026-11-28T18:00:00+00:00",
+   "day": "Saturday, Nov 28",
+   "time": "12:00 PM CT",
+   "kickoff": "Sat, Nov 28 · 12:00 PM CT",
+   "neutral": false,
+   "venue": "S.B. Ballard Stadium, Norfolk, VA",
+   "final": null,
+   "spread": "Old Dominion −6",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "57°F · Wind 12 mph · Rain or snow 0%",
+   "flags": [],
+   "away": {
+    "name": "Southern Miss",
+    "rank": "",
+    "record": "3–8",
+    "ats": "ATS 5–6",
+    "sp": {
+     "overall": 128,
+     "offense": 105,
+     "defense": 132
+    },
+    "last": [
+     {
+      "result": "L 35–40",
+      "opponent": "vs South Alabama",
+      "opp_record": "(6–5, SP+ #107)"
+     },
+     {
+      "result": "L 31–63",
+      "opponent": "at Louisiana Tech",
+      "opp_record": "(9–2, SP+ #53)"
+     },
+     {
+      "result": "L 23–54",
+      "opponent": "vs James Madison",
+      "opp_record": "(8–3, SP+ #35)"
+     },
+     {
+      "result": "W 35–21",
+      "opponent": "at UL Monroe",
+      "opp_record": "(2–9, SP+ #133)"
+     }
+    ],
+    "win_pct": 33,
+    "news": [
+     {
+      "text": "Blake Anderson commented that the clock is ticking for the Southern Miss defensive staff.",
+      "sources": [
+       {
+        "title": "Why Blake Anderson said 'clock is ticking' for Southern Miss defensive staff",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNY2VYajcxSGUxdW5iNkpJaUVGd3pHZTkwY0RSazBMSFUxRXlHcUl3Vlg5RERuU3RCTVFjSnNpSmxhelFXa0xsRDNwOVZUSGF3cDZuQ0UxNktlcHpEcFl4Vl9meS1kSGNoNGZUZ0FfQ0tWY0J6ejN3UzJ3UlR3dUNiMzZsWko?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   "home": {
+    "name": "Old Dominion",
+    "rank": "",
+    "record": "3–8",
+    "ats": "ATS 3–8",
+    "sp": {
+     "overall": 124,
+     "offense": 133,
+     "defense": 81
+    },
+    "last": [
+     {
+      "result": "L 21–29",
+      "opponent": "at UConn",
+      "opp_record": "(6–5, SP+ #70)"
+     },
+     {
+      "result": "W 21–8",
+      "opponent": "at Coastal Carolina",
+      "opp_record": "(4–7, SP+ #101)"
+     },
+     {
+      "result": "L 23–36",
+      "opponent": "vs Marshall",
+      "opp_record": "(6–5, SP+ #116)"
+     },
+     {
+      "result": "L 0–26",
+      "opponent": "at Louisiana Tech",
+      "opp_record": "(9–2, SP+ #53)"
+     }
+    ],
+    "win_pct": 67,
+    "news": []
+   }
+  },
+  {
+   "id": 401871102,
+   "anchor": "game-401871102",
+   "start": "2026-11-28T18:00:00+00:00",
+   "day": "Saturday, Nov 28",
+   "time": "12:00 PM CT",
+   "kickoff": "Sat, Nov 28 · 12:00 PM CT",
+   "neutral": false,
+   "venue": "Malone Stadium, Monroe, LA",
+   "final": null,
+   "spread": "Marshall −5.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "68°F · Wind 12 mph · Rain or snow 0%",
+   "flags": [],
+   "away": {
+    "name": "Marshall",
+    "rank": "",
+    "record": "6–5",
+    "ats": "ATS 3–8",
+    "sp": {
+     "overall": 116,
+     "offense": 99,
+     "defense": 119
+    },
+    "last": [
+     {
+      "result": "W 28–27",
+      "opponent": "vs Georgia State",
+      "opp_record": "(5–6, SP+ #104)"
+     },
+     {
+      "result": "L 16–20",
+      "opponent": "vs App State",
+      "opp_record": "(7–4, SP+ #94)"
+     },
+     {
+      "result": "L 13–49",
+      "opponent": "at Georgia Southern",
+      "opp_record": "(7–4, SP+ #62)"
+     },
+     {
+      "result": "W 36–23",
+      "opponent": "at Old Dominion",
+      "opp_record": "(3–8, SP+ #124)"
+     }
+    ],
+    "win_pct": 64,
+    "news": []
+   },
+   "home": {
+    "name": "UL Monroe",
+    "rank": "",
+    "record": "2–9",
+    "ats": "ATS 4–7",
+    "sp": {
+     "overall": 133,
+     "offense": 128,
+     "defense": 134
+    },
+    "last": [
+     {
+      "result": "L 16–17",
+      "opponent": "at App State",
+      "opp_record": "(7–4, SP+ #94)"
+     },
+     {
+      "result": "L 21–42",
+      "opponent": "vs Louisiana",
+      "opp_record": "(8–3, SP+ #54)"
+     },
+     {
+      "result": "W 19–17",
+      "opponent": "at Arkansas State",
+      "opp_record": "(4–7, SP+ #100)"
+     },
+     {
+      "result": "L 21–35",
+      "opponent": "vs Southern Miss",
+      "opp_record": "(3–8, SP+ #128)"
+     }
+    ],
+    "win_pct": 36,
+    "news": []
+   }
+  },
+  {
+   "id": 401870804,
+   "anchor": "game-401870804",
+   "start": "2026-11-28T18:00:00+00:00",
+   "day": "Saturday, Nov 28",
+   "time": "12:00 PM CT",
+   "kickoff": "Sat, Nov 28 · 12:00 PM CT",
+   "neutral": false,
+   "venue": "Houchens Industries-L.T. Smith Stadium, Bowling Green, KY",
+   "final": null,
+   "spread": "Kennesaw State −3.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "53°F · Wind 15 mph · Rain or snow 0%",
+   "flags": [
+    "Kennesaw State: one win from bowl eligibility"
+   ],
+   "away": {
+    "name": "Kennesaw State",
+    "rank": "",
+    "record": "5–6",
+    "ats": "ATS 8–3",
+    "sp": {
+     "overall": 102,
+     "offense": 101,
+     "defense": 96
+    },
+    "last": [
+     {
+      "result": "W 35–24",
+      "opponent": "vs Florida International",
+      "opp_record": "(4–7, SP+ #108)"
+     },
+     {
+      "result": "W 26–7",
+      "opponent": "at Sam Houston",
+      "opp_record": "(1–10, SP+ #131)"
+     },
+     {
+      "result": "W 42–40",
+      "opponent": "vs Delaware",
+      "opp_record": "(6–5, SP+ #99)"
+     },
+     {
+      "result": "W 44–28",
+      "opponent": "at Middle Tennessee",
+      "opp_record": "(6–5, SP+ #122)"
+     }
+    ],
+    "win_pct": 60,
+    "news": []
+   },
+   "home": {
+    "name": "Western Kentucky",
+    "rank": "",
+    "record": "4–7",
+    "ats": "ATS 5–6",
+    "sp": {
+     "overall": 116,
+     "offense": 102,
+     "defense": 117
+    },
+    "last": [
+     {
+      "result": "L 14–45",
+      "opponent": "at Liberty",
+      "opp_record": "(10–1, SP+ #19)"
+     },
+     {
+      "result": "W 34–24",
+      "opponent": "vs Jacksonville State",
+      "opp_record": "(8–3, SP+ #65)"
+     },
+     {
+      "result": "L 42–51",
+      "opponent": "at Middle Tennessee",
+      "opp_record": "(6–5, SP+ #122)"
+     },
+     {
+      "result": "L 21–35",
+      "opponent": "vs Delaware",
+      "opp_record": "(6–5, SP+ #99)"
+     }
+    ],
+    "win_pct": 40,
+    "news": []
+   }
+  },
+  {
+   "id": 401856875,
+   "anchor": "game-401856875",
+   "start": "2026-11-28T19:00:00+00:00",
+   "day": "Saturday, Nov 28",
+   "time": "1:00 PM CT",
+   "kickoff": "Sat, Nov 28 · 1:00 PM CT",
+   "neutral": false,
+   "venue": "Folsom Field, Boulder, CO",
+   "final": null,
+   "spread": "Colorado −2.5",
+   "line_source": "DraftKings",
+   "tossup": true,
+   "prob_source": "betting odds",
+   "weather": "59°F · Wind 5 mph · Rain 51%",
+   "flags": [],
+   "away": {
+    "name": "UCF",
+    "rank": "",
+    "record": "6–5",
+    "ats": "ATS 7–4",
+    "sp": {
+     "overall": 72,
+     "offense": 74,
+     "defense": 69
+    },
+    "last": [
+     {
+      "result": "W 48–17",
+      "opponent": "vs Iowa State",
+      "opp_record": "(5–6, SP+ #74)"
+     },
+     {
+      "result": "L 13–26",
+      "opponent": "vs Arizona State",
+      "opp_record": "(6–5, SP+ #62)"
+     },
+     {
+      "result": "W 33–32",
+      "opponent": "at Kansas",
+      "opp_record": "(4–7, SP+ #50)"
+     },
+     {
+      "result": "L 9–41",
+      "opponent": "vs Baylor",
+      "opp_record": "(6–5, SP+ #32)"
+     }
+    ],
+    "win_pct": 47,
+    "news": [
+     {
+      "text": "UCF head coach Scott Frost explained the confusing usage of quarterback Rocco Marriott.",
+      "sources": [
+       {
+        "title": "UCF HC Scott Frost Explains Confusing Usage of QB Rocco Marriott",
+        "source": "Heavy.com",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTXZOTFdLMFFlR0RmeHhGc2xkV0RnUTAzRi1Say1raXViaTJqcHJLZElwYWw4S1pVa1QzcjNoc3RySGt6cU5MUGJQSWhXMTB0R0dzX1Q3TXRvNDJzWWlZXzJENVZ1S1pLM3JWcGR5TWFuQ1U1a0hpOFkwQkxHME5oc3FpUVB3Y0RjbUY3ZXdJUmJPNVBhQ3h0RUIweEw?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   "home": {
+    "name": "Colorado",
+    "rank": "",
+    "record": "4–7",
+    "ats": "ATS 3–7–1",
+    "sp": {
+     "overall": 93,
+     "offense": 88,
+     "defense": 81
+    },
+    "last": [
+     {
+      "result": "L 28–35",
+      "opponent": "at Cincinnati",
+      "opp_record": "(6–5, SP+ #72)"
+     },
+     {
+      "result": "W 42–32",
+      "opponent": "vs Houston",
+      "opp_record": "(8–3, SP+ #25)"
+     },
+     {
+      "result": "L 10–20",
+      "opponent": "at Arizona State",
+      "opp_record": "(6–5, SP+ #62)"
+     },
+     {
+      "result": "W 27–24",
+      "opponent": "vs Kansas State",
+      "opp_record": "(4–7, SP+ #52)"
+     }
+    ],
+    "win_pct": 53,
+    "news": [
+     {
+      "text": "Colorado released injury reports and participation updates ahead of their game against UCF.",
+      "sources": [
+       {
+        "title": "Colorado Buffaloes' Injury Report vs. UCF Presents Final Concerns to Monitor",
+        "source": "Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSjd2M2ItbTVyTFBlLVRGNWxmeVdqdHpyTVJwMTlodlVUZGZXc20yei1pQTVOQWZJZ3ExSm8zZ21seEZNdmJORVBSWEp5SHQ4bGliUlZkdmYtUGgzdllfVUFTaDAxQVMzYVh1OEVFRDRPTmhmM2NLZ3A3LXAwQXgtSzMzd2ZmaTNraVZRWVc4dS1zWmJaZU5TQjF1NnVyODFFdXRPZTZkUQ?oc=5"
+       },
+       {
+        "title": "Colorado football injury update: First participation report for game vs. UCF",
+        "source": "On3",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeTNLVGstRGpac2lYbTNYeUdMMTR6SkNBMk9FUXJ1a3NCcXF5QUxaU3lfdzhaQ3RHSEtrdWVQdFJGb2dVbzRaMGU2WmhQN2dOYWFFWWRiLVB6ZDFvc0hhMDktU3pXZnJLYUxPOTVVaWtiTWMxNjluVWpVNkFFVHgwVkZPOGI0V1NsbUN0Ny1tVUtUUnlWZVkxY2lDV3NwSGMzdThUdEtYNHg4ekVKcWd1Uml4dDlmbExR?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 401871082,
+   "anchor": "game-401871082",
+   "start": "2026-11-28T19:00:00+00:00",
+   "day": "Saturday, Nov 28",
+   "time": "1:00 PM CT",
+   "kickoff": "Sat, Nov 28 · 1:00 PM CT",
+   "neutral": false,
+   "venue": "Pitbull Stadium, Miami, FL",
+   "final": null,
+   "spread": "Florida International −11.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "74°F · Wind 4 mph · Rain or snow 0%",
+   "flags": [],
+   "away": {
+    "name": "Sam Houston",
+    "rank": "",
+    "record": "1–10",
+    "ats": "ATS 4–7",
+    "sp": {
+     "overall": 131,
+     "offense": 136,
+     "defense": 114
+    },
+    "last": [
+     {
+      "result": "L 28–31",
+      "opponent": "vs Middle Tennessee",
+      "opp_record": "(6–5, SP+ #122)"
+     },
+     {
+      "result": "L 7–26",
+      "opponent": "vs Kennesaw State",
+      "opp_record": "(5–6, SP+ #102)"
+     },
+     {
+      "result": "L 14–47",
+      "opponent": "at Jacksonville State",
+      "opp_record": "(8–3, SP+ #65)"
+     },
+     {
+      "result": "L 3–24",
+      "opponent": "at Missouri State",
+      "opp_record": "(4–7, SP+ #121)"
+     }
+    ],
+    "win_pct": 21,
+    "news": []
+   },
+   "home": {
+    "name": "Florida International",
+    "rank": "",
+    "record": "4–7",
+    "ats": "ATS 3–7–1",
+    "sp": {
+     "overall": 108,
+     "offense": 123,
+     "defense": 72
+    },
+    "last": [
+     {
+      "result": "L 24–35",
+      "opponent": "at Kennesaw State",
+      "opp_record": "(5–6, SP+ #102)"
+     },
+     {
+      "result": "L 16–24",
+      "opponent": "at Delaware",
+      "opp_record": "(6–5, SP+ #99)"
+     },
+     {
+      "result": "W 23–20",
+      "opponent": "vs Missouri State",
+      "opp_record": "(4–7, SP+ #121)"
+     },
+     {
+      "result": "L 10–49",
+      "opponent": "at Liberty",
+      "opp_record": "(10–1, SP+ #19)"
+     }
+    ],
+    "win_pct": 79,
+    "news": []
+   }
+  },
+  {
+   "id": 401869959,
+   "anchor": "game-401869959",
+   "start": "2026-11-28T19:00:00+00:00",
+   "day": "Saturday, Nov 28",
+   "time": "1:00 PM CT",
+   "kickoff": "Sat, Nov 28 · 1:00 PM CT",
+   "neutral": false,
+   "venue": "Center Parc Stadium, Atlanta, GA",
+   "final": null,
+   "spread": "Louisiana −5.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "61°F · Wind 9 mph · Rain or snow 0%",
+   "flags": [
+    "Georgia State: one win from bowl eligibility"
+   ],
+   "away": {
+    "name": "Louisiana",
+    "rank": "",
+    "record": "8–3",
+    "ats": "ATS 7–3–1",
+    "sp": {
+     "overall": 54,
+     "offense": 42,
+     "defense": 67
+    },
+    "last": [
+     {
+      "result": "W 38–24",
+      "opponent": "vs Coastal Carolina",
+      "opp_record": "(4–7, SP+ #101)"
+     },
+     {
+      "result": "W 42–21",
+      "opponent": "at UL Monroe",
+      "opp_record": "(2–9, SP+ #133)"
+     },
+     {
+      "result": "W 28–26",
+      "opponent": "vs South Alabama",
+      "opp_record": "(6–5, SP+ #107)"
+     },
+     {
+      "result": "L 31–35",
+      "opponent": "at Southern Miss",
+      "opp_record": "(3–8, SP+ #128)"
+     }
+    ],
+    "win_pct": 64,
+    "news": []
+   },
+   "home": {
+    "name": "Georgia State",
+    "rank": "",
+    "record": "5–6",
+    "ats": "ATS 7–4",
+    "sp": {
+     "overall": 104,
+     "offense": 78,
+     "defense": 122
+    },
+    "last": [
+     {
+      "result": "L 27–28",
+      "opponent": "at Marshall",
+      "opp_record": "(6–5, SP+ #116)"
+     },
+     {
+      "result": "L 17–34",
+      "opponent": "vs Georgia Southern",
+      "opp_record": "(7–4, SP+ #62)"
+     },
+     {
+      "result": "W 39–23",
+      "opponent": "at App State",
+      "opp_record": "(7–4, SP+ #94)"
+     },
+     {
+      "result": "L 20–31",
+      "opponent": "vs Coastal Carolina",
+      "opp_record": "(4–7, SP+ #101)"
+     }
+    ],
+    "win_pct": 36,
+    "news": []
+   }
+  },
+  {
+   "id": 401856878,
+   "anchor": "game-401856878",
+   "start": "2026-11-28T19:00:00+00:00",
+   "day": "Saturday, Nov 28",
+   "time": "1:00 PM CT",
+   "kickoff": "Sat, Nov 28 · 1:00 PM CT",
+   "neutral": false,
+   "venue": "Jack Trice Stadium, Ames, IA",
+   "final": null,
+   "spread": "Iowa State −3.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "51°F · Wind 10 mph · Rain or snow 8%",
+   "flags": [
+    "Iowa State: one win from bowl eligibility"
+   ],
+   "away": {
+    "name": "Kansas State",
+    "rank": "",
+    "record": "4–7",
+    "ats": "ATS 5–5–1",
+    "sp": {
+     "overall": 52,
+     "offense": 48,
+     "defense": 63
+    },
+    "last": [
+     {
+      "result": "L 28–35",
+      "opponent": "vs Arizona",
+      "opp_record": "(8–3, SP+ #20)"
+     },
+     {
+      "result": "L 10–20",
+      "opponent": "at TCU",
+      "opp_record": "(5–6, SP+ #40)"
+     },
+     {
+      "result": "L 28–66",
+      "opponent": "vs Oklahoma State",
+      "opp_record": "(7–4, SP+ #25)"
+     },
+     {
+      "result": "L 24–27",
+      "opponent": "at Colorado",
+      "opp_record": "(4–7, SP+ #93)"
+     }
+    ],
+    "win_pct": 38,
+    "news": [
+     {
+      "text": "Kansas State quarterback Duff's status is day-to-day heading into the Farmageddon game against Iowa State.",
+      "sources": [
+       {
+        "title": "K-State's QB Duff's status \"day-to-day\" heading into Farmageddon",
+        "source": "themercury.com",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPeTE4SHZMc0xtc3Zsejk4NWJvZGNPZlhKbUhLcFBYaDdhclBXSWI1VUhqeGl3UzB5WTdKSTlHXzdEVjl4YkFULS1ZNU1sRWZVb1dvMUF2TFhIUEpnM3pCNEROQXpnR2hjd3NrMTNhTWZ6bld2SWZmVldQYnkzSDV0aUNfMXoyODA4TC1pMVZRdjQ3alp2RFFCOEFjd0hoblJUR01RT3hXSlFYa2NIa3NkSHBtOV9MSHcyQ3lQU0N3NTlWd1RGOGw2WEpyejQ2TEdTWVJJN3FsQnJKLUJ0NjRzOXV3?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   "home": {
+    "name": "Iowa State",
+    "rank": "",
+    "record": "5–6",
+    "ats": "ATS 4–6–1",
+    "sp": {
+     "overall": 74,
+     "offense": 59,
+     "defense": 89
+    },
+    "last": [
+     {
+      "result": "L 17–48",
+      "opponent": "at UCF",
+      "opp_record": "(6–5, SP+ #72)"
+     },
+     {
+      "result": "W 41–13",
+      "opponent": "vs Cincinnati",
+      "opp_record": "(6–5, SP+ #72)"
+     },
+     {
+      "result": "L 31–42",
+      "opponent": "at Baylor",
+      "opp_record": "(6–5, SP+ #32)"
+     },
+     {
+      "result": "W 51–49",
+      "opponent": "vs Oklahoma State",
+      "opp_record": "(7–4, SP+ #25)"
+     }
+    ],
+    "win_pct": 62,
+    "news": []
+   }
+  },
+  {
+   "id": 401869947,
+   "anchor": "game-401869947",
+   "start": "2026-11-28T19:00:00+00:00",
+   "day": "Saturday, Nov 28",
+   "time": "1:00 PM CT",
+   "kickoff": "Sat, Nov 28 · 1:00 PM CT",
+   "neutral": false,
+   "venue": "Bridgeforth Stadium, Harrisonburg, VA",
+   "final": null,
+   "spread": "James Madison −17.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "54°F · Wind 13 mph · Rain or snow 0%",
+   "flags": [
+    "James Madison: off a bye week"
+   ],
+   "away": {
+    "name": "Coastal Carolina",
+    "rank": "",
+    "record": "4–7",
+    "ats": "ATS 5–6",
+    "sp": {
+     "overall": 101,
+     "offense": 96,
+     "defense": 103
+    },
+    "last": [
+     {
+      "result": "L 24–38",
+      "opponent": "at Louisiana",
+      "opp_record": "(8–3, SP+ #54)"
+     },
+     {
+      "result": "W 28–21",
+      "opponent": "vs Arkansas State",
+      "opp_record": "(4–7, SP+ #100)"
+     },
+     {
+      "result": "L 8–21",
+      "opponent": "vs Old Dominion",
+      "opp_record": "(3–8, SP+ #124)"
+     },
+     {
+      "result": "W 31–20",
+      "opponent": "at Georgia State",
+      "opp_record": "(5–6, SP+ #104)"
+     }
+    ],
+    "win_pct": 14,
+    "news": []
+   },
+   "home": {
+    "name": "James Madison",
+    "rank": "",
+    "record": "8–3",
+    "ats": "ATS 7–4",
+    "sp": {
+     "overall": 35,
+     "offense": 28,
+     "defense": 39
+    },
+    "last": [
+     {
+      "result": "L 22–46",
+      "opponent": "at UConn",
+      "opp_record": "(6–5, SP+ #70)"
+     },
+     {
+      "result": "W 54–23",
+      "opponent": "at Southern Miss",
+      "opp_record": "(3–8, SP+ #128)"
+     },
+     {
+      "result": "L 21–24",
+      "opponent": "vs Troy",
+      "opp_record": "(4–7, SP+ #123)"
+     },
+     {
+      "result": "L 31–34",
+      "opponent": "at App State",
+      "opp_record": "(7–4, SP+ #94)"
+     }
+    ],
+    "win_pct": 86,
+    "news": []
+   }
+  },
+  {
+   "id": 401871083,
+   "anchor": "game-401871083",
+   "start": "2026-11-28T19:00:00+00:00",
+   "day": "Saturday, Nov 28",
+   "time": "1:00 PM CT",
+   "kickoff": "Sat, Nov 28 · 1:00 PM CT",
+   "neutral": false,
+   "venue": "Johnny \"Red\" Floyd Stadium, Murfreesboro, TN",
+   "final": null,
+   "spread": "Middle Tennessee −3",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "56°F · Wind 13 mph · Rain or snow 0%",
+   "flags": [],
+   "away": {
+    "name": "New Mexico State",
+    "rank": "",
+    "record": "3–8",
+    "ats": "ATS 4–7",
+    "sp": {
+     "overall": 125,
+     "offense": 126,
+     "defense": 104
+    },
+    "last": [
+     {
+      "result": "L 30–42",
+      "opponent": "vs Delaware",
+      "opp_record": "(6–5, SP+ #99)"
+     },
+     {
+      "result": "L 21–27",
+      "opponent": "at Missouri State",
+      "opp_record": "(4–7, SP+ #121)"
+     },
+     {
+      "result": "L 14–30",
+      "opponent": "vs Liberty",
+      "opp_record": "(10–1, SP+ #19)"
+     },
+     {
+      "result": "L 0–24",
+      "opponent": "vs Jacksonville State",
+      "opp_record": "(8–3, SP+ #65)"
+     }
+    ],
+    "win_pct": 41,
+    "news": []
+   },
+   "home": {
+    "name": "Middle Tennessee",
+    "rank": "",
+    "record": "6–5",
+    "ats": "ATS 7–4",
+    "sp": {
+     "overall": 122,
+     "offense": 99,
+     "defense": 129
+    },
+    "last": [
+     {
+      "result": "W 31–28",
+      "opponent": "at Sam Houston",
+      "opp_record": "(1–10, SP+ #131)"
+     },
+     {
+      "result": "L 23–28",
+      "opponent": "at Liberty",
+      "opp_record": "(10–1, SP+ #19)"
+     },
+     {
+      "result": "W 51–42",
+      "opponent": "vs Western Kentucky",
+      "opp_record": "(4–7, SP+ #116)"
+     },
+     {
+      "result": "L 28–44",
+      "opponent": "vs Kennesaw State",
+      "opp_record": "(5–6, SP+ #102)"
+     }
+    ],
+    "win_pct": 59,
+    "news": []
+   }
+  },
+  {
+   "id": 401871063,
+   "anchor": "game-401871063",
+   "start": "2026-11-28T19:00:00+00:00",
+   "day": "Saturday, Nov 28",
+   "time": "1:00 PM CT",
+   "kickoff": "Sat, Nov 28 · 1:00 PM CT",
+   "neutral": false,
+   "venue": "Plaster Sports Complex, Springfield, MO",
+   "final": null,
+   "spread": "Liberty −17.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "56°F · Wind 4 mph · Rain or snow 0%",
+   "flags": [
+    "Liberty: ranked #21 (AP)"
+   ],
+   "away": {
+    "name": "Liberty",
+    "rank": "#21",
+    "record": "10–1",
+    "ats": "ATS 8–3",
+    "sp": {
+     "overall": 19,
+     "offense": 28,
+     "defense": 21
+    },
+    "last": [
+     {
+      "result": "W 45–14",
+      "opponent": "vs Western Kentucky",
+      "opp_record": "(4–7, SP+ #116)"
+     },
+     {
+      "result": "W 28–23",
+      "opponent": "vs Middle Tennessee",
+      "opp_record": "(6–5, SP+ #122)"
+     },
+     {
+      "result": "W 30–14",
+      "opponent": "at New Mexico State",
+      "opp_record": "(3–8, SP+ #125)"
+     },
+     {
+      "result": "W 49–10",
+      "opponent": "vs Florida International",
+      "opp_record": "(4–7, SP+ #108)"
+     }
+    ],
+    "win_pct": 86,
+    "news": [
+     {
+      "text": "Liberty was hit with NCAA tampering penalties ahead of their season finale.",
+      "sources": [
+       {
+        "title": "Wyoming, Liberty Hit With NCAA Tampering Penalties Ahead Of Season Finales",
+        "source": "FOX Sports",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPS0ItZnVvenZ6Z1VVQmhvVnBvTEZkUVNYOV84aWZ0M3pFRWhYMmdJU0sxSnlaWE9kQ2ZDaE5Ic0JMeEgwRUV5dDFMWnI1SmxLMkRQLXUxb1RadTlWc1d5dllsSUZQcVRMQWp3djZadGFRbWRXYkRmdFJJYlFMaWVIYzBqb0dVOTdLYkhEVWQ0ZHJneDVMS3VHMmtLSlNiUmZManFrLTBaYnVVLTB4b2t4MlFfM0hZWnpxX3ZubE00bkNDRm4tdWVvcVZNamhqLWlI?oc=5"
+       },
+       {
+        "title": "NCAA Announces Decision to Punish College Football Program Over Tampering Violations",
+        "source": "Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQN0x6dTV4RmpEZkROWEg0ekNISG4xWG8tMC1hZ19ucUZzRGlLbGU3R0puNUlKT1JMVEE0ZExiRUd1dHl2SzZIc3pDUm54dnhsdWRDUXBWT2ZGTzFkOGhMTkhPNGdQQlNPQTlHbHZTbms3Q0o4M3FnbkM1RWhhTlJOZW5HcDM2OTJVR09WQWpOYkFuMEItMGRXc0N6cEJtdXZCV1Nwd0pFSUlPeXRZTFZMMUMyTm1EQXY3RzZmMndXNHEwUkRHZzROc3JNYk1fc3lIZ2pYRHNVVkpfbjg4Y0E?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   "home": {
+    "name": "Missouri State",
+    "rank": "",
+    "record": "4–7",
+    "ats": "ATS 7–4",
+    "sp": {
+     "overall": 121,
+     "offense": 113,
+     "defense": 111
+    },
+    "last": [
+     {
+      "result": "L 20–25",
+      "opponent": "at Jacksonville State",
+      "opp_record": "(8–3, SP+ #65)"
+     },
+     {
+      "result": "W 27–21",
+      "opponent": "vs New Mexico State",
+      "opp_record": "(3–8, SP+ #125)"
+     },
+     {
+      "result": "L 20–23",
+      "opponent": "at Florida International",
+      "opp_record": "(4–7, SP+ #108)"
+     },
+     {
+      "result": "W 24–3",
+      "opponent": "vs Sam Houston",
+      "opp_record": "(1–10, SP+ #131)"
+     }
+    ],
+    "win_pct": 14,
+    "news": []
+   }
+  },
+  {
+   "id": 401862841,
+   "anchor": "game-401862841",
+   "start": "2026-11-28T19:00:00+00:00",
+   "day": "Saturday, Nov 28",
+   "time": "1:00 PM CT",
+   "kickoff": "Sat, Nov 28 · 1:00 PM CT",
+   "neutral": false,
+   "venue": "Rice Stadium, Houston, TX",
+   "final": null,
+   "spread": "Army −6",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "74°F · Wind 14 mph · Rain or snow 3%",
+   "flags": [
+    "Army: one win from bowl eligibility"
+   ],
+   "away": {
+    "name": "Army",
+    "rank": "",
+    "record": "5–5",
+    "ats": "ATS 3–6–1",
+    "sp": {
+     "overall": 79,
+     "offense": 46,
+     "defense": 108
+    },
+    "last": [
+     {
+      "result": "L 6–10",
+      "opponent": "vs East Carolina",
+      "opp_record": "(7–4, SP+ #88)"
+     },
+     {
+      "result": "L 21–24",
+      "opponent": "vs Air Force",
+      "opp_record": "(9–2, SP+ #65)"
+     },
+     {
+      "result": "L 22–49",
+      "opponent": "at Memphis",
+      "opp_record": "(8–3, SP+ #36)"
+     },
+     {
+      "result": "W 38–35",
+      "opponent": "at Tulsa",
+      "opp_record": "(7–4, SP+ #64)"
+     }
+    ],
+    "win_pct": 64,
+    "news": []
+   },
+   "home": {
+    "name": "Rice",
+    "rank": "",
+    "record": "2–9",
+    "ats": "ATS 5–6",
+    "sp": {
+     "overall": 126,
+     "offense": 115,
+     "defense": 123
+    },
+    "last": [
+     {
+      "result": "W 31–27",
+      "opponent": "at Temple",
+      "opp_record": "(2–9, SP+ #115)"
+     },
+     {
+      "result": "L 17–20",
+      "opponent": "vs Tulane",
+      "opp_record": "(6–5, SP+ #112)"
+     },
+     {
+      "result": "L 23–52",
+      "opponent": "at North Texas",
+      "opp_record": "(7–4, SP+ #67)"
+     },
+     {
+      "result": "L 49–51",
+      "opponent": "at Florida Atlantic",
+      "opp_record": "(7–4, SP+ #86)"
+     }
+    ],
+    "win_pct": 36,
+    "news": []
+   }
+  },
+  {
+   "id": 401869939,
+   "anchor": "game-401869939",
+   "start": "2026-11-28T20:00:00+00:00",
+   "day": "Saturday, Nov 28",
+   "time": "2:00 PM CT",
+   "kickoff": "Sat, Nov 28 · 2:00 PM CT",
+   "neutral": false,
+   "venue": "Centennial Bank Stadium, Jonesboro, AR",
+   "final": null,
+   "spread": "Arkansas State −3.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "62°F · Wind 8 mph · Rain or snow 0%",
+   "flags": [],
+   "away": {
+    "name": "Troy",
+    "rank": "",
+    "record": "4–7",
+    "ats": "ATS 3–8",
+    "sp": {
+     "overall": 123,
+     "offense": 125,
+     "defense": 97
+    },
+    "last": [
+     {
+      "result": "L 7–45",
+      "opponent": "vs Georgia Southern",
+      "opp_record": "(7–4, SP+ #62)"
+     },
+     {
+      "result": "L 14–27",
+      "opponent": "at South Alabama",
+      "opp_record": "(6–5, SP+ #107)"
+     },
+     {
+      "result": "L 17–41",
+      "opponent": "vs Louisiana Tech",
+      "opp_record": "(9–2, SP+ #53)"
+     },
+     {
+      "result": "W 24–21",
+      "opponent": "at James Madison",
+      "opp_record": "(8–3, SP+ #35)"
+     }
+    ],
+    "win_pct": 38,
+    "news": []
+   },
+   "home": {
+    "name": "Arkansas State",
+    "rank": "",
+    "record": "4–7",
+    "ats": "ATS 4–7",
+    "sp": {
+     "overall": 100,
+     "offense": 83,
+     "defense": 106
+    },
+    "last": [
+     {
+      "result": "L 3–48",
+      "opponent": "at Louisiana Tech",
+      "opp_record": "(9–2, SP+ #53)"
+     },
+     {
+      "result": "L 21–28",
+      "opponent": "at Coastal Carolina",
+      "opp_record": "(4–7, SP+ #101)"
+     },
+     {
+      "result": "L 17–19",
+      "opponent": "vs UL Monroe",
+      "opp_record": "(2–9, SP+ #133)"
+     },
+     {
+      "result": "W 38–32",
+      "opponent": "vs Georgia State",
+      "opp_record": "(5–6, SP+ #104)"
+     }
+    ],
+    "win_pct": 62,
+    "news": []
+   }
+  },
+  {
+   "id": 401856764,
+   "anchor": "game-401856764",
+   "start": "2026-11-28T20:00:00+00:00",
+   "day": "Saturday, Nov 28",
+   "time": "2:00 PM CT",
+   "kickoff": "Sat, Nov 28 · 2:00 PM CT",
+   "neutral": false,
+   "venue": "Memorial Stadium (Clemson, SC), Clemson, SC",
+   "final": null,
+   "spread": "South Carolina −6",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "63°F · Wind 10 mph · Rain or snow 0%",
+   "flags": [],
+   "away": {
+    "name": "South Carolina",
+    "rank": "",
+    "record": "6–5",
+    "ats": "ATS 5–6",
+    "sp": {
+     "overall": 30,
+     "offense": 33,
+     "defense": 36
+    },
+    "last": [
+     {
+      "result": "L 6–34",
+      "opponent": "vs Georgia",
+      "opp_record": "(10–1, SP+ #1)"
+     },
+     {
+      "result": "L 6–34",
+      "opponent": "at Arkansas",
+      "opp_record": "(4–7, SP+ #76)"
+     },
+     {
+      "result": "W 17–9",
+      "opponent": "vs Texas A&M",
+      "opp_record": "(4–7, SP+ #44)"
+     },
+     {
+      "result": "W 42–25",
+      "opponent": "at Oklahoma",
+      "opp_record": "(7–4, SP+ #41)"
+     }
+    ],
+    "win_pct": 67,
+    "news": []
+   },
+   "home": {
+    "name": "Clemson",
+    "rank": "",
+    "record": "7–4",
+    "ats": "ATS 5–6",
+    "sp": {
+     "overall": 68,
+     "offense": 110,
+     "defense": 28
+    },
+    "last": [
+     {
+      "result": "W 20–10",
+      "opponent": "at Duke",
+      "opp_record": "(7–4, SP+ #28)"
+     },
+     {
+      "result": "L 6–20",
+      "opponent": "vs Georgia Tech",
+      "opp_record": "(3–8, SP+ #97)"
+     },
+     {
+      "result": "W 18–13",
+      "opponent": "at Syracuse",
+      "opp_record": "(5–6, SP+ #83)"
+     },
+     {
+      "result": "W 36–24",
+      "opponent": "at Florida State",
+      "opp_record": "(5–6, SP+ #48)"
+     }
+    ],
+    "win_pct": 33,
+    "news": []
+   }
+  },
+  {
+   "id": 401858317,
+   "anchor": "game-401858317",
+   "start": "2026-11-28T20:00:00+00:00",
+   "day": "Saturday, Nov 28",
+   "time": "2:00 PM CT",
+   "kickoff": "Sat, Nov 28 · 2:00 PM CT",
+   "neutral": false,
+   "venue": "Lane Stadium, Blacksburg, VA",
+   "final": null,
+   "spread": "Virginia Tech −3",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "48°F · Wind 10 mph · Rain or snow 0%",
+   "flags": [],
+   "away": {
+    "name": "Virginia",
+    "rank": "",
+    "record": "6–5",
+    "ats": "ATS 5–5–1",
+    "sp": {
+     "overall": 56,
+     "offense": 79,
+     "defense": 37
+    },
+    "last": [
+     {
+      "result": "W 41–24",
+      "opponent": "vs North Carolina",
+      "opp_record": "(5–6, SP+ #50)"
+     },
+     {
+      "result": "W 36–7",
+      "opponent": "vs California",
+      "opp_record": "(3–8, SP+ #119)"
+     },
+     {
+      "result": "L 7–51",
+      "opponent": "at Wake Forest",
+      "opp_record": "(10–1, SP+ #7)"
+     },
+     {
+      "result": "L 16–19",
+      "opponent": "vs Duke",
+      "opp_record": "(7–4, SP+ #28)"
+     }
+    ],
+    "win_pct": 42,
+    "news": []
+   },
+   "home": {
+    "name": "Virginia Tech",
+    "rank": "",
+    "record": "6–5",
+    "ats": "ATS 6–5",
+    "sp": {
+     "overall": 59,
+     "offense": 44,
+     "defense": 69
+    },
+    "last": [
+     {
+      "result": "L 20–28",
+      "opponent": "at Miami",
+      "opp_record": "(10–1, SP+ #3)"
+     },
+     {
+      "result": "L 22–40",
+      "opponent": "vs Stanford",
+      "opp_record": "(6–5, SP+ #106)"
+     },
+     {
+      "result": "L 28–51",
+      "opponent": "at SMU",
+      "opp_record": "(7–4, SP+ #28)"
+     },
+     {
+      "result": "W 20–16",
+      "opponent": "at Clemson",
+      "opp_record": "(7–4, SP+ #68)"
+     }
+    ],
+    "win_pct": 58,
+    "news": [
+     {
+      "text": "Virginia Tech released its first availability report for the Commonwealth Clash.",
+      "sources": [
+       {
+        "title": "Virginia Tech football: Hokies first availability report for Commonwealth Clash",
+        "source": "Gobbler Country",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPczh4TjBsMm0wRHI5NmNnUzRvWjB2NklBdGQ0cFFXTGRiSktzeHlwaUNpY25MN3pzUkxiSVYwMXA1cDRGdS1KNDNBbmVWMmxmcTdJMHZoRGdRRmF0YmMybmJIb25sSVVjeDVXaUVNS1BRUG0tZ0dSN3dtRUFzR3VQU2Mwa3JUQ1FLcUwzLUxfc05uTDFtZ29oRFdqcTRzMmFvOFNTM3RMaUZfemdzSS05SkJNSm00d1NDajAxWW5Jb3RfRkkwSWp4RTE0TFNUaVhoWlBkNw?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 401856876,
+   "anchor": "game-401856876",
+   "start": "2026-11-28T20:30:00+00:00",
+   "day": "Saturday, Nov 28",
+   "time": "2:30 PM CT",
+   "kickoff": "Sat, Nov 28 · 2:30 PM CT",
+   "neutral": false,
+   "venue": "LaVell Edwards Stadium, Provo, UT",
+   "final": null,
+   "spread": "BYU −15.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "42°F · Wind 4 mph · Rain or snow 10%",
+   "flags": [
+    "BYU: ranked #10 (CFP)"
+   ],
+   "away": {
+    "name": "Cincinnati",
+    "rank": "",
+    "record": "6–5",
+    "ats": "ATS 6–5",
+    "sp": {
+     "overall": 72,
+     "offense": 31,
+     "defense": 110
+    },
+    "last": [
+     {
+      "result": "W 35–28",
+      "opponent": "vs Colorado",
+      "opp_record": "(4–7, SP+ #93)"
+     },
+     {
+      "result": "L 13–41",
+      "opponent": "at Iowa State",
+      "opp_record": "(5–6, SP+ #74)"
+     },
+     {
+      "result": "L 24–31",
+      "opponent": "at Houston",
+      "opp_record": "(8–3, SP+ #25)"
+     },
+     {
+      "result": "L 25–49",
+      "opponent": "vs Utah",
+      "opp_record": "(11–0, SP+ #10)"
+     }
+    ],
+    "win_pct": 16,
+    "news": null
+   },
+   "home": {
+    "name": "BYU",
+    "rank": "#10",
+    "record": "9–2",
+    "ats": "ATS 7–4",
+    "sp": {
+     "overall": 15,
+     "offense": 24,
+     "defense": 18
+    },
+    "last": [
+     {
+      "result": "W 31–29",
+      "opponent": "at Kansas",
+      "opp_record": "(4–7, SP+ #50)"
+     },
+     {
+      "result": "W 28–7",
+      "opponent": "vs Baylor",
+      "opp_record": "(6–5, SP+ #32)"
+     },
+     {
+      "result": "L 20–28",
+      "opponent": "at Utah",
+      "opp_record": "(11–0, SP+ #10)"
+     },
+     {
+      "result": "W 27–20",
+      "opponent": "vs Arizona State",
+      "opp_record": "(6–5, SP+ #62)"
+     }
+    ],
+    "win_pct": 84,
+    "news": [
+     {
+      "text": "BYU has released an availability report for the upcoming home game against Cincinnati.",
+      "sources": [
+       {
+        "title": "BYU football availability report for home finale against Cincinnati",
+        "source": "KSL Sports",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTWZMck5BSTVZSlZwQ2lQbHRJeWpYaFZ2ei15dFl6ZkZMY05UakFWSjhOV0lCV2RhYWJyY3JBRUJqU21zajRRa2pRSlVEV3o1Vnl6aUNIek5RYXdhdUtjUWxOa1p5bW5NQlZ2TDY1QWtaNldackp6NXNPbWNISmNkYk9wdHlGS3dOYkE?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 401866475,
+   "anchor": "game-401866475",
+   "start": "2026-11-28T20:30:00+00:00",
+   "day": "Saturday, Nov 28",
+   "time": "2:30 PM CT",
+   "kickoff": "Sat, Nov 28 · 2:30 PM CT",
+   "neutral": false,
+   "venue": "Doyt L. Perry Stadium, Bowling Green, OH",
+   "final": null,
+   "spread": "Bowling Green −3",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "47°F · Wind 15 mph · Rain or snow 1%",
+   "flags": [
+    "Massachusetts: one win from bowl eligibility"
+   ],
+   "away": {
+    "name": "Massachusetts",
+    "rank": "",
+    "record": "5–6",
+    "ats": "ATS 4–7",
+    "sp": {
+     "overall": 109,
+     "offense": 118,
+     "defense": 93
+    },
+    "last": [
+     {
+      "result": "L 33–34",
+      "opponent": "vs Akron",
+      "opp_record": "(2–9, SP+ #135)"
+     },
+     {
+      "result": "L 0–24",
+      "opponent": "at Toledo",
+      "opp_record": "(9–2, SP+ #54)"
+     },
+     {
+      "result": "W 31–30",
+      "opponent": "vs Ball State",
+      "opp_record": "(3–8, SP+ #130)"
+     },
+     {
+      "result": "L 16–35",
+      "opponent": "at UConn",
+      "opp_record": "(6–5, SP+ #70)"
+     }
+    ],
+    "win_pct": 41,
+    "news": []
+   },
+   "home": {
+    "name": "Bowling Green",
+    "rank": "",
+    "record": "3–8",
+    "ats": "ATS 5–6",
+    "sp": {
+     "overall": 127,
+     "offense": 127,
+     "defense": 116
+    },
+    "last": [
+     {
+      "result": "L 0–19",
+      "opponent": "at Toledo",
+      "opp_record": "(9–2, SP+ #54)"
+     },
+     {
+      "result": "W 33–28",
+      "opponent": "vs Kent State",
+      "opp_record": "(3–9, SP+ #132)"
+     },
+     {
+      "result": "L 10–23",
+      "opponent": "at Western Michigan",
+      "opp_record": "(8–4, SP+ #68)"
+     },
+     {
+      "result": "L 24–31",
+      "opponent": "at Buffalo",
+      "opp_record": "(8–3, SP+ #105)"
+     }
+    ],
+    "win_pct": 59,
+    "news": []
+   }
+  },
+  {
+   "id": 401871062,
+   "anchor": "game-401871062",
+   "start": "2026-11-28T20:30:00+00:00",
+   "day": "Saturday, Nov 28",
+   "time": "2:30 PM CT",
+   "kickoff": "Sat, Nov 28 · 2:30 PM CT",
+   "neutral": false,
+   "venue": "Delaware Stadium, Newark, DE",
+   "final": null,
+   "spread": "Delaware −2.5",
+   "line_source": "DraftKings",
+   "tossup": true,
+   "prob_source": "betting odds",
+   "weather": "53°F · Wind 11 mph · Rain or snow 0%",
+   "flags": [],
+   "away": {
+    "name": "Jacksonville State",
+    "rank": "",
+    "record": "8–3",
+    "ats": "ATS 5–5–1",
+    "sp": {
+     "overall": 65,
+     "offense": 63,
+     "defense": 62
+    },
+    "last": [
+     {
+      "result": "W 25–20",
+      "opponent": "vs Missouri State",
+      "opp_record": "(4–7, SP+ #121)"
+     },
+     {
+      "result": "L 24–34",
+      "opponent": "at Western Kentucky",
+      "opp_record": "(4–7, SP+ #116)"
+     },
+     {
+      "result": "W 47–14",
+      "opponent": "vs Sam Houston",
+      "opp_record": "(1–10, SP+ #131)"
+     },
+     {
+      "result": "W 24–0",
+      "opponent": "at New Mexico State",
+      "opp_record": "(3–8, SP+ #125)"
+     }
+    ],
+    "win_pct": 44,
+    "news": []
+   },
+   "home": {
+    "name": "Delaware",
+    "rank": "",
+    "record": "6–5",
+    "ats": "ATS 7–4",
+    "sp": {
+     "overall": 99,
+     "offense": 70,
+     "defense": 119
+    },
+    "last": [
+     {
+      "result": "W 42–30",
+      "opponent": "at New Mexico State",
+      "opp_record": "(3–8, SP+ #125)"
+     },
+     {
+      "result": "W 24–16",
+      "opponent": "vs Florida International",
+      "opp_record": "(4–7, SP+ #108)"
+     },
+     {
+      "result": "L 40–42",
+      "opponent": "at Kennesaw State",
+      "opp_record": "(5–6, SP+ #102)"
+     },
+     {
+      "result": "W 35–21",
+      "opponent": "at Western Kentucky",
+      "opp_record": "(4–7, SP+ #116)"
+     }
+    ],
+    "win_pct": 56,
+    "news": [
+     {
+      "text": "Quarterback Ryan Minicucci recently set the Delaware career passing touchdown record.",
+      "sources": [
+       {
+        "title": "Minicucci throws for 5 TDs, breaks Delaware's career passing TD record in win over New Mexico St.",
+        "source": "FOX Sports",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNEhjOEd6VUxKaThnbzJ2dld2U0RhUk91MGkycmRZVlRRM1NZSDNDT3paSUFycWpxM1MzNDhJMC1GNFppblU0ekplVGtnM2RMRzZJZHgxQzB3SHAtLVNKWldKcV9BMkRyWGdMMlhkY3dwT0dpdEJWaVl2dEFBQ0VmWU1NYVJMeF9NWmtxaFRDa0w4d21RaWQ0bnlNbVBpT0NndzBRekVUZGV2anhoNzJzOG1RVkdxaEp3aXREVHRUcC1xcEZPX1d3N193dm16QQ?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 401856760,
+   "anchor": "game-401856760",
+   "start": "2026-11-28T20:30:00+00:00",
+   "day": "Saturday, Nov 28",
+   "time": "2:30 PM CT",
+   "kickoff": "Sat, Nov 28 · 2:30 PM CT",
+   "neutral": false,
+   "venue": "Sanford Stadium, Athens, GA",
+   "final": null,
+   "spread": "Georgia −35.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "62°F · Wind 10 mph · Rain or snow 0%",
+   "flags": [
+    "Georgia: ranked #1 (CFP)"
+   ],
+   "away": {
+    "name": "Georgia Tech",
+    "rank": "",
+    "record": "3–8",
+    "ats": "ATS 3–8",
+    "sp": {
+     "overall": 97,
+     "offense": 83,
+     "defense": 99
+    },
+    "last": [
+     {
+      "result": "L 29–50",
+      "opponent": "vs Wake Forest",
+      "opp_record": "(10–1, SP+ #7)"
+     },
+     {
+      "result": "W 20–6",
+      "opponent": "at Clemson",
+      "opp_record": "(7–4, SP+ #68)"
+     },
+     {
+      "result": "L 17–44",
+      "opponent": "vs Louisville",
+      "opp_record": "(8–3, SP+ #17)"
+     },
+     {
+      "result": "L 11–34",
+      "opponent": "at Pittsburgh",
+      "opp_record": "(6–5, SP+ #38)"
+     }
+    ],
+    "win_pct": 4,
+    "news": [
+     {
+      "text": "Georgia Tech is considering a significant quarterback change for the upcoming game against Georgia.",
+      "sources": [
+       {
+        "title": "Georgia Tech Could Make Big QB Change for Matchup Against Georgia",
+        "source": "Heavy.com",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSWdZb2J0emxfTjN4bXhqS1p5MkEzbndPZG8zUnNRVjJVeEpvSmNoclpZY011NENHRWh5bU15bWFDQklNT20ySFMwa1NzSHB4TEdYN1hSOFJ6LTNBby1rOTVFM0dTQUR6MFh1Mk4zOHgyczJsTkp2Z2MxUHBIaEduR2steHFHakt3LXJHVVlyZ1dfY1kwQ29VZ09uRE1adUE?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "The team held player availability sessions this week ahead of the matchup against Georgia.",
+      "sources": [
+       {
+        "title": "Video: GT Football Player Availability - COFH Week",
+        "source": "Georgia Tech Yellow Jackets",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVlpld0hnem04Uzk4R0ZSeXkta0hUSl8xM1lOZVhYS1k3Wmgwb29pSmV2WXMzbHY5dEFhQmhYNUdfbDNDR1I5LUE5NHJZMG83ZWZlaWxTRjI0azBiVFAyRWY1anVOa1owZDVaRVdKejIya0dUbGx4djRISkN0MHFmSldOOFhTa2c5OU1rOE1jcThCMWE1VXc?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   "home": {
+    "name": "Georgia",
+    "rank": "#1",
+    "record": "10–1",
+    "ats": "ATS 9–2",
+    "sp": {
+     "overall": 1,
+     "offense": 2,
+     "defense": 1
+    },
+    "last": [
+     {
+      "result": "W 34–6",
+      "opponent": "at South Carolina",
+      "opp_record": "(6–5, SP+ #30)"
+     },
+     {
+      "result": "W 48–21",
+      "opponent": "vs Missouri",
+      "opp_record": "(7–4, SP+ #32)"
+     },
+     {
+      "result": "W 42–7",
+      "opponent": "at Ole Miss",
+      "opp_record": "(7–4, SP+ #24)"
+     },
+     {
+      "result": "W 27–8",
+      "opponent": "vs Florida (neutral)",
+      "opp_record": "(7–4, SP+ #47)"
+     }
+    ],
+    "win_pct": 96,
+    "news": [
+     {
+      "text": "Glenn Schumann has been named the head coach at Florida State.",
+      "sources": [
+       {
+        "title": "Georgia Bulldogs News: Goodbye Glenn Schumann, DJ Jacobs update, No. 1 RB prediction",
+        "source": "Dawn of the Dawg",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOS0F4SE1UNXFKaVZIYzh0ZkZVRDNKWDZMSGQzRmlVYnQ5dVBTOXpsQWxHdTdMNzVFOWNXaC1pMWI4RUtUX1lJa3IyaWRoR2xoSzRYZWhnQTFBWUVxbHlmRkEwYlN4QU91VXJ5cm1jTkNIVTZXR0IzWktjQnFtZnVQcUhhdmlOaXE1ZGZyam1laXJsR21oM3BfM1NqV3JQUUEyVlpseTRnaGR0Zw?oc=5"
+       },
+       {
+        "title": "What Glenn Schumann said after being named FSU's coach",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOVJXTy1fZkl4cHZLUFZjWVhzemlBNFF0UmtyUjc3QUxWM2hYYVZmRTZfUEd3MmVSSFFFS0xxWWluZnBQZ0Z6ODNKMEJ2dnNJdU1MRDVHd2lhS19PbXBaTUo4a1VaVjFYSUppTnlwdmhXVjRlaGZyb0ZRNm5TWmNzb04yX1NLMjlmc1VzRWpvQXRiOTNDVGZRYTZCZ1lyZw?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 401858539,
+   "anchor": "game-401858539",
+   "start": "2026-11-28T20:30:00+00:00",
+   "day": "Saturday, Nov 28",
+   "time": "2:30 PM CT",
+   "kickoff": "Sat, Nov 28 · 2:30 PM CT",
+   "neutral": false,
+   "venue": "SECU Stadium, College Park, MD",
+   "final": null,
+   "spread": "Penn State −7",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "57°F · Wind 8 mph · Rain or snow 0%",
+   "flags": [],
+   "away": {
+    "name": "Penn State",
+    "rank": "",
+    "record": "6–5",
+    "ats": "ATS 6–5",
+    "sp": {
+     "overall": 27,
+     "offense": 41,
+     "defense": 22
+    },
+    "last": [
+     {
+      "result": "L 24–25",
+      "opponent": "vs Rutgers",
+      "opp_record": "(3–8, SP+ #114)"
+     },
+     {
+      "result": "W 42–14",
+      "opponent": "vs Minnesota",
+      "opp_record": "(6–5, SP+ #77)"
+     },
+     {
+      "result": "W 28–25",
+      "opponent": "at Washington",
+      "opp_record": "(7–4, SP+ #37)"
+     },
+     {
+      "result": "W 31–17",
+      "opponent": "vs Purdue",
+      "opp_record": "(3–8, SP+ #91)"
+     }
+    ],
+    "win_pct": 71,
+    "news": [
+     {
+      "text": "The Penn State football roster is considered questionable for the upcoming game against Maryland.",
+      "sources": [
+       {
+        "title": "The Penn State Football Roster Is 'Questionable' for Saturday's Game at Maryland",
+        "source": "Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZVVMTWhmNlByNXNFVnB2RXBJOHlVTkdCVkxXY0FVbGNrbUJwX2JlcldrdXlsalI1cmZQT3JwajMxdXdLS3ViR1BHMFlUQjY5Um1YYzd3emlYalVmaW55THAwLTU2S3VXc1BqdnFpcjAxby1GLTNqNV9nbGxWaEtmTmlmUlVoS0Zmc1FlNTB6VTZLcF83dWZXeE1rN2NHb2s2cTJ5V01BTEc5SmF4d0lqOFh0YXlDRmxldTJEckxITUY?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   "home": {
+    "name": "Maryland",
+    "rank": "",
+    "record": "4–7",
+    "ats": "ATS 6–4–1",
+    "sp": {
+     "overall": 75,
+     "offense": 71,
+     "defense": 81
+    },
+    "last": [
+     {
+      "result": "L 21–35",
+      "opponent": "at USC",
+      "opp_record": "(8–3, SP+ #21)"
+     },
+     {
+      "result": "W 24–21",
+      "opponent": "vs Wisconsin",
+      "opp_record": "(7–4, SP+ #39)"
+     },
+     {
+      "result": "W 34–29",
+      "opponent": "at Purdue",
+      "opp_record": "(3–8, SP+ #91)"
+     },
+     {
+      "result": "L 17–20",
+      "opponent": "vs Illinois",
+      "opp_record": "(6–5, SP+ #44)"
+     }
+    ],
+    "win_pct": 29,
+    "news": [
+     {
+      "text": "Maryland faces multiple injury concerns heading into their season finale against Penn State.",
+      "sources": [
+       {
+        "title": "MM 11.26: Maryland football faces lengthy injury questions ahead of season finale",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNenBoOS04b3l5OEs5YmdPNS1fS3pIX3dmLTZ3ZFBnVmhIMGM2U2dFdHVfV3duT3hDVlQ5SXlRQnAyRDZPZUdsUFdPSkNDR0lvVkMtVnNyY2trUFBQLTdlUkpxUTctZnhDTERrNk1Eajg2WkZmVUdNOUxEQW5qTXBvU042Uk4yZ2NUMWJMbkF0dUNvSnVxZE80?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 401864550,
+   "anchor": "game-401864550",
+   "start": "2026-11-28T20:30:00+00:00",
+   "day": "Saturday, Nov 28",
+   "time": "2:30 PM CT",
+   "kickoff": "Sat, Nov 28 · 2:30 PM CT",
+   "neutral": false,
+   "venue": "Huskie Stadium, DeKalb, IL",
+   "final": null,
+   "spread": "Northern Illinois −4",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "50°F · Wind 12 mph · Rain or snow 0%",
+   "flags": [],
+   "away": {
+    "name": "UTEP",
+    "rank": "",
+    "record": "1–10",
+    "ats": "ATS 2–9",
+    "sp": {
+     "overall": 135,
+     "offense": 137,
+     "defense": 131
+    },
+    "last": [
+     {
+      "result": "L 3–52",
+      "opponent": "at Air Force",
+      "opp_record": "(9–2, SP+ #65)"
+     },
+     {
+      "result": "L 15–27",
+      "opponent": "vs Wyoming",
+      "opp_record": "(7–4, SP+ #90)"
+     },
+     {
+      "result": "L 14–17",
+      "opponent": "vs Hawai'i",
+      "opp_record": "(3–8, SP+ #109)"
+     },
+     {
+      "result": "L 7–31",
+      "opponent": "at North Dakota State",
+      "opp_record": "(9–2, SP+ #31)"
+     }
+    ],
+    "win_pct": 37,
+    "news": [
+     {
+      "text": "UTEP and Northern Illinois are both struggling with winless or near-winless records heading into their matchup.",
+      "sources": [
+       {
+        "title": "Winless NIU, 1-9 UTEP generate buzz for ESPN’s Bottom 10 showdown",
+        "source": "SuperWest Sports",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUjFQR3J1Z3djV3dRaVdSaFA2TjJ6UDd3bV9MaUFhYTRpS3hUbkFFbEZmdlRCYXhvTjVVR2x4MDNqM3RXRXVzZVVQaTN3eGNyMFFIUGt3SFU1ME4wdjgtSVVPNktZcmdHYkFNYUI5NGFQYV9xekUtaDFsQWlpZURKT3Zmb21CTEtERGJ0eHdlWEZpSFhENU1j?oc=5"
+       },
+       {
+        "title": "Who loses last? UTEP, NIU generating buzz for ESPN's Bottom 10 showdown",
+        "source": "El Paso Times",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcU9BYVYtRzZNSENkOHc1ZG53Z29Nb1ZEdjBvdjQwZFFvZGM3WlAxdThrenIzTDdaTzVEVTRkOHFzQnhzVnpLNjNGU2dIR0p5ZkNrUXg4SUsxTV9TVUttTC10bDVZNHlBc1BFMDFPNWI5MHNNZGttZ09ZYUxnM0R2N1ZnbjViNlA3RkZmUFVWMlFDY2FCUEVjTVRuRkRELWpYM095Tkh3bHZTMC1GNWd4bFRKWWNsYXBtdjF2cDdXQkV3RngxNGZ3SA?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   "home": {
+    "name": "Northern Illinois",
+    "rank": "",
+    "record": "0–11",
+    "ats": "ATS 4–7",
+    "sp": {
+     "overall": 138,
+     "offense": 134,
+     "defense": 137
+    },
+    "last": [
+     {
+      "result": "L 25–31",
+      "opponent": "at North Dakota State",
+      "opp_record": "(9–2, SP+ #31)"
+     },
+     {
+      "result": "L 7–28",
+      "opponent": "vs Nevada",
+      "opp_record": "(5–6, SP+ #92)"
+     },
+     {
+      "result": "L 19–30",
+      "opponent": "at San José State",
+      "opp_record": "(5–7, SP+ #118)"
+     },
+     {
+      "result": "L 24–31",
+      "opponent": "at UNLV",
+      "opp_record": "(7–4, SP+ #84)"
+     }
+    ],
+    "win_pct": 63,
+    "news": []
+   }
+  },
+  {
+   "id": 401862839,
+   "anchor": "game-401862839",
+   "start": "2026-11-28T20:30:00+00:00",
+   "day": "Saturday, Nov 28",
+   "time": "2:30 PM CT",
+   "kickoff": "Sat, Nov 28 · 2:30 PM CT",
+   "neutral": false,
+   "venue": "Raymond James Stadium, Tampa, FL",
+   "final": null,
+   "spread": "South Florida −6.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "67°F · Wind 3 mph · Rain or snow 0%",
+   "flags": [],
+   "away": {
+    "name": "Tulane",
+    "rank": "",
+    "record": "6–5",
+    "ats": "ATS 5–6",
+    "sp": {
+     "overall": 112,
+     "offense": 116,
+     "defense": 101
+    },
+    "last": [
+     {
+      "result": "W 28–24",
+      "opponent": "vs North Texas",
+      "opp_record": "(7–4, SP+ #67)"
+     },
+     {
+      "result": "W 20–17",
+      "opponent": "at Rice",
+      "opp_record": "(2–9, SP+ #126)"
+     },
+     {
+      "result": "L 10–60",
+      "opponent": "vs Tulsa",
+      "opp_record": "(7–4, SP+ #64)"
+     },
+     {
+      "result": "W 38–31",
+      "opponent": "at Charlotte",
+      "opp_record": "(1–10, SP+ #134)"
+     }
+    ],
+    "win_pct": 32,
+    "news": []
+   },
+   "home": {
+    "name": "South Florida",
+    "rank": "",
+    "record": "6–5",
+    "ats": "ATS 4–7",
+    "sp": {
+     "overall": 60,
+     "offense": 69,
+     "defense": 54
+    },
+    "last": [
+     {
+      "result": "L 14–35",
+      "opponent": "at Florida Atlantic",
+      "opp_record": "(7–4, SP+ #86)"
+     },
+     {
+      "result": "L 41–52",
+      "opponent": "vs Memphis",
+      "opp_record": "(8–3, SP+ #36)"
+     },
+     {
+      "result": "L 17–20",
+      "opponent": "at East Carolina",
+      "opp_record": "(7–4, SP+ #88)"
+     },
+     {
+      "result": "W 30–10",
+      "opponent": "vs UAB",
+      "opp_record": "(6–5, SP+ #95)"
+     }
+    ],
+    "win_pct": 68,
+    "news": [
+     {
+      "text": "South Florida has parted ways with co-offensive coordinator Tim Beck following a three-game losing streak.",
+      "sources": [
+       {
+        "title": "Former Ohio State co-OC Tim Beck out at USF after Bulls drop three straight",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9IQ3c4ZTBkY1k1ZFNjU2VISTNfYTZSeWxuSXFrazRLLUpZcm5zWnV4WS1fQXVTYkc5c0lxWTBsSDNLZ0g2TnZheHlVTFVlVExEN2t2ZmwxX3o5aVlxNXIxOGlFdU5PM0dEdlN0SFZMSVRJc2FnODhzbHdFbjk?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 401858316,
+   "anchor": "game-401858316",
+   "start": "2026-11-28T20:30:00+00:00",
+   "day": "Saturday, Nov 28",
+   "time": "2:30 PM CT",
+   "kickoff": "Sat, Nov 28 · 2:30 PM CT",
+   "neutral": false,
+   "venue": "Stanford Stadium, Stanford, CA",
+   "final": null,
+   "spread": "SMU −7.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "68°F · Wind 2 mph · Rain or snow 0%",
+   "flags": [],
+   "away": {
+    "name": "SMU",
+    "rank": "",
+    "record": "7–4",
+    "ats": "ATS 3–6–2",
+    "sp": {
+     "overall": 28,
+     "offense": 20,
+     "defense": 43
+    },
+    "last": [
+     {
+      "result": "L 3–24",
+      "opponent": "at Notre Dame",
+      "opp_record": "(10–1, SP+ #2)"
+     },
+     {
+      "result": "L 7–49",
+      "opponent": "vs Wake Forest",
+      "opp_record": "(10–1, SP+ #7)"
+     },
+     {
+      "result": "W 51–28",
+      "opponent": "vs Virginia Tech",
+      "opp_record": "(6–5, SP+ #59)"
+     },
+     {
+      "result": "L 27–30",
+      "opponent": "at Syracuse",
+      "opp_record": "(5–6, SP+ #83)"
+     }
+    ],
+    "win_pct": 72,
+    "news": [
+     {
+      "text": "Ahmaad Moses has returned to the SMU roster after a year away.",
+      "sources": [
+       {
+        "title": "Back in fold for SMU, Ahmaad Moses hopes 'draining' year is worth it for his NFL future",
+        "source": "Dallas News",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcWNwcmpnTVVYcVgtLVlqTzlxR3cwTHpFaVZwSUlEWV9QQlZmTjI5VGxHM3VVdko4OHVnakxVLWcxSHVRLWFTbzlwVG1RaWFfYWpPd0dVNWlYbzdvWjRQOW9BSmVINzhWbjhFclZ3UWt3UzFwWnpVNng2TElicWRNb2JWNkpwNjlFUVlMbXRPa2NZTl9Gc2l6aXRCbVhaemlDck9LYlJIQklIT0ZNSDJ5WWdoWklzcEU?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   "home": {
+    "name": "Stanford",
+    "rank": "",
+    "record": "6–5",
+    "ats": "ATS 5–6",
+    "sp": {
+     "overall": 106,
+     "offense": 94,
+     "defense": 112
+    },
+    "last": [
+     {
+      "result": "W 44–28",
+      "opponent": "at California",
+      "opp_record": "(3–8, SP+ #119)"
+     },
+     {
+      "result": "W 40–22",
+      "opponent": "at Virginia Tech",
+      "opp_record": "(6–5, SP+ #59)"
+     },
+     {
+      "result": "L 24–52",
+      "opponent": "at Louisville",
+      "opp_record": "(8–3, SP+ #17)"
+     },
+     {
+      "result": "W 31–28",
+      "opponent": "vs NC State",
+      "opp_record": "(5–6, SP+ #78)"
+     }
+    ],
+    "win_pct": 28,
+    "news": []
+   }
+  },
+  {
+   "id": 401858543,
+   "anchor": "game-401858543",
+   "start": "2026-11-28T20:30:00+00:00",
+   "day": "Saturday, Nov 28",
+   "time": "2:30 PM CT",
+   "kickoff": "Sat, Nov 28 · 2:30 PM CT",
+   "neutral": false,
+   "venue": "Rose Bowl, Pasadena, CA",
+   "final": null,
+   "spread": "USC −6.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "69°F · Wind 3 mph · Rain or snow 0%",
+   "flags": [
+    "USC: ranked #15 (CFP)",
+    "UCLA: ranked #9 (CFP)"
+   ],
+   "away": {
+    "name": "USC",
+    "rank": "#15",
+    "record": "8–3",
+    "ats": "ATS 3–8",
+    "sp": {
+     "overall": 21,
+     "offense": 18,
+     "defense": 35
+    },
+    "last": [
+     {
+      "result": "W 35–21",
+      "opponent": "vs Maryland",
+      "opp_record": "(4–7, SP+ #75)"
+     },
+     {
+      "result": "L 13–27",
+      "opponent": "at Indiana",
+      "opp_record": "(9–2, SP+ #5)"
+     },
+     {
+      "result": "W 30–18",
+      "opponent": "vs Ohio State",
+      "opp_record": "(7–4, SP+ #4)"
+     },
+     {
+      "result": "L 7–24",
+      "opponent": "at Wisconsin",
+      "opp_record": "(7–4, SP+ #39)"
+     }
+    ],
+    "win_pct": 69,
+    "news": [
+     {
+      "text": "The USC Trojans have released a lengthy injury report heading into their rivalry game against UCLA.",
+      "sources": [
+       {
+        "title": "USC Trojans Deliver Lengthy Injury Report Ahead of Rivalry vs. UCLA",
+        "source": "Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZzgzcWw3QmZvV2NwNDZQcEhaaWJ0c2JySWphLXl4S2xDaERJWTRwVDRTNk81dDVpWFNYbTVYd2lERGh0eklFZEswWXlJY3AydldOM0J5Z3FfcGVzMGYzUFJzamlXYVNuYmJ2cjFfak1jR1Jzd0w1QVRtVnhIRlF0WlVvSGhJdEZYdTJKM3h1R19KUGFtQ29mbnRvNnJ5Wlh3N1M4?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   "home": {
+    "name": "UCLA",
+    "rank": "#9",
+    "record": "10–1",
+    "ats": "ATS 9–2",
+    "sp": {
+     "overall": 12,
+     "offense": 27,
+     "defense": 3
+    },
+    "last": [
+     {
+      "result": "L 16–18",
+      "opponent": "at Michigan",
+      "opp_record": "(6–5, SP+ #43)"
+     },
+     {
+      "result": "W 22–14",
+      "opponent": "vs Illinois",
+      "opp_record": "(6–5, SP+ #44)"
+     },
+     {
+      "result": "W 34–20",
+      "opponent": "at Minnesota",
+      "opp_record": "(6–5, SP+ #77)"
+     },
+     {
+      "result": "W 27–0",
+      "opponent": "vs Nevada",
+      "opp_record": "(5–6, SP+ #92)"
+     }
+    ],
+    "win_pct": 31,
+    "news": [
+     {
+      "text": "Ty Dieffenbach's injury status remains uncertain for the upcoming game against USC.",
+      "sources": [
+       {
+        "title": "Ty Dieffenbach injury status updated for UCLA vs USC: Could he play?",
+        "source": "USA Today",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPejBGa19kRmFXQzBVMmhmdjRQMUtBUjFkZVlqMlZza2I3Q1R1eDU0TVktSFpLcFFQdExDMnVlMURlNl8xamVOV3dpdTlIRmxzRUpEaHIybV9vSkUyUG1CNzRycHlDVmg4TktrLWlhXzluR3d4SXJ2NzhXUy16azRxaVphaW9HcmtBWVAwZGMzaTRHRVlmWjhBRUhyeXgzeXpOVVZIeG5GVUNnazJUVlpzVnRn?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "UCLA football has received positive news regarding their quarterback situation ahead of the rivalry game.",
+      "sources": [
+       {
+        "title": "UCLA football receives encouraging QB development ahead of USC showdown",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORlRuSmhxQ2FNZ2xTZndNaGlFNVdNblA5bV83OGJNdU1ZRDl6bEtPZXd1eWpvNnRRUS1OWnVhS0h1V3Q1aUVIRndGM3lCaU1oRWxIV3A5ZWszODN3NVl4Vk15RnJmWFRWY21Ibk5mR1E3ZERCcF9iZU9zR3JZVjhsZThWbTZxYTlPLVpzcV9mVU01ejA0dV9FVzdNSzZyT1pKN0RzX29B?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 401858312,
+   "anchor": "game-401858312",
+   "start": "2026-11-28T20:30:00+00:00",
+   "day": "Saturday, Nov 28",
+   "time": "2:30 PM CT",
+   "kickoff": "Sat, Nov 28 · 2:30 PM CT",
+   "neutral": false,
+   "venue": "Allegacy Federal Credit Union Stadium, Winston-Salem, NC",
+   "final": null,
+   "spread": "Wake Forest −14.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "58°F · Wind 8 mph · Rain or snow 0%",
+   "flags": [
+    "Wake Forest: ranked #8 (CFP)"
+   ],
+   "away": {
+    "name": "Duke",
+    "rank": "",
+    "record": "7–4",
+    "ats": "ATS 8–3",
+    "sp": {
+     "overall": 28,
+     "offense": 33,
+     "defense": 31
+    },
+    "last": [
+     {
+      "result": "L 10–20",
+      "opponent": "vs Clemson",
+      "opp_record": "(7–4, SP+ #68)"
+     },
+     {
+      "result": "L 25–36",
+      "opponent": "at Miami",
+      "opp_record": "(10–1, SP+ #3)"
+     },
+     {
+      "result": "W 41–3",
+      "opponent": "at NC State",
+      "opp_record": "(5–6, SP+ #78)"
+     },
+     {
+      "result": "W 47–2",
+      "opponent": "vs Boston College",
+      "opp_record": "(5–6, SP+ #103)"
+     }
+    ],
+    "win_pct": 17,
+    "news": [
+     {
+      "text": "Luke Mergott is dealing with an injury that impacts the Duke football team.",
+      "sources": [
+       {
+        "title": "What Luke Mergott Injury News Means for Duke Football",
+        "source": "Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcy1hLWhEcll2aGpCb1VJNjNHSzFTU0Z6OWExcE5sWVlhSk1UWEx0NjdLNDJVemVQWGNKLWZhemk5YUdDdVVEU2lhVUVjZktnM2thOWphQUZlUEtrd2pWTE0zMno2WElKN1MydlFFQl9Ia1dZeFNYR0hjNFgtOVFiU19UaERlQ25obFY4RU1FM25BUQ?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   "home": {
+    "name": "Wake Forest",
+    "rank": "#8",
+    "record": "10–1",
+    "ats": "ATS 8–3",
+    "sp": {
+     "overall": 7,
+     "offense": 9,
+     "defense": 18
+    },
+    "last": [
+     {
+      "result": "W 50–29",
+      "opponent": "at Georgia Tech",
+      "opp_record": "(3–8, SP+ #97)"
+     },
+     {
+      "result": "W 49–7",
+      "opponent": "at SMU",
+      "opp_record": "(7–4, SP+ #28)"
+     },
+     {
+      "result": "W 77–0",
+      "opponent": "vs Merrimack",
+      "opp_record": "(5–7)"
+     },
+     {
+      "result": "W 51–7",
+      "opponent": "vs Virginia",
+      "opp_record": "(6–5, SP+ #56)"
+     }
+    ],
+    "win_pct": 83,
+    "news": []
+   }
+  },
+  {
+   "id": 401862843,
+   "anchor": "game-401862843",
+   "start": "2026-11-28T21:00:00+00:00",
+   "day": "Saturday, Nov 28",
+   "time": "3:00 PM CT",
+   "kickoff": "Sat, Nov 28 · 3:00 PM CT",
+   "neutral": false,
+   "venue": "DATCU Stadium, Denton, TX",
+   "final": null,
+   "spread": "North Texas −3",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "69°F · Wind 20 mph · Rain or snow 0%",
+   "flags": [],
+   "away": {
+    "name": "UAB",
+    "rank": "",
+    "record": "6–5",
+    "ats": "ATS 6–4–1",
+    "sp": {
+     "overall": 95,
+     "offense": 105,
+     "defense": 65
+    },
+    "last": [
+     {
+      "result": "L 17–19",
+      "opponent": "vs UTSA",
+      "opp_record": "(9–2, SP+ #61)"
+     },
+     {
+      "result": "W 36–10",
+      "opponent": "at Temple",
+      "opp_record": "(2–9, SP+ #115)"
+     },
+     {
+      "result": "W 23–12",
+      "opponent": "vs Charlotte",
+      "opp_record": "(1–10, SP+ #134)"
+     },
+     {
+      "result": "L 10–30",
+      "opponent": "at South Florida",
+      "opp_record": "(6–5, SP+ #60)"
+     }
+    ],
+    "win_pct": 42,
+    "news": []
+   },
+   "home": {
+    "name": "North Texas",
+    "rank": "",
+    "record": "7–4",
+    "ats": "ATS 6–5",
+    "sp": {
+     "overall": 67,
+     "offense": 17,
+     "defense": 118
+    },
+    "last": [
+     {
+      "result": "L 24–28",
+      "opponent": "at Tulane",
+      "opp_record": "(6–5, SP+ #112)"
+     },
+     {
+      "result": "L 16–35",
+      "opponent": "at UTSA",
+      "opp_record": "(9–2, SP+ #61)"
+     },
+     {
+      "result": "W 52–23",
+      "opponent": "vs Rice",
+      "opp_record": "(2–9, SP+ #126)"
+     },
+     {
+      "result": "W 48–41",
+      "opponent": "vs Florida Atlantic",
+      "opp_record": "(7–4, SP+ #86)"
+     }
+    ],
+    "win_pct": 58,
+    "news": [
+     {
+      "text": "North Texas quarterback Jimerson is out for the remainder of the season.",
+      "sources": [
+       {
+        "title": "North Texas Loses Quarterback Jimerson for Season",
+        "source": "Wisevoter",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUmNTaWZVako1bTNjYUNtemhJczdTdGdrcDFuTjU0T2Q4N0hxTDBHZHFkcTFnQkNUOFNOaUt0T0N6SHJwSnNDYjZKYnEtbXZkQ3NpaV9Ocm1mOEZxdFA0cUZycHVXVElPYlhNdExMdmJJbTJRNWxKWkJVT3pzdmUwdENuZ2NyRXRVeVZUQTRhRW9JVE5QT0FkeUZR?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 401856763,
+   "anchor": "game-401856763",
+   "start": "2026-11-28T21:15:00+00:00",
+   "day": "Saturday, Nov 28",
+   "time": "3:15 PM CT",
+   "kickoff": "Sat, Nov 28 · 3:15 PM CT",
+   "neutral": false,
+   "venue": "Memorial Stadium, Columbia, MO",
+   "final": null,
+   "spread": "Missouri −2.5",
+   "line_source": "DraftKings",
+   "tossup": true,
+   "prob_source": "betting odds",
+   "weather": "52°F · Wind 4 mph · Rain or snow 4%",
+   "flags": [
+    "Oklahoma: ranked #17 (CFP)",
+    "Missouri: ranked #23 (CFP)"
+   ],
+   "away": {
+    "name": "Oklahoma",
+    "rank": "#17",
+    "record": "7–4",
+    "ats": "ATS 6–5",
+    "sp": {
+     "overall": 41,
+     "offense": 98,
+     "defense": 15
+    },
+    "last": [
+     {
+      "result": "W 28–7",
+      "opponent": "vs Texas A&M",
+      "opp_record": "(4–7, SP+ #44)"
+     },
+     {
+      "result": "W 24–17",
+      "opponent": "vs Ole Miss",
+      "opp_record": "(7–4, SP+ #24)"
+     },
+     {
+      "result": "W 23–7",
+      "opponent": "at Florida",
+      "opp_record": "(7–4, SP+ #47)"
+     },
+     {
+      "result": "L 25–42",
+      "opponent": "vs South Carolina",
+      "opp_record": "(6–5, SP+ #30)"
+     }
+    ],
+    "win_pct": 47,
+    "news": [
+     {
+      "text": "Oklahoma defensive back Reggie Powers III is listed as doubtful for the game against Missouri.",
+      "sources": [
+       {
+        "title": "OU football vs Missouri availability report: Sooners DB Reggie Powers III doubtful",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRWtnMGVYU1RhSldOdUtpTzdVMjFqSHVDNXpZRWZabkNSV09mWnRQME1lVTE1dl9OSXRBUzRYTndxTVRRa1g0Und3X2JzZ0UxUVJLbjJkRXlIZkFjemFKSklUWThfcG1YbnA5NnFXU3dJaUl6NXYyUmpfalRfT1VGeE55UEw5YVpLa2p0YnNDcXU1Z2tvSl9jZ0NaemlsM1YtenkxMg?oc=5"
+       },
+       {
+        "title": "OU football vs Missouri availability report: Sooners DB Reggie Powers III doubtful",
+        "source": "The Oklahoman",
+        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOYlJmTjhIMjR3WlFnc2tBUlN2NzFaRnpOSkh0Z3EzZVRQenZPdEVQSGc2aWw3SWRYZnBpTi1IenpwdFBWXzJQTGM5WlI0U0RFZWpTOUo1Rl91dmczeC1yWi0xQzFkOW9sOGx1T0MwcElhNlJQYXkxbk03QnVqQXA5MzF3Vm1UdEc2Y0tXNlJBOUs0VURvNm9OaVlfSVBGeU5CX2U3cUxORmxIY19XSTMzNWhyQmRvbS1URVVjdmR1d21WLVRkWDB4RTIxNnp4QW1uZ2g1b1gzUHhvbzExMk5kTUUzREg4WlljV3I4OFNmMkZqdw?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   "home": {
+    "name": "Missouri",
+    "rank": "#23",
+    "record": "7–4",
+    "ats": "ATS 5–6",
+    "sp": {
+     "overall": 32,
+     "offense": 48,
+     "defense": 24
+    },
+    "last": [
+     {
+      "result": "W 28–14",
+      "opponent": "vs Kentucky",
+      "opp_record": "(7–4, SP+ #42)"
+     },
+     {
+      "result": "L 21–48",
+      "opponent": "at Georgia",
+      "opp_record": "(10–1, SP+ #1)"
+     },
+     {
+      "result": "L 20–34",
+      "opponent": "vs Texas",
+      "opp_record": "(9–2, SP+ #8)"
+     },
+     {
+      "result": "W 34–10",
+      "opponent": "at Arkansas",
+      "opp_record": "(4–7, SP+ #76)"
+     }
+    ],
+    "win_pct": 53,
+    "news": []
+   }
+  },
+  {
+   "id": 401858542,
+   "anchor": "game-401858542",
+   "start": "2026-11-28T21:15:00+00:00",
+   "day": "Saturday, Nov 28",
+   "time": "3:15 PM CT",
+   "kickoff": "Sat, Nov 28 · 3:15 PM CT",
+   "neutral": false,
+   "venue": "SHI Stadium, Piscataway, NJ",
+   "final": null,
+   "spread": "Michigan State −3",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "48°F · Wind 11 mph · Rain or snow 0%",
+   "flags": [],
+   "away": {
+    "name": "Michigan State",
+    "rank": "",
+    "record": "3–8",
+    "ats": "ATS 5–5–1",
+    "sp": {
+     "overall": 86,
+     "offense": 108,
+     "defense": 56
+    },
+    "last": [
+     {
+      "result": "L 7–45",
+      "opponent": "vs Oregon",
+      "opp_record": "(8–3, SP+ #14)"
+     },
+     {
+      "result": "L 14–21",
+      "opponent": "vs Washington",
+      "opp_record": "(7–4, SP+ #37)"
+     },
+     {
+      "result": "W 15–6",
+      "opponent": "at Michigan",
+      "opp_record": "(6–5, SP+ #43)"
+     },
+     {
+      "result": "L 10–28",
+      "opponent": "at UCLA",
+      "opp_record": "(10–1, SP+ #12)"
+     }
+    ],
+    "win_pct": 58,
+    "news": [
+     {
+      "text": "Michigan State is dealing with injuries at the quarterback position.",
+      "sources": [
+       {
+        "title": "Injuries at QB give Michigan State freshman Kayd Coffman shot to learn",
+        "source": "Detroit Free Press",
+        "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOWmhURG44MWNDNGI5ODMySFN4ekNTUnczNHI0MVJxbG83ZkNyUkszNng5anJObVMyUVc0c1BrbDZmbGptLXJFLUVuTGc0dE1ZdFNwZDdLeGpGREdRalBPY3dRaEJtaFd0TjhkdTF0SkJQcnVLQU1jSzctdk02Vld2Q3Bta25oRWNETnd0SURITmlWNDRoSVJVQ05ZMVRlMjZwLUQ3LUZNR2o1OWlKZ3dITXhMdzc2SlpfMzZZemhmQl90ZVZ2S2NVZ3RMWmg4dFBLT05kSG1rLU56Z2w3ZWVsM2VhSG94UWdmQUlGcmF0VDZ6YnRWRVVFbTNjbllHQVJRaG5SVEVYN2p4bEo1YVRkTQ?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "Freshman Kayd Coffman is receiving opportunities to learn due to the quarterback injuries.",
+      "sources": [
+       {
+        "title": "How Faith, Early Starts Made QB Coffman One of MSU's Brightest Pieces",
+        "source": "Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZ2FRUVFOMlZZZzBvbHF6U3MxZmpKYmlsTmxqanpubGJGTGlCTUltbUxJSk1PSDl5NmdFbTJCNjBjZU8wemJYakl4U3lKcFVLU3FfNDVWa3FUUUJia21XQnI4dGhKZk9fUC1yck9Nak5yWUZPX1c4NkFrQU5xN2hWeDI3NEFLV2lHT1FXTi15X0J3T19uMmlHWmd2ekhDNWVGaFNiczRuSDk?oc=5"
+       },
+       {
+        "title": "Injuries at QB give Michigan State freshman Kayd Coffman shot to learn",
+        "source": "Detroit Free Press",
+        "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOWmhURG44MWNDNGI5ODMySFN4ekNTUnczNHI0MVJxbG83ZkNyUkszNng5anJObVMyUVc0c1BrbDZmbGptLXJFLUVuTGc0dE1ZdFNwZDdLeGpGREdRalBPY3dRaEJtaFd0TjhkdTF0SkJQcnVLQU1jSzctdk02Vld2Q3Bta25oRWNETnd0SURITmlWNDRoSVJVQ05ZMVRlMjZwLUQ3LUZNR2o1OWlKZ3dITXhMdzc2SlpfMzZZemhmQl90ZVZ2S2NVZ3RMWmg4dFBLT05kSG1rLU56Z2w3ZWVsM2VhSG94UWdmQUlGcmF0VDZ6YnRWRVVFbTNjbllHQVJRaG5SVEVYN2p4bEo1YVRkTQ?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   "home": {
+    "name": "Rutgers",
+    "rank": "",
+    "record": "3–8",
+    "ats": "ATS 5–6",
+    "sp": {
+     "overall": 114,
+     "offense": 93,
+     "defense": 125
+    },
+    "last": [
+     {
+      "result": "W 25–24",
+      "opponent": "at Penn State",
+      "opp_record": "(6–5, SP+ #27)"
+     },
+     {
+      "result": "L 0–31",
+      "opponent": "vs Nebraska",
+      "opp_record": "(7–4, SP+ #18)"
+     },
+     {
+      "result": "L 10–31",
+      "opponent": "at Wisconsin",
+      "opp_record": "(7–4, SP+ #39)"
+     },
+     {
+      "result": "L 21–28",
+      "opponent": "vs Michigan",
+      "opp_record": "(6–5, SP+ #43)"
+     }
+    ],
+    "win_pct": 42,
+    "news": []
+   }
+  },
+  {
+   "id": 401860926,
+   "anchor": "game-401860926",
+   "start": "2026-11-28T23:00:00+00:00",
+   "day": "Saturday, Nov 28",
+   "time": "5:00 PM CT",
+   "kickoff": "Sat, Nov 28 · 5:00 PM CT",
+   "neutral": false,
+   "venue": "Canvas Stadium, Fort Collins, CO",
+   "final": null,
+   "spread": "Boise State −21",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "38°F · Wind 21 mph · Snow 45%",
+   "flags": [
+    "Boise State: ranked #22 (AP)"
+   ],
+   "away": {
+    "name": "Boise State",
+    "rank": "#22",
+    "record": "9–2",
+    "ats": "ATS 5–6",
+    "sp": {
+     "overall": 22,
+     "offense": 6,
+     "defense": 77
+    },
+    "last": [
+     {
+      "result": "L 20–22",
+      "opponent": "vs San Diego State",
+      "opp_record": "(6–5, SP+ #96)"
+     },
+     {
+      "result": "W 46–41",
+      "opponent": "vs Oregon State",
+      "opp_record": "(6–5, SP+ #58)"
+     },
+     {
+      "result": "W 64–38",
+      "opponent": "at Colorado State",
+      "opp_record": "(3–8, SP+ #120)"
+     },
+     {
+      "result": "W 46–45",
+      "opponent": "vs Texas State",
+      "opp_record": "(7–4, SP+ #46)"
+     }
+    ],
+    "win_pct": 91,
+    "news": [
+     {
+      "text": "Head coach Spencer Danielson has addressed concerns regarding the team's recent rushing performance.",
+      "sources": [
+       {
+        "title": "Spencer Danielson addresses growing concern with Boise State's rushing attack",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa0luSDVVejQ4QmFzM3NvZGN2V1Z6bVhaRU9LeW44WWx5R3g2dHBaTVVfbnQ4Ti12NlFxbTh3ZUNLUmREcXFndi1PM01yR1RJV3FQN0tlb1oxVmJYdWVtdmkycWkxaG5sMUt1eHBrRy04UFFyR3dJcnhXdjRFVGlqbXBMTjBRcGhqUzBRVDFELU5lWmpEMUVKTGVISExHYzQwSGZNNGdCYUtNMHZqaGc?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   "home": {
+    "name": "Colorado State",
+    "rank": "",
+    "record": "3–8",
+    "ats": "ATS 5–6",
+    "sp": {
+     "overall": 120,
+     "offense": 55,
+     "defense": 138
+    },
+    "last": [
+     {
+      "result": "L 42–49",
+      "opponent": "at Fresno State",
+      "opp_record": "(6–5, SP+ #56)"
+     },
+     {
+      "result": "L 7–73",
+      "opponent": "at Washington State",
+      "opp_record": "(2–9, SP+ #111)"
+     },
+     {
+      "result": "L 38–64",
+      "opponent": "vs Boise State",
+      "opp_record": "(9–2, SP+ #22)"
+     },
+     {
+      "result": "L 14–31",
+      "opponent": "at Utah State",
+      "opp_record": "(4–7, SP+ #98)"
+     }
+    ],
+    "win_pct": 9,
+    "news": []
+   }
+  },
+  {
+   "id": 401856877,
+   "anchor": "game-401856877",
+   "start": "2026-11-28T23:15:00+00:00",
+   "day": "Saturday, Nov 28",
+   "time": "5:15 PM CT",
+   "kickoff": "Sat, Nov 28 · 5:15 PM CT",
+   "neutral": false,
+   "venue": "Boone Pickens Stadium, Stillwater, OK",
+   "final": null,
+   "spread": "Oklahoma State −6.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "57°F · Wind 12 mph · Rain or snow 0%",
+   "flags": [],
+   "away": {
+    "name": "Kansas",
+    "rank": "",
+    "record": "4–7",
+    "ats": "ATS 5–6",
+    "sp": {
+     "overall": 50,
+     "offense": 56,
+     "defense": 53
+    },
+    "last": [
+     {
+      "result": "L 29–31",
+      "opponent": "vs BYU",
+      "opp_record": "(9–2, SP+ #15)"
+     },
+     {
+      "result": "W 37–14",
+      "opponent": "at West Virginia",
+      "opp_record": "(5–6, SP+ #81)"
+     },
+     {
+      "result": "L 32–33",
+      "opponent": "vs UCF",
+      "opp_record": "(6–5, SP+ #72)"
+     },
+     {
+      "result": "L 16–22",
+      "opponent": "at TCU",
+      "opp_record": "(5–6, SP+ #40)"
+     }
+    ],
+    "win_pct": 33,
+    "news": [
+     {
+      "text": "David Santiago has returned to the Kansas football team.",
+      "sources": [
+       {
+        "title": "David Santiago’s Return Is a Game-Changer for Kansas Football",
+        "source": "Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMmhuQl9YY1M5UjU0OWN3eVV1cEU4akVaODBvQTZEb0M5bDBGc1loYWpuVU4zWnhKQVJ2eFBjS1U2SVpnWW9TUEVUMDliaHFBckk1eG9YX3NLT2xLZnFTLUU4QWNmWGxISEdwYmoxbkJ6ZVRjYk5HU2tfY0pfeVJhdHNYSWV1QjNsd3ZkdEc1alJwZ3luRWFhYXRDVTVuTFJvcTVhNA?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   "home": {
+    "name": "Oklahoma State",
+    "rank": "",
+    "record": "7–4",
+    "ats": "ATS 7–4",
+    "sp": {
+     "overall": 25,
+     "offense": 8,
+     "defense": 81
+    },
+    "last": [
+     {
+      "result": "W 30–27",
+      "opponent": "at Arizona State",
+      "opp_record": "(6–5, SP+ #62)"
+     },
+     {
+      "result": "L 27–52",
+      "opponent": "vs Texas Tech",
+      "opp_record": "(10–1, SP+ #13)"
+     },
+     {
+      "result": "W 66–28",
+      "opponent": "at Kansas State",
+      "opp_record": "(4–7, SP+ #52)"
+     },
+     {
+      "result": "L 49–51",
+      "opponent": "at Iowa State",
+      "opp_record": "(5–6, SP+ #74)"
+     }
+    ],
+    "win_pct": 67,
+    "news": [
+     {
+      "text": "Oklahoma State has signed head coach Eric Morris to a contract extension through 2032.",
+      "sources": [
+       {
+        "title": "Oklahoma State Extends Eric Morris in Necessary Move with Long-Term Risk",
+        "source": "Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbWl6bGlVbDVuN09GV3hKMHNycjRuZ3pRYkg4VjUtOE11ZGdrNkFyQ3IxVms4M3IwQW54Vm44a2E3YnZPZHlqMk5rZ0p1S0dEZEUzNFFTNFMxc3h3aWlPS3liMXZqeklSQ1RiUjV4ci00WHZJekMtQmM5N29sWFdfQzVhYnd1Y0phOWE1RHIxMzBQY3A4bnlvelBXWWtVdXJqNzBBTGFLd3FBWGtMd3poZFJERkc?oc=5"
+       },
+       {
+        "title": "Oklahoma State extends Eric Morris' contract to 2032 after coach's successful debut, reports say",
+        "source": "FOX Sports",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOGhmc1NwaXg4RTBTc2ItLWVsd1I2SV9RRy1aZFozR0IwT3h6eTJUT2xpQVdNM0hCVlJZb2tmZmVhTmI1STk2X2JUWlBpYmRJZS01NEVzcTJOd0dHVFN4cXNmZTJNbW9OZUNLWS1BWm91TVVoY29DYWtVcEVhZEVXUnF1Qm1mVEpXNFJ0NHhEZmllMnVJRS10czFnVW1DZDdIRFAwektsVmxGcUdvY3dxX1FrcXloNHdPTGVsTkZ3WFVxMEN3Q1Rtejg4TG8?oc=5"
+       },
+       {
+        "title": "Oklahoma State football signs head coach Eric Morris to new contract",
+        "source": "The Big Lead",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPR1o2MUdLd1BYdmI4NDRsMzVCOFJCT0ZSUEZsTDlsSm9xbTQyc2hxck1SeE4tVW9XOGx2OU1ITXFGMl9qVW4zSXlfMHI1YmpIZEFFa0FiUi0yaldxb0NYc3NCRXpIZlF3NVRGNVdJOUlWQms4ckFNN0V4VWJIb2ZNckdwYkx6M0oyLTdDZVIzNF9jUkFZd0haX0ljRzg?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 401860929,
+   "anchor": "game-401860929",
+   "start": "2026-11-28T23:30:00+00:00",
+   "day": "Saturday, Nov 28",
+   "time": "5:30 PM CT",
+   "kickoff": "Sat, Nov 28 · 5:30 PM CT",
+   "neutral": false,
+   "venue": "Gesa Field, Pullman, WA",
+   "final": null,
+   "spread": "Washington State −2.5",
+   "line_source": "DraftKings",
+   "tossup": true,
+   "prob_source": "betting odds",
+   "weather": "41°F · Wind 4 mph · Rain or snow 0%",
+   "flags": [],
+   "away": {
+    "name": "San Diego State",
+    "rank": "",
+    "record": "6–5",
+    "ats": "ATS 5–6",
+    "sp": {
+     "overall": 96,
+     "offense": 88,
+     "defense": 97
+    },
+    "last": [
+     {
+      "result": "W 22–20",
+      "opponent": "at Boise State",
+      "opp_record": "(9–2, SP+ #22)"
+     },
+     {
+      "result": "W 30–13",
+      "opponent": "vs Utah State",
+      "opp_record": "(4–7, SP+ #98)"
+     },
+     {
+      "result": "W 26–20",
+      "opponent": "vs Washington State",
+      "opp_record": "(2–9, SP+ #111)"
+     },
+     {
+      "result": "L 49–56",
+      "opponent": "at Colorado State",
+      "opp_record": "(3–8, SP+ #120)"
+     }
+    ],
+    "win_pct": 44,
+    "news": []
+   },
+   "home": {
+    "name": "Washington State",
+    "rank": "",
+    "record": "2–9",
+    "ats": "ATS 6–5",
+    "sp": {
+     "overall": 111,
+     "offense": 117,
+     "defense": 91
+    },
+    "last": [
+     {
+      "result": "L 14–42",
+      "opponent": "at Texas State",
+      "opp_record": "(7–4, SP+ #46)"
+     },
+     {
+      "result": "W 73–7",
+      "opponent": "vs Colorado State",
+      "opp_record": "(3–8, SP+ #120)"
+     },
+     {
+      "result": "L 20–26",
+      "opponent": "at San Diego State",
+      "opp_record": "(6–5, SP+ #96)"
+     },
+     {
+      "result": "L 10–31",
+      "opponent": "vs Boise State",
+      "opp_record": "(9–2, SP+ #22)"
+     }
+    ],
+    "win_pct": 56,
+    "news": []
+   }
+  },
+  {
+   "id": 401858538,
+   "anchor": "game-401858538",
+   "start": "2026-11-29T00:00:00+00:00",
+   "day": "Saturday, Nov 28",
+   "time": "6:00 PM CT",
+   "kickoff": "Sat, Nov 28 · 6:00 PM CT",
+   "neutral": false,
+   "venue": "Memorial Stadium (Bloomington, IN), Bloomington, IN",
+   "final": null,
+   "spread": "Indiana −23.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "39°F · Wind 6 mph · Rain or snow 0%",
+   "flags": [
+    "Indiana: ranked #14 (CFP)"
+   ],
+   "away": {
+    "name": "Purdue",
+    "rank": "",
+    "record": "3–8",
+    "ats": "ATS 3–8",
+    "sp": {
+     "overall": 91,
+     "offense": 64,
+     "defense": 108
+    },
+    "last": [
+     {
+      "result": "L 10–42",
+      "opponent": "vs Wisconsin",
+      "opp_record": "(7–4, SP+ #39)"
+     },
+     {
+      "result": "L 7–28",
+      "opponent": "at Iowa",
+      "opp_record": "(9–2, SP+ #16)"
+     },
+     {
+      "result": "L 29–34",
+      "opponent": "vs Maryland",
+      "opp_record": "(4–7, SP+ #75)"
+     },
+     {
+      "result": "L 17–31",
+      "opponent": "at Penn State",
+      "opp_record": "(6–5, SP+ #27)"
+     }
+    ],
+    "win_pct": 8,
+    "news": []
+   },
+   "home": {
+    "name": "Indiana",
+    "rank": "#14",
+    "record": "9–2",
+    "ats": "ATS 2–9",
+    "sp": {
+     "overall": 5,
+     "offense": 25,
+     "defense": 2
+    },
+    "last": [
+     {
+      "result": "L 24–27",
+      "opponent": "at Washington",
+      "opp_record": "(7–4, SP+ #37)"
+     },
+     {
+      "result": "W 27–13",
+      "opponent": "vs USC",
+      "opp_record": "(8–3, SP+ #21)"
+     },
+     {
+      "result": "W 23–16",
+      "opponent": "vs Minnesota",
+      "opp_record": "(6–5, SP+ #77)"
+     },
+     {
+      "result": "W 13–6",
+      "opponent": "at Michigan",
+      "opp_record": "(6–5, SP+ #43)"
+     }
+    ],
+    "win_pct": 92,
+    "news": [
+     {
+      "text": "Indiana will be missing multiple starting offensive linemen for the upcoming game against Purdue.",
+      "sources": [
+       {
+        "title": "Indiana football will be without multiple starting offensive linemen vs. Purdue",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNLXREdnQyeEVITi01VlJmQzZxSktWZjZrS3NQWFpPbGlROFNPVnhGVTBzRVFwcl83Y0tVckpBTVVsWDQ0d2dKUGR3RUI2LUhXWXVuVEM5anlScTA1VHY0NXQ3d0Npd1BndnNGN2hjNzZZd1MtckxCYWhWNUxhV2dWQ0JtUWRTTXUtNVc1anA2STBKOHJpUkdSbWNuVUtXM29yTjFkV2pPZTVnSDFq?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 401856765,
+   "anchor": "game-401856765",
+   "start": "2026-11-29T00:00:00+00:00",
+   "day": "Saturday, Nov 28",
+   "time": "6:00 PM CT",
+   "kickoff": "Sat, Nov 28 · 6:00 PM CT",
+   "neutral": false,
+   "venue": "FirstBank Stadium, Nashville, TN",
+   "final": null,
+   "spread": "Tennessee −13.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "51°F · Wind 4 mph · Rain or snow 0%",
+   "flags": [
+    "Tennessee: ranked #5 (CFP)"
+   ],
+   "away": {
+    "name": "Tennessee",
+    "rank": "#5",
+    "record": "9–2",
+    "ats": "ATS 7–4",
+    "sp": {
+     "overall": 11,
+     "offense": 23,
+     "defense": 6
+    },
+    "last": [
+     {
+      "result": "W 27–13",
+      "opponent": "vs LSU",
+      "opp_record": "(6–5, SP+ #9)"
+     },
+     {
+      "result": "W 22–7",
+      "opponent": "at Texas A&M",
+      "opp_record": "(4–7, SP+ #44)"
+     },
+     {
+      "result": "W 34–6",
+      "opponent": "vs Kentucky",
+      "opp_record": "(7–4, SP+ #42)"
+     },
+     {
+      "result": "L 24–27",
+      "opponent": "at South Carolina",
+      "opp_record": "(6–5, SP+ #30)"
+     }
+    ],
+    "win_pct": 81,
+    "news": null
+   },
+   "home": {
+    "name": "Vanderbilt",
+    "rank": "",
+    "record": "4–7",
+    "ats": "ATS 6–5",
+    "sp": {
+     "overall": 80,
+     "offense": 86,
+     "defense": 79
+    },
+    "last": [
+     {
+      "result": "L 27–34",
+      "opponent": "at Florida",
+      "opp_record": "(7–4, SP+ #47)"
+     },
+     {
+      "result": "L 6–21",
+      "opponent": "vs Alabama",
+      "opp_record": "(9–2, SP+ #6)"
+     },
+     {
+      "result": "W 25–23",
+      "opponent": "at Mississippi State",
+      "opp_record": "(5–6, SP+ #71)"
+     },
+     {
+      "result": "L 17–34",
+      "opponent": "at Kentucky",
+      "opp_record": "(7–4, SP+ #42)"
+     }
+    ],
+    "win_pct": 19,
+    "news": null
+   }
+  },
+  {
+   "id": 401856757,
+   "anchor": "game-401856757",
+   "start": "2026-11-29T00:30:00+00:00",
+   "day": "Saturday, Nov 28",
+   "time": "6:30 PM CT",
+   "kickoff": "Sat, Nov 28 · 6:30 PM CT",
+   "neutral": false,
+   "venue": "Bryant-Denny Stadium, Tuscaloosa, AL",
+   "final": null,
+   "spread": "Alabama −15.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "54°F · Wind 5 mph · Rain or snow 0%",
+   "flags": [
+    "Alabama: ranked #6 (CFP)"
+   ],
+   "away": {
+    "name": "Auburn",
+    "rank": "",
+    "record": "7–4",
+    "ats": "ATS 3–8",
+    "sp": {
+     "overall": 49,
+     "offense": 73,
+     "defense": 33
+    },
+    "last": [
+     {
+      "result": "W 59–17",
+      "opponent": "vs Samford",
+      "opp_record": "(4–8)"
+     },
+     {
+      "result": "W 41–9",
+      "opponent": "at Mississippi State",
+      "opp_record": "(5–6, SP+ #71)"
+     },
+     {
+      "result": "W 26–23",
+      "opponent": "vs Arkansas",
+      "opp_record": "(4–7, SP+ #76)"
+     },
+     {
+      "result": "L 15–45",
+      "opponent": "at Ole Miss",
+      "opp_record": "(7–4, SP+ #24)"
+     }
+    ],
+    "win_pct": 15,
+    "news": null
+   },
+   "home": {
+    "name": "Alabama",
+    "rank": "#6",
+    "record": "9–2",
+    "ats": "ATS 6–5",
+    "sp": {
+     "overall": 6,
+     "offense": 16,
+     "defense": 11
+    },
+    "last": [
+     {
+      "result": "W 47–0",
+      "opponent": "vs Chattanooga",
+      "opp_record": "(7–5)"
+     },
+     {
+      "result": "W 21–6",
+      "opponent": "at Vanderbilt",
+      "opp_record": "(4–7, SP+ #80)"
+     },
+     {
+      "result": "W 31–13",
+      "opponent": "at LSU",
+      "opp_record": "(6–5, SP+ #9)"
+     },
+     {
+      "result": "W 31–20",
+      "opponent": "vs Texas A&M",
+      "opp_record": "(4–7, SP+ #44)"
+     }
+    ],
+    "win_pct": 85,
+    "news": null
+   }
+  },
+  {
+   "id": 401858315,
+   "anchor": "game-401858315",
+   "start": "2026-11-29T00:30:00+00:00",
+   "day": "Saturday, Nov 28",
+   "time": "6:30 PM CT",
+   "kickoff": "Sat, Nov 28 · 6:30 PM CT",
+   "neutral": false,
+   "venue": "California Memorial Stadium, Berkeley, CA",
+   "final": null,
+   "spread": "Pittsburgh −9.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "65°F · Wind 5 mph · Rain or snow 0%",
+   "flags": [],
+   "away": {
+    "name": "Pittsburgh",
+    "rank": "",
+    "record": "6–5",
+    "ats": "ATS 5–6",
+    "sp": {
+     "overall": 38,
+     "offense": 61,
+     "defense": 29
+    },
+    "last": [
+     {
+      "result": "L 10–42",
+      "opponent": "at Louisville",
+      "opp_record": "(8–3, SP+ #17)"
+     },
+     {
+      "result": "L 10–16",
+      "opponent": "vs Florida State",
+      "opp_record": "(5–6, SP+ #48)"
+     },
+     {
+      "result": "W 34–11",
+      "opponent": "vs Georgia Tech",
+      "opp_record": "(3–8, SP+ #97)"
+     },
+     {
+      "result": "L 23–52",
+      "opponent": "at Miami",
+      "opp_record": "(10–1, SP+ #3)"
+     }
+    ],
+    "win_pct": 75,
+    "news": null
+   },
+   "home": {
+    "name": "California",
+    "rank": "",
+    "record": "3–8",
+    "ats": "ATS 2–9",
+    "sp": {
+     "overall": 119,
+     "offense": 114,
+     "defense": 107
+    },
+    "last": [
+     {
+      "result": "L 28–44",
+      "opponent": "vs Stanford",
+      "opp_record": "(6–5, SP+ #106)"
+     },
+     {
+      "result": "L 7–36",
+      "opponent": "at Virginia",
+      "opp_record": "(6–5, SP+ #56)"
+     },
+     {
+      "result": "L 10–31",
+      "opponent": "at NC State",
+      "opp_record": "(5–6, SP+ #78)"
+     },
+     {
+      "result": "L 20–59",
+      "opponent": "at SMU",
+      "opp_record": "(7–4, SP+ #28)"
+     }
+    ],
+    "win_pct": 25,
+    "news": null
+   }
+  },
+  {
+   "id": 401858541,
+   "anchor": "game-401858541",
+   "start": "2026-11-29T00:30:00+00:00",
+   "day": "Saturday, Nov 28",
+   "time": "6:30 PM CT",
+   "kickoff": "Sat, Nov 28 · 6:30 PM CT",
+   "neutral": false,
+   "venue": "Autzen Stadium, Eugene, OR",
+   "final": null,
+   "spread": "Oregon −14",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "49°F · Wind 4 mph · Rain or snow 3%",
+   "flags": [
+    "Washington: ranked #24 (CFP)",
+    "Oregon: ranked #12 (CFP)"
+   ],
+   "away": {
+    "name": "Washington",
+    "rank": "#24",
+    "record": "7–4",
+    "ats": "ATS 5–6",
+    "sp": {
+     "overall": 37,
+     "offense": 57,
+     "defense": 26
+    },
+    "last": [
+     {
+      "result": "W 27–24",
+      "opponent": "vs Indiana",
+      "opp_record": "(9–2, SP+ #5)"
+     },
+     {
+      "result": "W 21–14",
+      "opponent": "at Michigan State",
+      "opp_record": "(3–8, SP+ #86)"
+     },
+     {
+      "result": "L 25–28",
+      "opponent": "vs Penn State",
+      "opp_record": "(6–5, SP+ #27)"
+     },
+     {
+      "result": "W 17–10",
+      "opponent": "at Nebraska",
+      "opp_record": "(7–4, SP+ #18)"
+     }
+    ],
+    "win_pct": 17,
+    "news": null
+   },
+   "home": {
+    "name": "Oregon",
+    "rank": "#12",
+    "record": "8–3",
+    "ats": "ATS 6–5",
+    "sp": {
+     "overall": 14,
+     "offense": 20,
+     "defense": 20
+    },
+    "last": [
+     {
+      "result": "W 45–7",
+      "opponent": "at Michigan State",
+      "opp_record": "(3–8, SP+ #86)"
+     },
+     {
+      "result": "W 31–7",
+      "opponent": "vs Michigan",
+      "opp_record": "(6–5, SP+ #43)"
+     },
+     {
+      "result": "W 41–28",
+      "opponent": "at Ohio State",
+      "opp_record": "(7–4, SP+ #4)"
+     },
+     {
+      "result": "W 34–26",
+      "opponent": "vs Northwestern",
+      "opp_record": "(6–5, SP+ #32)"
+     }
+    ],
+    "win_pct": 83,
+    "news": null
+   }
+  },
+  {
+   "id": 401856873,
+   "anchor": "game-401856873",
+   "start": "2026-11-29T02:00:00+00:00",
+   "day": "Saturday, Nov 28",
+   "time": "8:00 PM CT",
+   "kickoff": "Sat, Nov 28 · 8:00 PM CT",
+   "neutral": false,
+   "venue": "Arizona Stadium, Tucson, AZ",
+   "final": null,
+   "spread": "Arizona −8.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "69°F · Wind 3 mph · Rain or snow 0%",
+   "flags": [
+    "Arizona: ranked #16 (CFP)"
+   ],
+   "away": {
+    "name": "Arizona State",
+    "rank": "",
+    "record": "6–5",
+    "ats": "ATS 7–4",
+    "sp": {
+     "overall": 62,
+     "offense": 75,
+     "defense": 46
+    },
+    "last": [
+     {
+      "result": "L 27–30",
+      "opponent": "vs Oklahoma State",
+      "opp_record": "(7–4, SP+ #25)"
+     },
+     {
+      "result": "W 26–13",
+      "opponent": "at UCF",
+      "opp_record": "(6–5, SP+ #72)"
+     },
+     {
+      "result": "W 20–10",
+      "opponent": "vs Colorado",
+      "opp_record": "(4–7, SP+ #93)"
+     },
+     {
+      "result": "L 20–27",
+      "opponent": "at BYU",
+      "opp_record": "(9–2, SP+ #15)"
+     }
+    ],
+    "win_pct": 27,
+    "news": null
+   },
+   "home": {
+    "name": "Arizona",
+    "rank": "#16",
+    "record": "8–3",
+    "ats": "ATS 4–7",
+    "sp": {
+     "overall": 20,
+     "offense": 12,
+     "defense": 38
+    },
+    "last": [
+     {
+      "result": "W 35–28",
+      "opponent": "at Kansas State",
+      "opp_record": "(4–7, SP+ #52)"
+     },
+     {
+      "result": "L 39–40",
+      "opponent": "vs Utah",
+      "opp_record": "(11–0, SP+ #10)"
+     },
+     {
+      "result": "W 29–28",
+      "opponent": "vs TCU",
+      "opp_record": "(5–6, SP+ #40)"
+     },
+     {
+      "result": "L 26–34",
+      "opponent": "at Texas Tech",
+      "opp_record": "(10–1, SP+ #13)"
+     }
+    ],
+    "win_pct": 73,
+    "news": null
+   }
+  },
+  {
+   "id": 401864548,
+   "anchor": "game-401864548",
+   "start": "2026-11-29T02:00:00+00:00",
+   "day": "Saturday, Nov 28",
+   "time": "8:00 PM CT",
+   "kickoff": "Sat, Nov 28 · 8:00 PM CT",
+   "neutral": false,
+   "venue": "Allegiant Stadium, Las Vegas, NV",
+   "final": null,
+   "spread": "UNLV −5.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "Indoors (dome): weather not a factor",
+   "flags": [
+    "Nevada: one win from bowl eligibility"
+   ],
+   "away": {
+    "name": "Nevada",
+    "rank": "",
+    "record": "5–6",
+    "ats": "ATS 7–4",
+    "sp": {
+     "overall": 92,
+     "offense": 112,
+     "defense": 56
+    },
+    "last": [
+     {
+      "result": "W 16–8",
+      "opponent": "vs Hawai'i",
+      "opp_record": "(3–8, SP+ #109)"
+     },
+     {
+      "result": "W 28–7",
+      "opponent": "at Northern Illinois",
+      "opp_record": "(0–11, SP+ #138)"
+     },
+     {
+      "result": "L 3–31",
+      "opponent": "vs New Mexico",
+      "opp_record": "(9–2, SP+ #23)"
+     },
+     {
+      "result": "L 0–27",
+      "opponent": "at UCLA",
+      "opp_record": "(10–1, SP+ #12)"
+     }
+    ],
+    "win_pct": 34,
+    "news": null
+   },
+   "home": {
+    "name": "UNLV",
+    "rank": "",
+    "record": "7–4",
+    "ats": "ATS 5–6",
+    "sp": {
+     "overall": 84,
+     "offense": 80,
+     "defense": 88
+    },
+    "last": [
+     {
+      "result": "W 24–22",
+      "opponent": "at San José State",
+      "opp_record": "(5–7, SP+ #118)"
+     },
+     {
+      "result": "W 21–17",
+      "opponent": "at New Mexico",
+      "opp_record": "(9–2, SP+ #23)"
+     },
+     {
+      "result": "L 35–41",
+      "opponent": "vs Wyoming",
+      "opp_record": "(7–4, SP+ #90)"
+     },
+     {
+      "result": "W 31–24",
+      "opponent": "vs Northern Illinois",
+      "opp_record": "(0–11, SP+ #138)"
+     }
+    ],
+    "win_pct": 66,
+    "news": null
+   }
+  },
+  {
+   "id": 401856874,
+   "anchor": "game-401856874",
+   "start": "2026-11-29T02:30:00+00:00",
+   "day": "Saturday, Nov 28",
+   "time": "8:30 PM CT",
+   "kickoff": "Sat, Nov 28 · 8:30 PM CT",
+   "neutral": false,
+   "venue": "TDECU Stadium, Houston, TX",
+   "final": null,
+   "spread": "Houston −4.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "66°F · Wind 10 mph · Rain or snow 3%",
+   "flags": [
+    "Houston: ranked #18 (CFP)"
+   ],
+   "away": {
+    "name": "Baylor",
+    "rank": "",
+    "record": "6–5",
+    "ats": "ATS 7–4",
+    "sp": {
+     "overall": 32,
+     "offense": 51,
+     "defense": 25
+    },
+    "last": [
+     {
+      "result": "L 10–20",
+      "opponent": "vs Texas Tech",
+      "opp_record": "(10–1, SP+ #13)"
+     },
+     {
+      "result": "L 7–28",
+      "opponent": "at BYU",
+      "opp_record": "(9–2, SP+ #15)"
+     },
+     {
+      "result": "W 42–31",
+      "opponent": "vs Iowa State",
+      "opp_record": "(5–6, SP+ #74)"
+     },
+     {
+      "result": "W 41–9",
+      "opponent": "at UCF",
+      "opp_record": "(6–5, SP+ #72)"
+     }
+    ],
+    "win_pct": 36,
+    "news": null
+   },
+   "home": {
+    "name": "Houston",
+    "rank": "#18",
+    "record": "8–3",
+    "ats": "ATS 3–8",
+    "sp": {
+     "overall": 25,
+     "offense": 13,
+     "defense": 61
+    },
+    "last": [
+     {
+      "result": "W 34–31",
+      "opponent": "at West Virginia",
+      "opp_record": "(5–6, SP+ #81)"
+     },
+     {
+      "result": "L 32–42",
+      "opponent": "at Colorado",
+      "opp_record": "(4–7, SP+ #93)"
+     },
+     {
+      "result": "W 31–24",
+      "opponent": "vs Cincinnati",
+      "opp_record": "(6–5, SP+ #72)"
+     },
+     {
+      "result": "L 13–21",
+      "opponent": "at Utah",
+      "opp_record": "(11–0, SP+ #10)"
+     }
+    ],
+    "win_pct": 64,
+    "news": null
+   }
+  },
+  {
+   "id": 401860928,
+   "anchor": "game-401860928",
+   "start": "2026-11-29T02:30:00+00:00",
+   "day": "Saturday, Nov 28",
+   "time": "8:30 PM CT",
+   "kickoff": "Sat, Nov 28 · 8:30 PM CT",
+   "neutral": false,
+   "venue": "Maverik Stadium, Logan, UT",
+   "final": null,
+   "spread": "Texas State −7",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "35°F · Wind 6 mph · Rain or snow 5%",
+   "flags": [],
+   "away": {
+    "name": "Texas State",
+    "rank": "",
+    "record": "7–4",
+    "ats": "ATS 6–5",
+    "sp": {
+     "overall": 46,
+     "offense": 11,
+     "defense": 101
+    },
+    "last": [
+     {
+      "result": "W 42–14",
+      "opponent": "vs Washington State",
+      "opp_record": "(2–9, SP+ #111)"
+     },
+     {
+      "result": "W 37–35",
+      "opponent": "vs Fresno State",
+      "opp_record": "(6–5, SP+ #56)"
+     },
+     {
+      "result": "W 42–21",
+      "opponent": "at Oregon State",
+      "opp_record": "(6–5, SP+ #58)"
+     },
+     {
+      "result": "L 45–46",
+      "opponent": "at Boise State",
+      "opp_record": "(9–2, SP+ #22)"
+     }
+    ],
+    "win_pct": 70,
+    "news": null
+   },
+   "home": {
+    "name": "Utah State",
+    "rank": "",
+    "record": "4–7",
+    "ats": "ATS 6–5",
+    "sp": {
+     "overall": 98,
+     "offense": 121,
+     "defense": 49
+    },
+    "last": [
+     {
+      "result": "L 24–31",
+      "opponent": "at Oregon State",
+      "opp_record": "(6–5, SP+ #58)"
+     },
+     {
+      "result": "L 13–30",
+      "opponent": "at San Diego State",
+      "opp_record": "(6–5, SP+ #96)"
+     },
+     {
+      "result": "W 17–10",
+      "opponent": "vs Fresno State",
+      "opp_record": "(6–5, SP+ #56)"
+     },
+     {
+      "result": "W 31–14",
+      "opponent": "vs Colorado State",
+      "opp_record": "(3–8, SP+ #120)"
+     }
+    ],
+    "win_pct": 30,
+    "news": null
+   }
+  },
+  {
+   "id": 401860927,
+   "anchor": "game-401860927",
+   "start": "2026-11-29T03:00:00+00:00",
+   "day": "Saturday, Nov 28",
+   "time": "9:00 PM CT",
+   "kickoff": "Sat, Nov 28 · 9:00 PM CT",
+   "neutral": false,
+   "venue": "Valley Children's Stadium, Fresno, CA",
+   "final": null,
+   "spread": "Fresno State −3",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "60°F · Wind 3 mph · Rain or snow 0%",
+   "flags": [],
+   "away": {
+    "name": "Oregon State",
+    "rank": "",
+    "record": "6–5",
+    "ats": "ATS 8–3",
+    "sp": {
+     "overall": 58,
+     "offense": 26,
+     "defense": 94
+    },
+    "last": [
+     {
+      "result": "W 31–24",
+      "opponent": "vs Utah State",
+      "opp_record": "(4–7, SP+ #98)"
+     },
+     {
+      "result": "L 41–46",
+      "opponent": "at Boise State",
+      "opp_record": "(9–2, SP+ #22)"
+     },
+     {
+      "result": "L 21–42",
+      "opponent": "vs Texas State",
+      "opp_record": "(7–4, SP+ #46)"
+     },
+     {
+      "result": "L 22–38",
+      "opponent": "at Fresno State",
+      "opp_record": "(6–5, SP+ #56)"
+     }
+    ],
+    "win_pct": 42,
+    "news": null
+   },
+   "home": {
+    "name": "Fresno State",
+    "rank": "",
+    "record": "6–5",
+    "ats": "ATS 7–4",
+    "sp": {
+     "overall": 56,
+     "offense": 59,
+     "defense": 58
+    },
+    "last": [
+     {
+      "result": "W 49–42",
+      "opponent": "vs Colorado State",
+      "opp_record": "(3–8, SP+ #120)"
+     },
+     {
+      "result": "L 35–37",
+      "opponent": "at Texas State",
+      "opp_record": "(7–4, SP+ #46)"
+     },
+     {
+      "result": "L 10–17",
+      "opponent": "at Utah State",
+      "opp_record": "(4–7, SP+ #98)"
+     },
+     {
+      "result": "W 38–22",
+      "opponent": "vs Oregon State",
+      "opp_record": "(6–5, SP+ #58)"
+     }
+    ],
+    "win_pct": 58,
+    "news": null
+   }
+  },
+  {
+   "id": 401864547,
+   "anchor": "game-401864547",
+   "start": "2026-11-29T04:00:00+00:00",
+   "day": "Saturday, Nov 28",
+   "time": "10:00 PM CT",
+   "kickoff": "Sat, Nov 28 · 10:00 PM CT",
+   "neutral": false,
+   "venue": "Clarence T.C. Ching Athletics Complex, Honolulu, HI",
+   "final": null,
+   "spread": "Hawai'i −13.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "71°F · Wind 8 mph · Rain or snow 5%",
+   "flags": [
+    "Sacramento State: off a bye week"
+   ],
+   "away": {
+    "name": "Sacramento State",
+    "rank": "",
+    "record": "2–9",
+    "ats": "ATS 4–7",
+    "sp": {
+     "overall": 137,
+     "offense": 138,
+     "defense": 127
+    },
+    "last": [
+     {
+      "result": "L 7–28",
+      "opponent": "at Central Michigan",
+      "opp_record": "(5–6, SP+ #113)"
+     },
+     {
+      "result": "L 17–20",
+      "opponent": "vs Toledo",
+      "opp_record": "(9–2, SP+ #54)"
+     },
+     {
+      "result": "W 31–10",
+      "opponent": "vs Kent State",
+      "opp_record": "(3–9, SP+ #132)"
+     },
+     {
+      "result": "L 17–34",
+      "opponent": "at Ball State",
+      "opp_record": "(3–8, SP+ #130)"
+     }
+    ],
+    "win_pct": 18,
+    "news": null
+   },
+   "home": {
+    "name": "Hawai'i",
+    "rank": "",
+    "record": "3–8",
+    "ats": "ATS 5–6",
+    "sp": {
+     "overall": 109,
+     "offense": 124,
+     "defense": 76
+    },
+    "last": [
+     {
+      "result": "L 8–16",
+      "opponent": "at Nevada",
+      "opp_record": "(5–6, SP+ #92)"
+     },
+     {
+      "result": "L 13–21",
+      "opponent": "vs North Dakota State",
+      "opp_record": "(9–2, SP+ #31)"
+     },
+     {
+      "result": "W 17–14",
+      "opponent": "at UTEP",
+      "opp_record": "(1–10, SP+ #135)"
+     },
+     {
+      "result": "W 56–21",
+      "opponent": "at Northern Illinois",
+      "opp_record": "(0–11, SP+ #138)"
+     }
+    ],
+    "win_pct": 82,
+    "news": null
+   }
+  }
+ ]
+}
