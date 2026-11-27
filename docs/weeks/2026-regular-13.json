@@ -3,9 +3,9 @@
  "week": 13,
  "season_type": "regular",
  "title": "Week 13",
- "generated_at": "2026-11-26T14:22:21.630965+00:00",
- "generated_label": "Thu, Nov 26 at 8:22 AM CT",
- "news_status": "113 of 134 teams checked, stopped early: Gemini busy or down",
+ "generated_at": "2026-11-27T14:21:21.502780+00:00",
+ "generated_label": "Fri, Nov 27 at 8:21 AM CT",
+ "news_status": "132 of 132 teams checked (1 had no new headlines since the last run)",
  "sp_teams": 138,
  "games": [
   {
@@ -193,12 +193,12 @@
    "kickoff": "Thu, Nov 26 · 7:00 PM CT",
    "neutral": false,
    "venue": "Jones AT&T Stadium, Lubbock, TX",
-   "final": null,
-   "spread": "Texas Tech −15.5",
+   "final": "Final: TCU 27, Texas Tech 48",
+   "spread": "Texas Tech −13.5",
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "44°F · Wind 6 mph · Rain or snow 0%",
+   "weather": "Game finished",
    "flags": [
     "TCU: one win from bowl eligibility",
     "TCU: short week (played Sat)",
@@ -208,7 +208,7 @@
    "away": {
     "name": "TCU",
     "rank": "",
-    "record": "5–6",
+    "record": "5–7",
     "ats": "ATS 4–7",
     "sp": {
      "overall": 40,
@@ -237,13 +237,13 @@
       "opp_record": "(4–7, SP+ #50)"
      }
     ],
-    "win_pct": 16,
+    "win_pct": 18,
     "news": []
    },
    "home": {
     "name": "Texas Tech",
     "rank": "#11",
-    "record": "10–1",
+    "record": "11–1",
     "ats": "ATS 6–5",
     "sp": {
      "overall": 13,
@@ -272,7 +272,7 @@
       "opp_record": "(8–3, SP+ #20)"
      }
     ],
-    "win_pct": 84,
+    "win_pct": 82,
     "news": []
    }
   },
@@ -290,7 +290,7 @@
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "42°F · Wind 8 mph · Rain 52%",
+   "weather": "36°F · Wind 11 mph · Rain 54%",
    "flags": [],
    "away": {
     "name": "Buffalo",
@@ -371,97 +371,18 @@
      }
     ],
     "win_pct": 28,
-    "news": []
-   }
-  },
-  {
-   "id": 401858536,
-   "anchor": "game-401858536",
-   "start": "2026-11-27T17:00:00+00:00",
-   "day": "Friday, Nov 27",
-   "time": "11:00 AM CT",
-   "kickoff": "Fri, Nov 27 · 11:00 AM CT",
-   "neutral": false,
-   "venue": "Kinnick Stadium, Iowa City, IA",
-   "final": null,
-   "spread": "Iowa −4.5",
-   "line_source": "DraftKings",
-   "tossup": false,
-   "prob_source": "betting odds",
-   "weather": "36°F · Wind 11 mph · Rain or snow 0%",
-   "flags": [
-    "Nebraska: ranked #25 (CFP)",
-    "Iowa: ranked #13 (CFP)"
-   ],
-   "away": {
-    "name": "Nebraska",
-    "rank": "#25",
-    "record": "7–4",
-    "ats": "ATS 8–3",
-    "sp": {
-     "overall": 18,
-     "offense": 40,
-     "defense": 9
-    },
-    "last": [
+    "news": [
      {
-      "result": "W 31–28",
-      "opponent": "vs Ohio State",
-      "opp_record": "(7–4, SP+ #4)"
-     },
-     {
-      "result": "W 31–0",
-      "opponent": "at Rutgers",
-      "opp_record": "(3–8, SP+ #114)"
-     },
-     {
-      "result": "L 13–24",
-      "opponent": "at Illinois",
-      "opp_record": "(6–5, SP+ #44)"
-     },
-     {
-      "result": "L 10–17",
-      "opponent": "vs Washington",
-      "opp_record": "(7–4, SP+ #37)"
+      "text": "Buffalo brings a six-game winning streak into its matchup at Akron.",
+      "sources": [
+       {
+        "title": "Buffalo Takes Six-Game Winning Streak to Akron After Scoring Season-High 40 Points",
+        "source": "Athlon Sports",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMEtXNGxXQnMyTnhjRy1lMzY4RGlWLTc1N0hCUHFoZTltQko0M3I3SFI5TlVqQWc1aDktaWlDMGFGclpOMl9BLUNCSi1hZC1sa0hibDF5dmRCaXAzdW1Od2UxTmdmODZBWWNlVnFNRllzT0ZManlObld1b18xMW5FRWc0MmdtZWhQbTZjTEJfTmpWR3Q1Z1lTMXkxaU9HTDl1bW9yd0dhYUR1MEpzNkE?oc=5"
+       }
+      ]
      }
-    ],
-    "win_pct": 36,
-    "news": []
-   },
-   "home": {
-    "name": "Iowa",
-    "rank": "#13",
-    "record": "9–2",
-    "ats": "ATS 8–3",
-    "sp": {
-     "overall": 16,
-     "offense": 52,
-     "defense": 4
-    },
-    "last": [
-     {
-      "result": "W 34–17",
-      "opponent": "at Illinois",
-      "opp_record": "(6–5, SP+ #44)"
-     },
-     {
-      "result": "W 28–7",
-      "opponent": "vs Purdue",
-      "opp_record": "(3–8, SP+ #91)"
-     },
-     {
-      "result": "W 24–10",
-      "opponent": "at Northwestern",
-      "opp_record": "(6–5, SP+ #32)"
-     },
-     {
-      "result": "W 30–0",
-      "opponent": "vs Wisconsin",
-      "opp_record": "(7–4, SP+ #39)"
-     }
-    ],
-    "win_pct": 64,
-    "news": []
+    ]
    }
   },
   {
@@ -478,7 +399,7 @@
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "41°F · Wind 14 mph · Rain or snow 9%",
+   "weather": "38°F · Wind 13 mph · Rain or snow 12%",
    "flags": [],
    "away": {
     "name": "Toledo",
@@ -561,11 +482,11 @@
    "neutral": false,
    "venue": "Vaught-Hemingway Stadium, Oxford, MS",
    "final": null,
-   "spread": "Ole Miss −18.5",
+   "spread": "Ole Miss −17.5",
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "40°F · Wind 9 mph · Rain or snow 0%",
+   "weather": "44°F · Wind 11 mph · Rain or snow 0%",
    "flags": [
     "Mississippi State: one win from bowl eligibility",
     "Ole Miss: ranked #22 (CFP)"
@@ -602,8 +523,19 @@
       "opp_record": "(9–2, SP+ #8)"
      }
     ],
-    "win_pct": 12,
-    "news": []
+    "win_pct": 13,
+    "news": [
+     {
+      "text": "Mississippi State star quarterback Kamario Taylor is not playing in the Egg Bowl.",
+      "sources": [
+       {
+        "title": "What happened to Kamario Taylor? Why Mississippi State star QB isn't playing in Egg Bowl",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd1RMYlliNlotQ0pSQkZTbWFfU2NNV1B3Y1JSSGNDY0I4Znc5a2NITXRRWHhKYnJyN3BJdklZQkNIUGpscGRkcHl3QnlfZTJIZzFCNlQ2QnViMVhUX0lmWkdMMTI2Rmd5TGs4ZS0weEVWT3hCSUR6WGZlVU9XbWczX3k0cWE1d2g4VUl6NEhSamdESkFlYmtWb1dTODc3Q05RcVhoTHdxNWg?oc=5"
+       }
+      ]
+     }
+    ]
    },
    "home": {
     "name": "Ole Miss",
@@ -637,8 +569,19 @@
       "opp_record": "(7–4, SP+ #49)"
      }
     ],
-    "win_pct": 88,
-    "news": []
+    "win_pct": 87,
+    "news": [
+     {
+      "text": "Landry Kiffin was left shocked by Ole Miss fan backlash following her dad's exit for the LSU head coach job.",
+      "sources": [
+       {
+        "title": "Landry Kiffin left shocked by Ole Miss fan backlash after her dad's bitter exit for LSU head coach job",
+        "source": "The Sun",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRDhTUDc5RDhhV1lsVHZkWmtzVkZDMWdiNnhEN3dERXdDdHlrTXNlUGwyZi14MGgwaE9oUGpGci10a2QxUnVJb052T2RZRl8wRFFGQVNTZ21fYWRES1RSWEJYMkRhaXlrTDRvcHZIMDF1WWRvdzZGWTdxeG9DaDRLaXBtb0lZWG5BVlpxbnJ3QXRXYVlLR2RV?oc=5"
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -651,7 +594,7 @@
    "neutral": false,
    "venue": "Alamodome, San Antonio, TX",
    "final": null,
-   "spread": "UTSA −1.5",
+   "spread": "Tulsa −1.5",
    "line_source": "DraftKings",
    "tossup": true,
    "prob_source": "betting odds",
@@ -689,7 +632,7 @@
       "opp_record": "(5–5, SP+ #79)"
      }
     ],
-    "win_pct": 49,
+    "win_pct": 53,
     "news": []
    },
    "home": {
@@ -724,7 +667,7 @@
       "opp_record": "(6–5, SP+ #112)"
      }
     ],
-    "win_pct": 51,
+    "win_pct": 47,
     "news": [
      {
       "text": "Baylor targets UTSA head coach Jeff Traylor and could finalize a deal before the week ends.",
@@ -740,6 +683,96 @@
    }
   },
   {
+   "id": 401858536,
+   "anchor": "game-401858536",
+   "start": "2026-11-27T17:08:00+00:00",
+   "day": "Friday, Nov 27",
+   "time": "11:08 AM CT",
+   "kickoff": "Fri, Nov 27 · 11:08 AM CT",
+   "neutral": false,
+   "venue": "Kinnick Stadium, Iowa City, IA",
+   "final": null,
+   "spread": "Iowa −3.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "39°F · Wind 9 mph · Rain or snow 0%",
+   "flags": [
+    "Nebraska: ranked #25 (CFP)",
+    "Iowa: ranked #13 (CFP)"
+   ],
+   "away": {
+    "name": "Nebraska",
+    "rank": "#25",
+    "record": "7–4",
+    "ats": "ATS 8–3",
+    "sp": {
+     "overall": 18,
+     "offense": 40,
+     "defense": 9
+    },
+    "last": [
+     {
+      "result": "W 31–28",
+      "opponent": "vs Ohio State",
+      "opp_record": "(7–4, SP+ #4)"
+     },
+     {
+      "result": "W 31–0",
+      "opponent": "at Rutgers",
+      "opp_record": "(3–8, SP+ #114)"
+     },
+     {
+      "result": "L 13–24",
+      "opponent": "at Illinois",
+      "opp_record": "(6–5, SP+ #44)"
+     },
+     {
+      "result": "L 10–17",
+      "opponent": "vs Washington",
+      "opp_record": "(7–4, SP+ #37)"
+     }
+    ],
+    "win_pct": 36,
+    "news": []
+   },
+   "home": {
+    "name": "Iowa",
+    "rank": "#13",
+    "record": "9–2",
+    "ats": "ATS 8–3",
+    "sp": {
+     "overall": 16,
+     "offense": 52,
+     "defense": 4
+    },
+    "last": [
+     {
+      "result": "W 34–17",
+      "opponent": "at Illinois",
+      "opp_record": "(6–5, SP+ #44)"
+     },
+     {
+      "result": "W 28–7",
+      "opponent": "vs Purdue",
+      "opp_record": "(3–8, SP+ #91)"
+     },
+     {
+      "result": "W 24–10",
+      "opponent": "at Northwestern",
+      "opp_record": "(6–5, SP+ #32)"
+     },
+     {
+      "result": "W 30–0",
+      "opponent": "vs Wisconsin",
+      "opp_record": "(7–4, SP+ #39)"
+     }
+    ],
+    "win_pct": 64,
+    "news": []
+   }
+  },
+  {
    "id": 401869930,
    "anchor": "game-401869930",
    "start": "2026-11-27T20:00:00+00:00",
@@ -749,11 +782,11 @@
    "neutral": false,
    "venue": "Hancock Whitney Stadium, Mobile, AL",
    "final": null,
-   "spread": "South Alabama −3.5",
+   "spread": "South Alabama −3",
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "55°F · Wind 8 mph · Rain or snow 0%",
+   "weather": "56°F · Wind 9 mph · Rain or snow 0%",
    "flags": [],
    "away": {
     "name": "App State",
@@ -787,7 +820,7 @@
       "opp_record": "(7–4, SP+ #62)"
      }
     ],
-    "win_pct": 40,
+    "win_pct": 42,
     "news": []
    },
    "home": {
@@ -822,7 +855,7 @@
       "opp_record": "(9–2, SP+ #53)"
      }
     ],
-    "win_pct": 60,
+    "win_pct": 58,
     "news": []
    }
   },
@@ -840,7 +873,7 @@
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "57°F · Wind 10 mph · Rain or snow 0%",
+   "weather": "58°F · Wind 9 mph · Rain or snow 0%",
    "flags": [
     "Florida: ranked #20 (CFP)",
     "Florida State: one win from bowl eligibility"
@@ -878,7 +911,18 @@
      }
     ],
     "win_pct": 68,
-    "news": []
+    "news": [
+     {
+      "text": "The upcoming game between Florida and Florida State includes injury considerations.",
+      "sources": [
+       {
+        "title": "Florida vs. FSU: How to watch, weather, injuries, odds, announcers, and more",
+        "source": "Hail Florida Hail",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcWd2VmFfYjBJUUQ1cHNKZ2g3RGdFRDh1NXJJaUZJd2I2dTR6NDYyQ1doa0g1Z1gzd3ozdkZkbFlCanlPRlhXeTJWNjNQcnpTRjRKTnMycHkxbWJpWEtFWk1UeVR4WWctOXlhZVltVFZScDRJeWw5ZTg4VE93RGQzckYyQVo1VTRPcGkxVmFjX2swS0U4TVZlNjFOcnVNQQ?oc=5"
+       }
+      ]
+     }
+    ]
    },
    "home": {
     "name": "Florida State",
@@ -923,6 +967,16 @@
         "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOVJXTy1fZkl4cHZLUFZjWVhzemlBNFF0UmtyUjc3QUxWM2hYYVZmRTZfUEd3MmVSSFFFS0xxWWluZnBQZ0Z6ODNKMEJ2dnNJdU1MRDVHd2lhS19PbXBaTUo4a1VaVjFYSUppTnlwdmhXVjRlaGZyb0ZRNm5TWmNzb04yX1NLMjlmc1VzRWpvQXRiOTNDVGZRYTZCZ1lyZw?oc=5"
        }
       ]
+     },
+     {
+      "text": "LSU's Weis Jr. is reported as a front-runner for Florida State's offensive coordinator job.",
+      "sources": [
+       {
+        "title": "Report: LSU’s Weis Jr. a Front-Runner for Florida State’s OC Job",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOV19xcXFlS3NINzgxRnFKUlpRWG5XcGVwVndGVTBqSzJDWklTamUxVHByd1VTYXYxbGs3Y09XQnNKejV2b1YzZzc3NEc4X3l4TnczejY1UUROQkh0TS1pU0l5NkNqRWJGanFDOFpaNlBselJ3WHVOeEswMlU4WVBSVlVORWVDQTBOSGFIdjZoRTZ4NVV2?oc=5"
+       }
+      ]
      }
     ]
    }
@@ -937,11 +991,11 @@
    "neutral": false,
    "venue": "Simmons Bank Liberty Stadium, Memphis, TN",
    "final": null,
-   "spread": "Memphis −18.5",
+   "spread": "Memphis −19.5",
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "44°F · Wind 9 mph · Rain or snow 1%",
+   "weather": "47°F · Wind 8 mph · Rain or snow 0%",
    "flags": [],
    "away": {
     "name": "Temple",
@@ -975,8 +1029,19 @@
       "opp_record": "(7–4, SP+ #88)"
      }
     ],
-    "win_pct": 13,
-    "news": []
+    "win_pct": 11,
+    "news": [
+     {
+      "text": "The Temple Owls enter the matchup following their sixth consecutive loss.",
+      "sources": [
+       {
+        "title": "Memphis and Temple Seek Rebound From Upset Losses After Owls Drop Sixth Straight",
+        "source": "Athlon Sports",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbFM4ZXBNNWJwZW9Gak9fNVE4NXBfYzJWS00wYlpKRkhtQWNZNkRRMTNiU0d2cWh1UHIyemZtZHJ6ck11UVNlTnZhSk5Eam8walNmcm1YWDdvRlN6blBXMXFKNFh6dk5xN1R1bUFUbUdGOXV0YTVyUWJXb1BuUE93Y2x3R1Mzd1dSQmxLWmJkMktPVXB3VHhqeXllNldJNHhMVjZWeEJOVWxSYVhGSEJCWg?oc=5"
+       }
+      ]
+     }
+    ]
    },
    "home": {
     "name": "Memphis",
@@ -1010,7 +1075,7 @@
       "opp_record": "(7–4, SP+ #88)"
      }
     ],
-    "win_pct": 87,
+    "win_pct": 89,
     "news": [
      {
       "text": "Memphis coach Charles Huff publicly shut down rumors linking him to Maryland and stated he is committed to remaining with the team.",
@@ -1055,11 +1120,11 @@
    "neutral": false,
    "venue": "CEFCU Stadium, San Jose, CA",
    "final": null,
-   "spread": "North Dakota State −7.5",
+   "spread": "North Dakota State −8.5",
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "61°F · Wind 3 mph · Rain or snow 0%",
+   "weather": "58°F · Wind 3 mph · Rain or snow 0%",
    "flags": [
     "San José State: one win from bowl eligibility"
    ],
@@ -1148,7 +1213,7 @@
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "62°F · Wind 8 mph · Rain or snow 0%",
+   "weather": "61°F · Wind 14 mph · Rain or snow 0%",
    "flags": [],
    "away": {
     "name": "Air Force",
@@ -1182,7 +1247,7 @@
       "opp_record": "(6–5, SP+ #70)"
      }
     ],
-    "win_pct": 31,
+    "win_pct": 30,
     "news": []
    },
    "home": {
@@ -1217,7 +1282,7 @@
       "opp_record": "(5–7, SP+ #118)"
      }
     ],
-    "win_pct": 69,
+    "win_pct": 70,
     "news": []
    }
   },
@@ -1231,7 +1296,7 @@
    "neutral": false,
    "venue": "Kyle Field, College Station, TX",
    "final": null,
-   "spread": "Texas −10.5",
+   "spread": "Texas −11.5",
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
@@ -1318,7 +1383,28 @@
      }
     ],
     "win_pct": 21,
-    "news": []
+    "news": [
+     {
+      "text": "Colin Simmons is not trending to play against Texas A&M.",
+      "sources": [
+       {
+        "title": "Nov. 26 injury report: Colin Simmons is not trending to play against Texas A&M",
+        "source": "On3",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObk9YRXdoeGpXRVRuN1d6ZlAzQWRVNjlwQ3dDZ0FXYU45WnlSVlhNZlNpTklud2Q4TnBLZkNVRllzQkhvdGJoUHpfMUZtWXRRbFlhUUF5RzJmUW42Z2xDUEhaUy1yd0NROHlsWVFOclBoNnVNVk9GX011ZEMxX3RDZGFGR0RZbTM1M0tGZ1JYMmZOdFBqaHozRjRyVEVvUmNsQ09rTkE5OHNKMXNlQjZ4VG9NWjdlTFl2bWJla3gtc1IxcVhSa2lsMVNzVDQ?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "The Texas A&M offense aims to solve its season-long funk in the finale against Texas.",
+      "sources": [
+       {
+        "title": "Can Texas A&M offense solve its season-long funk in finale against Texas?",
+        "source": "Houston Chronicle",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeWRubS1YOWNlbUFGbl9ORGJubVE0YTRtZ25RZjNIVmEta2NPT0JuUEtUbzNFYkJ5OU5iQWVEWDMzbVFVaXU3SzVBcDdoX253cjRDU0VuTHU1N1dUTG9TVzhIcmtFQzlyZWU5UFFpZjc5VWVFMzVrV1NOOGhvUTlkOV9BX2NESVUwSVdhZTE0bmd1bFdSNmYweFRKekVTWDlnX3BRME83QVloeXRFSG9r?oc=5"
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -1331,11 +1417,11 @@
    "neutral": false,
    "venue": "Camp Randall Stadium, Madison, WI",
    "final": null,
-   "spread": "Wisconsin −8.5",
+   "spread": "Wisconsin −9.5",
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "38°F · Wind 9 mph · Rain or snow 0%",
+   "weather": "39°F · Wind 7 mph · Rain or snow 0%",
    "flags": [],
    "away": {
     "name": "Minnesota",
@@ -1369,7 +1455,7 @@
       "opp_record": "(9–2, SP+ #5)"
      }
     ],
-    "win_pct": 28,
+    "win_pct": 26,
     "news": []
    },
    "home": {
@@ -1404,7 +1490,7 @@
       "opp_record": "(9–2, SP+ #16)"
      }
     ],
-    "win_pct": 72,
+    "win_pct": 74,
     "news": [
      {
       "text": "Wisconsin has a lineup controversy and a shaken-up lineup.",
@@ -1434,11 +1520,11 @@
    "neutral": false,
    "venue": "Rice-Eccles Stadium, Salt Lake City, UT",
    "final": null,
-   "spread": "Utah −26.5",
+   "spread": "Utah −25.5",
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "50°F · Wind 6 mph · Rain or snow 8%",
+   "weather": "48°F · Wind 3 mph · Rain or snow 3%",
    "flags": [
     "West Virginia: one win from bowl eligibility",
     "Utah: ranked #2 (CFP)"
@@ -1467,12 +1553,12 @@
      {
       "result": "L 48–53",
       "opponent": "at Texas Tech",
-      "opp_record": "(10–1, SP+ #13)"
+      "opp_record": "(11–1, SP+ #13)"
      },
      {
       "result": "W 24–20",
       "opponent": "at TCU",
-      "opp_record": "(5–6, SP+ #40)"
+      "opp_record": "(5–7, SP+ #40)"
      }
     ],
     "win_pct": 7,
@@ -1484,6 +1570,26 @@
         "title": "Scouting West Virginia's Quarterbacks Ahead of Black Friday Matchup",
         "source": "On3",
         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUnVFZHJ3c0xNc0dJUVJScW0wZjljUU9nQmgxM3BTMHZJU1pZa0lIcmhOSXdBYmR6RnV2NXRaZ3h4TVplUS1OYTJ1X0xET1ZMbzFDLXdEaS1rdGtpaElnd2k5UUJaTU9mem1QYjE1SGRNOWdzUGFJMU1jczA0ZFhlV1hQVDF5Z0ZhXzZzVU9Kc3EwM3VTZjEwV1pvUXgtVDFBQjNYQ3Nqbk5jM25Z?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "A transfer update surfaced for West Virginia quarterback Michael Hawkins before the Utah game.",
+      "sources": [
+       {
+        "title": "West Virginia QB Michael Hawkins Transfer Update Surfaces Before Utah Game",
+        "source": "Heavy.com",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSGpqWm5BN1JBSE1tR1FRMDNjY0dremFiQVUwTDA1LTUxaERCVXlRdGx1T2ZseWNWTFFoVElaY2t1S19Zb2Z5djlyQzFiMFM2U0pBZTRoNVpJRjNTZEE5V2J3Z1lHemRVelk4OXNWNzN5bG04RW5KNFkxakgyVHkyN2pRbEJJWGVGc3BWXzZQdjN5TjlEN3pLb3FRMEdER2MyRDBKVkVxSDJrWWJmQ1dLOFlqbGl1OWRRUi1jOGE5NlVXWFJrRl9NckxB?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "Utah running back Wayshawn Parker received a notable injury upgrade for the West Virginia game.",
+      "sources": [
+       {
+        "title": "Utah RB Wayshawn Parker gets notable injury upgrade for West Virginia game",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSzdscDBLTmZUTkVRNVplbUtzRkRSSnR6RTU5SFpIWndsLVBaSDZMOFJ5alAyZWF6LWRWcm1IcXkxbDlYNVg1LUpTRzRRR0p4TU1Udmlkb2hYaGdsOEFzWXkyMzZUeE5rb3RZRFFlWmliV01waEtGMWpfS0xZb2RvcFNiRmY4eldadGw4RUh6QkY1U2dmbEdLS1dn?oc=5"
        }
       ]
      }
@@ -1503,7 +1609,7 @@
      {
       "result": "W 38–17",
       "opponent": "at TCU",
-      "opp_record": "(5–6, SP+ #40)"
+      "opp_record": "(5–7, SP+ #40)"
      },
      {
       "result": "W 40–39",
@@ -1546,11 +1652,11 @@
    "neutral": false,
    "venue": "Scheumann Stadium, Muncie, IN",
    "final": null,
-   "spread": "Central Michigan −4",
+   "spread": "Central Michigan −3.5",
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "43°F · Wind 13 mph · Rain or snow 1%",
+   "weather": "43°F · Wind 12 mph · Rain or snow 2%",
    "flags": [
     "Central Michigan: one win from bowl eligibility",
     "Ball State: off a bye week"
@@ -1587,7 +1693,7 @@
       "opp_record": "(8–4, SP+ #85)"
      }
     ],
-    "win_pct": 63,
+    "win_pct": 62,
     "news": []
    },
    "home": {
@@ -1622,7 +1728,7 @@
       "opp_record": "(2–9, SP+ #137)"
      }
     ],
-    "win_pct": 37,
+    "win_pct": 38,
     "news": []
    }
   },
@@ -1640,7 +1746,7 @@
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "55°F · Wind 6 mph · Rain or snow 0%",
+   "weather": "54°F · Wind 8 mph · Rain or snow 0%",
    "flags": [],
    "away": {
     "name": "Navy",
@@ -1674,7 +1780,7 @@
       "opp_record": "(7–4, SP+ #67)"
      }
     ],
-    "win_pct": 86,
+    "win_pct": 85,
     "news": []
    },
    "home": {
@@ -1709,7 +1815,7 @@
       "opp_record": "(6–5, SP+ #112)"
      }
     ],
-    "win_pct": 14,
+    "win_pct": 15,
     "news": []
    }
   },
@@ -1727,7 +1833,7 @@
    "line_source": "DraftKings",
    "tossup": true,
    "prob_source": "betting odds",
-   "weather": "60°F · Wind 11 mph · Rain or snow 0%",
+   "weather": "56°F · Wind 10 mph · Rain or snow 0%",
    "flags": [],
    "away": {
     "name": "Louisiana Tech",
@@ -1762,7 +1868,18 @@
      }
     ],
     "win_pct": 45,
-    "news": []
+    "news": [
+     {
+      "text": "Louisiana Tech quarterback Blake Baker faces a transfer decision.",
+      "sources": [
+       {
+        "title": "Louisiana Tech QB Blake Baker Faces Transfer Decision",
+        "source": "Heavy.com",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYWVlRGtDS0VkZUd0NkFhRXBoWjlkNE5KeWEyUUI3TlRHbkVJdmNhUEUxVVdURk5pQzVuX25iaVJwLVN6aHZGUVpzRWhfR0JqOUJ3blZTTzBtb3UyUlphVVE0TEZUME0wRXdRT1YyUzFMTzRVVlJTbVZHbGE2SXZrVWFkcVB2MXhTQml5eVRyY3pISG5j?oc=5"
+       }
+      ]
+     }
+    ]
    },
    "home": {
     "name": "Georgia Southern",
@@ -1814,7 +1931,7 @@
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "45°F · Wind 15 mph · Rain or snow 0%",
+   "weather": "44°F · Wind 11 mph · Rain or snow 1%",
    "flags": [
     "Louisville: ranked #19 (CFP)"
    ],
@@ -1851,7 +1968,18 @@
      }
     ],
     "win_pct": 56,
-    "news": []
+    "news": [
+     {
+      "text": "Lincoln Kienholz's transfer decision regarding Louisville was discussed.",
+      "sources": [
+       {
+        "title": "Louisville’s Lincoln Kienholz Transfer Decision Discussed",
+        "source": "Heavy.com",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZTkzVkVGNVFFbGVuMmZYdlE4NHBWdW40MWNKWXlHTXkyQzg0Q0NBRDNHbG0yMml2UngzQ0N5Q2JMRk1yeVhrUEhPZW9tVnk2Ni1fZ0JrZ1RqRERFNUkwbXdtN3pHNmpfRlBMcF9aUEhRYlNiN1FrbWo4Y0hmMkFqUjJmZ0paT0hLaEl6d1VBdm85QQ?oc=5"
+       }
+      ]
+     }
+    ]
    },
    "home": {
     "name": "Kentucky",
@@ -1886,7 +2014,18 @@
      }
     ],
     "win_pct": 44,
-    "news": []
+    "news": [
+     {
+      "text": "Will Stein explained his decision to not call plays for Kentucky Football.",
+      "sources": [
+       {
+        "title": "Will Stein explains his decision to not call plays for Kentucky Football",
+        "source": "A Sea Of Blue",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZkZvZFRFb2gtbWtZWDhXRUJKOWQ1TzNQM2RQM0RwYjB1X1Y1X0lVUGRCazlXS3c5by1rMVp3d0psX004Uy15MHg5aVpYa3phQTBWeXh5Z1VjVmRhSEI5WmxzTUtBZ0tsUldvQ2FaczVNSV9DNzcxMWpHcTZ0cE1jSlpyMDlabEluQnB4OEdKajI0dVdSNjd4amF4bzBYby0zclBOSXZiQUdwbzRCWUxZZ01fZVI3ZzVhUFg1OXRGcWVCbnc5TUJXbzlHZlZadGVRaW1YWA?oc=5"
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -1899,11 +2038,11 @@
    "neutral": false,
    "venue": "Hard Rock Stadium, Miami Gardens, FL",
    "final": null,
-   "spread": "Miami −25.5",
+   "spread": "Miami −24.5",
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "72°F · Wind 6 mph · Rain or snow 0%",
+   "weather": "69°F · Wind 5 mph · Rain or snow 0%",
    "flags": [
     "Boston College: one win from bowl eligibility",
     "Miami: ranked #7 (CFP)"
@@ -2020,11 +2159,11 @@
    "neutral": false,
    "venue": "Kenan Stadium, Chapel Hill, NC",
    "final": null,
-   "spread": "North Carolina −6",
+   "spread": "North Carolina −5.5",
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "57°F · Wind 8 mph · Rain or snow 0%",
+   "weather": "55°F · Wind 9 mph · Rain or snow 0%",
    "flags": [
     "NC State: one win from bowl eligibility",
     "North Carolina: one win from bowl eligibility"
@@ -2152,11 +2291,11 @@
    "neutral": false,
    "venue": "Ohio Stadium, Columbus, OH",
    "final": null,
-   "spread": "Ohio State −10.5",
+   "spread": "Ohio State −10",
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "44°F · Wind 10 mph · Rain or snow 1%",
+   "weather": "43°F · Wind 10 mph · Rain or snow 2%",
    "flags": [
     "Ohio State: ranked #21 (CFP)"
    ],
@@ -2399,11 +2538,11 @@
    "neutral": false,
    "venue": "War Memorial Stadium, Laramie, WY",
    "final": null,
-   "spread": "UConn −3",
+   "spread": "UConn −3.5",
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "39°F · Wind 22 mph · Snow 54%",
+   "weather": "36°F · Wind 13 mph · Rain 54%",
    "flags": [],
    "away": {
     "name": "UConn",
@@ -2437,7 +2576,7 @@
       "opp_record": "(9–2, SP+ #65)"
      }
     ],
-    "win_pct": 58,
+    "win_pct": 60,
     "news": []
    },
    "home": {
@@ -2472,7 +2611,7 @@
       "opp_record": "(9–2, SP+ #65)"
      }
     ],
-    "win_pct": 42,
+    "win_pct": 40,
     "news": [
      {
       "text": "Wyoming and Liberty were penalized with NCAA tampering penalties ahead of their season finales.",
@@ -2526,7 +2665,7 @@
    "line_source": "DraftKings",
    "tossup": true,
    "prob_source": "betting odds",
-   "weather": "46°F · Wind 11 mph · Rain or snow 1%",
+   "weather": "44°F · Wind 11 mph · Rain or snow 1%",
    "flags": [],
    "away": {
     "name": "Illinois",
@@ -2635,7 +2774,7 @@
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "58°F · Wind 6 mph · Rain or snow 0%",
+   "weather": "58°F · Wind 2 mph · Rain or snow 2%",
    "flags": [],
    "away": {
     "name": "LSU",
@@ -2688,6 +2827,16 @@
         "title": "Arkansas Football Availability Report: LSU week (Wednesday)",
         "source": "On3",
         "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQnEzUF9ubkVqbnJvRUNXaktKdjRVVHpoSXFHX254Ni1TS0JKQVFROUt5bjZYWUoyelNRTWdYYUZlR0tvVXltSnVXS21sVV9GN3NLZHhNYl9BdWEtMVBOaTBnazdKMTU3clBCckU1OXRRUkNCTTJzS2dsYnVsMUhycnBWZF8wTkdhcFhWZ3BHTHFyVWFoVnZQTHkwT1ZONlE?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "Whit Weeks will not return for LSU in the regular-season finale against Arkansas.",
+      "sources": [
+       {
+        "title": "Whit Weeks Won't Return for LSU in the Regular-Season Finale",
+        "source": "Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYXNuVXZoT0F0Z0RjajhGSG1NM2hscEdzQlR2NFN2N3JUSGU5al9KQzRWMk5rQkoybW5wOW4xZFFZY1c4RE9RR3hPXzRZQkdUdlBNbm8zVGJBdTFBZE1iaUxVQzI0X3RhQlFDS2JWTk1WRmhHb3NTQ19FWGNBQWFhYWVxdk1nU185REszcEtYNFFtLTJTdzBjMV9WWHYtQ2gw?oc=5"
        }
       ]
      }
@@ -2743,7 +2892,7 @@
    "line_source": "DraftKings",
    "tossup": true,
    "prob_source": "betting odds",
-   "weather": "58°F · Wind 12 mph · Rain or snow 0%",
+   "weather": "54°F · Wind 10 mph · Rain or snow 0%",
    "flags": [],
    "away": {
     "name": "Florida Atlantic",
@@ -2830,7 +2979,7 @@
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "57°F · Wind 12 mph · Rain or snow 0%",
+   "weather": "52°F · Wind 14 mph · Rain or snow 0%",
    "flags": [],
    "away": {
     "name": "Southern Miss",
@@ -2928,7 +3077,7 @@
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "68°F · Wind 12 mph · Rain or snow 0%",
+   "weather": "68°F · Wind 13 mph · Rain or snow 0%",
    "flags": [],
    "away": {
     "name": "Marshall",
@@ -2962,7 +3111,7 @@
       "opp_record": "(3–8, SP+ #124)"
      }
     ],
-    "win_pct": 64,
+    "win_pct": 66,
     "news": []
    },
    "home": {
@@ -2997,7 +3146,7 @@
       "opp_record": "(3–8, SP+ #128)"
      }
     ],
-    "win_pct": 36,
+    "win_pct": 34,
     "news": []
    }
   },
@@ -3015,7 +3164,7 @@
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "53°F · Wind 15 mph · Rain or snow 0%",
+   "weather": "51°F · Wind 11 mph · Rain or snow 1%",
    "flags": [
     "Kennesaw State: one win from bowl eligibility"
    ],
@@ -3104,7 +3253,7 @@
    "line_source": "DraftKings",
    "tossup": true,
    "prob_source": "betting odds",
-   "weather": "59°F · Wind 5 mph · Rain 51%",
+   "weather": "55°F · Wind 24 mph · Rain 31%",
    "flags": [],
    "away": {
     "name": "UCF",
@@ -3200,6 +3349,26 @@
         "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeTNLVGstRGpac2lYbTNYeUdMMTR6SkNBMk9FUXJ1a3NCcXF5QUxaU3lfdzhaQ3RHSEtrdWVQdFJGb2dVbzRaMGU2WmhQN2dOYWFFWWRiLVB6ZDFvc0hhMDktU3pXZnJLYUxPOTVVaWtiTWMxNjluVWpVNkFFVHgwVkZPOGI0V1NsbUN0Ny1tVUtUUnlWZVkxY2lDV3NwSGMzdThUdEtYNHg4ekVKcWd1Uml4dDlmbExR?oc=5"
        }
       ]
+     },
+     {
+      "text": "Reports emerged regarding Deion Sanders facing an uncertain future or potential exit from Colorado following the season finale.",
+      "sources": [
+       {
+        "title": "Deion Sanders to Be Fired After Colorado’s Season Finale: Report",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOb09nOHE1UzBubFpQZjRTZTVkUTR1bU9JdlQ4LTQ5VDFjR1VwZHBnSUF4WEYwSUZhQWh3VXNqWUlXb2piS29EdUZJOG9JVFZZbWdFRkk1MGtOcU9yNkp6OUFhRVNSbDlVVEVCQ08yY3oxSElUOHJNT2I0ckNnWV9PRjZrNVFqN2NweGtaWFlwMGR2QUFnMkZRM0NVX3lqc1YxUHkw?oc=5"
+       },
+       {
+        "title": "Report: Deion Sanders Could Be Fired by Colorado After 2026 Season",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZ3NIVVZCalpGYmlxQkJSM1h0djBJVU5WekRvRUx5TzFNcWtJOU51NGlqcHpOU19NQjVNbmJpZmRucldoWUFtcDJGV0lHdEpwUk1PUDZnTk1UMWlOS3FzWUdZQTdKbHBNY0NQdFBrclM5Q2ZhLURuby1Ga0lHUWNZYXVzdWlTeEZZNFZQenVRTFl1Q0N2dW4xRzEyQ3d0X0k?oc=5"
+       },
+       {
+        "title": "Deion Sanders faces uncertain future at Colorado as report raises possibility of Coach Prime exit",
+        "source": "Glory Colorado",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPai1qa2FDOU5zNmotRUstMU50cndDOG5yb1pkUS1VNFNESWIwSDcwbS03bzdtNnNtT29xa3RTd1RMR0ZxX1RoeXg1YXFRTG43bUVMbERNWHpFZWRoRjI0bTV2WXg0c0Z2Q0tQdnVMNHFFZXBZaE1qUUdkMnMxNzljZWhfcGJiSnFKQ1h5b0pGSFE2Y09qWnlYaTRZLWxNTWZKaFRqVVdUMXNCaHNwZDZ0RmIyZDI4YWVYOFV6dzZSU3ZYTEswYXE1UVRGMHBGU1ExX2c?oc=5"
+       }
+      ]
      }
     ]
    }
@@ -3218,7 +3387,7 @@
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "74°F · Wind 4 mph · Rain or snow 0%",
+   "weather": "70°F · Wind 5 mph · Rain or snow 0%",
    "flags": [],
    "away": {
     "name": "Sam Houston",
@@ -3301,11 +3470,11 @@
    "neutral": false,
    "venue": "Center Parc Stadium, Atlanta, GA",
    "final": null,
-   "spread": "Louisiana −5.5",
+   "spread": "Louisiana −4.5",
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "61°F · Wind 9 mph · Rain or snow 0%",
+   "weather": "56°F · Wind 10 mph · Rain or snow 0%",
    "flags": [
     "Georgia State: one win from bowl eligibility"
    ],
@@ -3390,11 +3559,11 @@
    "neutral": false,
    "venue": "Jack Trice Stadium, Ames, IA",
    "final": null,
-   "spread": "Iowa State −3.5",
+   "spread": "Iowa State −4",
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "51°F · Wind 10 mph · Rain or snow 8%",
+   "weather": "49°F · Wind 7 mph · Rain or snow 1%",
    "flags": [
     "Iowa State: one win from bowl eligibility"
    ],
@@ -3417,7 +3586,7 @@
      {
       "result": "L 10–20",
       "opponent": "at TCU",
-      "opp_record": "(5–6, SP+ #40)"
+      "opp_record": "(5–7, SP+ #40)"
      },
      {
       "result": "L 28–66",
@@ -3494,7 +3663,7 @@
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "54°F · Wind 13 mph · Rain or snow 0%",
+   "weather": "52°F · Wind 10 mph · Rain or snow 1%",
    "flags": [
     "James Madison: off a bye week"
    ],
@@ -3530,7 +3699,7 @@
       "opp_record": "(5–6, SP+ #104)"
      }
     ],
-    "win_pct": 14,
+    "win_pct": 13,
     "news": []
    },
    "home": {
@@ -3565,7 +3734,7 @@
       "opp_record": "(7–4, SP+ #94)"
      }
     ],
-    "win_pct": 86,
+    "win_pct": 87,
     "news": []
    }
   },
@@ -3583,7 +3752,7 @@
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "56°F · Wind 13 mph · Rain or snow 0%",
+   "weather": "54°F · Wind 12 mph · Rain or snow 1%",
    "flags": [],
    "away": {
     "name": "New Mexico State",
@@ -3617,7 +3786,7 @@
       "opp_record": "(8–3, SP+ #65)"
      }
     ],
-    "win_pct": 41,
+    "win_pct": 40,
     "news": []
    },
    "home": {
@@ -3652,7 +3821,7 @@
       "opp_record": "(5–6, SP+ #102)"
      }
     ],
-    "win_pct": 59,
+    "win_pct": 60,
     "news": []
    }
   },
@@ -3666,11 +3835,11 @@
    "neutral": false,
    "venue": "Plaster Sports Complex, Springfield, MO",
    "final": null,
-   "spread": "Liberty −17.5",
+   "spread": "Liberty −18.5",
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "56°F · Wind 4 mph · Rain or snow 0%",
+   "weather": "62°F · Wind 4 mph · Rain or snow 2%",
    "flags": [
     "Liberty: ranked #21 (AP)"
    ],
@@ -3706,7 +3875,7 @@
       "opp_record": "(4–7, SP+ #108)"
      }
     ],
-    "win_pct": 86,
+    "win_pct": 87,
     "news": [
      {
       "text": "Liberty was hit with NCAA tampering penalties ahead of their season finale.",
@@ -3757,7 +3926,7 @@
       "opp_record": "(1–10, SP+ #131)"
      }
     ],
-    "win_pct": 14,
+    "win_pct": 13,
     "news": []
    }
   },
@@ -3771,11 +3940,11 @@
    "neutral": false,
    "venue": "Rice Stadium, Houston, TX",
    "final": null,
-   "spread": "Army −6",
+   "spread": "Army −5.5",
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "74°F · Wind 14 mph · Rain or snow 3%",
+   "weather": "76°F · Wind 13 mph · Rain or snow 0%",
    "flags": [
     "Army: one win from bowl eligibility"
    ],
@@ -3864,7 +4033,7 @@
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "62°F · Wind 8 mph · Rain or snow 0%",
+   "weather": "59°F · Wind 6 mph · Rain or snow 2%",
    "flags": [],
    "away": {
     "name": "Troy",
@@ -3947,11 +4116,11 @@
    "neutral": false,
    "venue": "Memorial Stadium (Clemson, SC), Clemson, SC",
    "final": null,
-   "spread": "South Carolina −6",
+   "spread": "South Carolina −6.5",
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "63°F · Wind 10 mph · Rain or snow 0%",
+   "weather": "60°F · Wind 12 mph · Rain or snow 0%",
    "flags": [],
    "away": {
     "name": "South Carolina",
@@ -4038,7 +4207,7 @@
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "48°F · Wind 10 mph · Rain or snow 0%",
+   "weather": "48°F · Wind 13 mph · Rain or snow 0%",
    "flags": [],
    "away": {
     "name": "Virginia",
@@ -4118,6 +4287,16 @@
         "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPczh4TjBsMm0wRHI5NmNnUzRvWjB2NklBdGQ0cFFXTGRiSktzeHlwaUNpY25MN3pzUkxiSVYwMXA1cDRGdS1KNDNBbmVWMmxmcTdJMHZoRGdRRmF0YmMybmJIb25sSVVjeDVXaUVNS1BRUG0tZ0dSN3dtRUFzR3VQU2Mwa3JUQ1FLcUwzLUxfc05uTDFtZ29oRFdqcTRzMmFvOFNTM3RMaUZfemdzSS05SkJNSm00d1NDajAxWW5Jb3RfRkkwSWp4RTE0TFNUaVhoWlBkNw?oc=5"
        }
       ]
+     },
+     {
+      "text": "Virginia Tech football's initial injury report against Virginia paints a grim picture.",
+      "sources": [
+       {
+        "title": "Virginia Tech football's initial injury report against Virginia paints a grim picture",
+        "source": "Fighting Gobbler",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMTBJSnhld1N2dDRjaU0yeXdVcGxYUFdwc1FCUnBraU5QTmpranE4eWNNVmhZLUJ4QjFfa3R4ZngtRUlKN0I2QlVJcG9yMDExNy1kZWdnYzgzNEt2SGd2Mk9nOU84ZkhwU3Y2X3BMTGZSbFdOeHRkNkt0ZEdBZ0dXRnZHcWQwcVAyV1A0Q1dHNjBJQ3liNnNqbFotZEV3Y1lvVWpJakkxOHBkei1JMTNzZXRENA?oc=5"
+       }
+      ]
      }
     ]
    }
@@ -4136,7 +4315,7 @@
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "42°F · Wind 4 mph · Rain or snow 10%",
+   "weather": "46°F · Wind 10 mph · Rain or snow 4%",
    "flags": [
     "BYU: ranked #10 (CFP)"
    ],
@@ -4173,7 +4352,7 @@
      }
     ],
     "win_pct": 16,
-    "news": null
+    "news": []
    },
    "home": {
     "name": "BYU",
@@ -4218,6 +4397,16 @@
         "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTWZMck5BSTVZSlZwQ2lQbHRJeWpYaFZ2ei15dFl6ZkZMY05UakFWSjhOV0lCV2RhYWJyY3JBRUJqU21zajRRa2pRSlVEV3o1Vnl6aUNIek5RYXdhdUtjUWxOa1p5bW5NQlZ2TDY1QWtaNldackp6NXNPbWNISmNkYk9wdHlGS3dOYkE?oc=5"
        }
       ]
+     },
+     {
+      "text": "Headlines discuss which BYU players are on the latest injury report ahead of the Cincinnati matchup.",
+      "sources": [
+       {
+        "title": "Which BYU players are on the latest injury report ahead of Cougars’ matchup with Cincinnati?",
+        "source": "Deseret News",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPX0gxV3NSZTFnRVNYQzNOaUZUczNRTTBpNkx4VVFEMDZ5dTdsa2FsbXo1ZUZibnJpLV9OU2tRMTVMZzYzaHNjT184dVhWOEhweWZRRTQ5eVFFZkRTMnMyZUhpaHMtQUdJNUcwYmV4eEEtOGgtYTh4WWQzU0toaU9uV0xoN2JzUm9iOUNwdkNFNG9DOFFaMVE?oc=5"
+       }
+      ]
      }
     ]
    }
@@ -4236,7 +4425,7 @@
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "47°F · Wind 15 mph · Rain or snow 1%",
+   "weather": "44°F · Wind 13 mph · Rain or snow 2%",
    "flags": [
     "Massachusetts: one win from bowl eligibility"
    ],
@@ -4325,7 +4514,7 @@
    "line_source": "DraftKings",
    "tossup": true,
    "prob_source": "betting odds",
-   "weather": "53°F · Wind 11 mph · Rain or snow 0%",
+   "weather": "50°F · Wind 12 mph · Rain or snow 2%",
    "flags": [],
    "away": {
     "name": "Jacksonville State",
@@ -4423,7 +4612,7 @@
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "62°F · Wind 10 mph · Rain or snow 0%",
+   "weather": "59°F · Wind 11 mph · Rain or snow 0%",
    "flags": [
     "Georgia: ranked #1 (CFP)"
    ],
@@ -4549,7 +4738,7 @@
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "57°F · Wind 8 mph · Rain or snow 0%",
+   "weather": "51°F · Wind 5 mph · Rain or snow 1%",
    "flags": [],
    "away": {
     "name": "Penn State",
@@ -4592,6 +4781,16 @@
         "title": "The Penn State Football Roster Is 'Questionable' for Saturday's Game at Maryland",
         "source": "Sports Illustrated",
         "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZVVMTWhmNlByNXNFVnB2RXBJOHlVTkdCVkxXY0FVbGNrbUJwX2JlcldrdXlsalI1cmZQT3JwajMxdXdLS3ViR1BHMFlUQjY5Um1YYzd3emlYalVmaW55THAwLTU2S3VXc1BqdnFpcjAxby1GLTNqNV9nbGxWaEtmTmlmUlVoS0Zmc1FlNTB6VTZLcF83dWZXeE1rN2NHb2s2cTJ5V01BTEc5SmF4d0lqOFh0YXlDRmxldTJEckxITUY?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "Penn State released a lengthy availability report ahead of the Maryland game.",
+      "sources": [
+       {
+        "title": "Penn State releases lengthy availability report ahead of Maryland game",
+        "source": "The Daily Collegian",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNTM0ODN1b0NzWjNyVFNrZGF4NDFmbnZVeWlhMmRfQWJTbDYxMEpmbG03OW93bUZmY1VTT2k3dXNYWnc4aC1SOFZkUWdTTl9DeEQ5RnhlTy1UcUdlT2lQaXZ1eUdGdGdNelItZFFsRnJpbG1TT2d6dThZdHZJb1RqWjR1c2hTUzZDbWwtcFhtS1Q1MWI5NGtqcTVYakxyYVFBMXE0TXM4REhCaXpyVElFbzVBLVpDVmZDaWpXdkt5VlRYUVozd1ZSU0lNT3FwaE1YSEc2LU1DT21hby1uM2dmWWtjdlpORzJ3ZlZEUzcwNA?oc=5"
        }
       ]
      }
@@ -4654,11 +4853,11 @@
    "neutral": false,
    "venue": "Huskie Stadium, DeKalb, IL",
    "final": null,
-   "spread": "Northern Illinois −4",
+   "spread": "Northern Illinois −4.5",
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "50°F · Wind 12 mph · Rain or snow 0%",
+   "weather": "48°F · Wind 10 mph · Rain or snow 1%",
    "flags": [],
    "away": {
     "name": "UTEP",
@@ -4761,7 +4960,7 @@
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "67°F · Wind 3 mph · Rain or snow 0%",
+   "weather": "68°F · Wind 2 mph · Rain or snow 2%",
    "flags": [],
    "away": {
     "name": "Tulane",
@@ -4859,7 +5058,7 @@
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "68°F · Wind 2 mph · Rain or snow 0%",
+   "weather": "63°F · Wind 1 mph · Rain or snow 0%",
    "flags": [],
    "away": {
     "name": "SMU",
@@ -4893,7 +5092,7 @@
       "opp_record": "(5–6, SP+ #83)"
      }
     ],
-    "win_pct": 72,
+    "win_pct": 71,
     "news": [
      {
       "text": "Ahmaad Moses has returned to the SMU roster after a year away.",
@@ -4939,7 +5138,7 @@
       "opp_record": "(5–6, SP+ #78)"
      }
     ],
-    "win_pct": 28,
+    "win_pct": 29,
     "news": []
    }
   },
@@ -4957,7 +5156,7 @@
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "69°F · Wind 3 mph · Rain or snow 0%",
+   "weather": "73°F · Wind 2 mph · Rain or snow 0%",
    "flags": [
     "USC: ranked #15 (CFP)",
     "UCLA: ranked #9 (CFP)"
@@ -5079,7 +5278,7 @@
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "58°F · Wind 8 mph · Rain or snow 0%",
+   "weather": "56°F · Wind 7 mph · Rain or snow 0%",
    "flags": [
     "Wake Forest: ranked #8 (CFP)"
    ],
@@ -5175,11 +5374,11 @@
    "neutral": false,
    "venue": "DATCU Stadium, Denton, TX",
    "final": null,
-   "spread": "North Texas −3",
+   "spread": "North Texas −2.5",
    "line_source": "DraftKings",
-   "tossup": false,
+   "tossup": true,
    "prob_source": "betting odds",
-   "weather": "69°F · Wind 20 mph · Rain or snow 0%",
+   "weather": "71°F · Wind 16 mph · Rain or snow 0%",
    "flags": [],
    "away": {
     "name": "UAB",
@@ -5213,7 +5412,7 @@
       "opp_record": "(6–5, SP+ #60)"
      }
     ],
-    "win_pct": 42,
+    "win_pct": 44,
     "news": []
    },
    "home": {
@@ -5248,7 +5447,7 @@
       "opp_record": "(7–4, SP+ #86)"
      }
     ],
-    "win_pct": 58,
+    "win_pct": 56,
     "news": [
      {
       "text": "North Texas quarterback Jimerson is out for the remainder of the season.",
@@ -5277,7 +5476,7 @@
    "line_source": "DraftKings",
    "tossup": true,
    "prob_source": "betting odds",
-   "weather": "52°F · Wind 4 mph · Rain or snow 4%",
+   "weather": "55°F · Wind 7 mph · Rain or snow 3%",
    "flags": [
     "Oklahoma: ranked #17 (CFP)",
     "Missouri: ranked #23 (CFP)"
@@ -5328,6 +5527,16 @@
         "title": "OU football vs Missouri availability report: Sooners DB Reggie Powers III doubtful",
         "source": "The Oklahoman",
         "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOYlJmTjhIMjR3WlFnc2tBUlN2NzFaRnpOSkh0Z3EzZVRQenZPdEVQSGc2aWw3SWRYZnBpTi1IenpwdFBWXzJQTGM5WlI0U0RFZWpTOUo1Rl91dmczeC1yWi0xQzFkOW9sOGx1T0MwcElhNlJQYXkxbk03QnVqQXA5MzF3Vm1UdEc2Y0tXNlJBOUs0VURvNm9OaVlfSVBGeU5CX2U3cUxORmxIY19XSTMzNWhyQmRvbS1URVVjdmR1d21WLVRkWDB4RTIxNnp4QW1uZ2g1b1gzUHhvbzExMk5kTUUzREg4WlljV3I4OFNmMkZqdw?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "An Oklahoma offensive lineman has been cleared to play against Missouri.",
+      "sources": [
+       {
+        "title": "Oklahoma Offensive Lineman Cleared to Play Against Missouri",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMnd1b1NjTWZERUJHenh5LVlpUzJrRl93dFJObG5ZdE1FTUNYd0dzWnZnX3VTaGd0TnlJdk9yZ2o2Mk9Bb3ZrUndNUld5aHg5UUNqSDhYUktoTThxNVlVSGRfVmpzYUxRSXBXLTUwLXBRZm9ObVY4S2Q0N1JWWlFOQnhYTjVVcFVzeFVWNUdpMG83UEpJR0Z5NktHV3VRZm5SbkVYV21oZnI?oc=5"
        }
       ]
      }
@@ -5383,7 +5592,7 @@
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "48°F · Wind 11 mph · Rain or snow 0%",
+   "weather": "46°F · Wind 9 mph · Rain or snow 2%",
    "flags": [],
    "away": {
     "name": "Michigan State",
@@ -5417,7 +5626,7 @@
       "opp_record": "(10–1, SP+ #12)"
      }
     ],
-    "win_pct": 58,
+    "win_pct": 56,
     "news": [
      {
       "text": "Michigan State is dealing with injuries at the quarterback position.",
@@ -5478,7 +5687,7 @@
       "opp_record": "(6–5, SP+ #43)"
      }
     ],
-    "win_pct": 42,
+    "win_pct": 44,
     "news": []
    }
   },
@@ -5496,7 +5705,7 @@
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "38°F · Wind 21 mph · Snow 45%",
+   "weather": "36°F · Wind 14 mph · Rain or snow 5%",
    "flags": [
     "Boise State: ranked #22 (AP)"
    ],
@@ -5579,7 +5788,23 @@
      }
     ],
     "win_pct": 9,
-    "news": []
+    "news": [
+     {
+      "text": "Former players and an ex-athletic director raised alarms regarding the conduct of Jim Mora and his staff.",
+      "sources": [
+       {
+        "title": "Ex-Colorado State AD, former players raise alarm over Jim Mora and staff conduct",
+        "source": "USA Today",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMEU1Z2U1dFk4LXJBUWJUNWVLdEpzczhOaWpGLUdUYlpaUWN6MHhQV3FfQUdhWFBYM1FHUGdXTnlLWmV3T2gtbGZBay1qajBkdWNMUEFBWUtzcTZjZTlRSXowSXdqak13MWhlMVdOcElLQ014OUJiYlktUU9ENnJyNE0wakh4aF8zSEZMNnJUMVlHdHBJb3ZIeTRkMUV1RVhoMnpybFJHMThmcGxzdUtKME1WcGxnTzR2RHlPbkpWaTZBN3F4UzdDLTM4bXhvUGdiR3d2eVg4NTdvMTV5UnpybEI1aEFDemxL?oc=5"
+       },
+       {
+        "title": "CSU football coach's actions draw ire of ex-AD, other former players",
+        "source": "The Coloradoan",
+        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQTFNRRzNGTklDMkwtM3dZcV93RFJtWDZSRjNhNnZwUkJQRG1pYnV2WnFnMk50SjV3eTg1a1Bza3JTcWRlSFhSdEhqUTRsQ2VqTHpRanc5VHRyQmszazVSTkY3SW1ONW91azBFSUJPSnk4Tmk1bTlSeU0tcGIyNlJ3V3pmTktOU3huSFQzcTB5ZHhPSUZFalB4UURlRjZuWGE0NkJqZXJyRlpCcjRTYmVqNHhFTEdobzFldGFob0NBS19xTW9vZFM4OG0wRUJuSnRjODQxR1BweFRrMzdSQXZHbTRWLURlWGNiQkRCOEw5U0gtUXc?oc=5"
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -5592,11 +5817,11 @@
    "neutral": false,
    "venue": "Boone Pickens Stadium, Stillwater, OK",
    "final": null,
-   "spread": "Oklahoma State −6.5",
+   "spread": "Oklahoma State −6",
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "57°F · Wind 12 mph · Rain or snow 0%",
+   "weather": "58°F · Wind 6 mph · Rain or snow 1%",
    "flags": [],
    "away": {
     "name": "Kansas",
@@ -5627,7 +5852,7 @@
      {
       "result": "L 16–22",
       "opponent": "at TCU",
-      "opp_record": "(5–6, SP+ #40)"
+      "opp_record": "(5–7, SP+ #40)"
      }
     ],
     "win_pct": 33,
@@ -5663,7 +5888,7 @@
      {
       "result": "L 27–52",
       "opponent": "vs Texas Tech",
-      "opp_record": "(10–1, SP+ #13)"
+      "opp_record": "(11–1, SP+ #13)"
      },
      {
       "result": "W 66–28",
@@ -5715,7 +5940,7 @@
    "line_source": "DraftKings",
    "tossup": true,
    "prob_source": "betting odds",
-   "weather": "41°F · Wind 4 mph · Rain or snow 0%",
+   "weather": "40°F · Wind 6 mph · Rain or snow 0%",
    "flags": [],
    "away": {
     "name": "San Diego State",
@@ -5802,7 +6027,7 @@
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "39°F · Wind 6 mph · Rain or snow 0%",
+   "weather": "43°F · Wind 7 mph · Rain or snow 1%",
    "flags": [
     "Indiana: ranked #14 (CFP)"
    ],
@@ -5902,7 +6127,7 @@
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "51°F · Wind 4 mph · Rain or snow 0%",
+   "weather": "47°F · Wind 6 mph · Rain or snow 2%",
    "flags": [
     "Tennessee: ranked #5 (CFP)"
    ],
@@ -5939,7 +6164,18 @@
      }
     ],
     "win_pct": 81,
-    "news": null
+    "news": [
+     {
+      "text": "DeSean Bishop and Arion Carter are questionable for the Vanderbilt game.",
+      "sources": [
+       {
+        "title": "Tennessee’s DeSean Bishop, Arion Carter questionable for Vanderbilt game with CFP berth at stake",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT2tCdTdtaDVSQmg1SWNEWkx3dHUwZTNBb0Z4ckZYcnNCcUJNZmFwYWpxSnlpTkt0amlVZVF4Ti1xRDktWDVISHMtQWhKQTh1cy1fV2tuSXFQVm1sTTRDa3g4T3hZaENFT2R0cGdkYnRRVVJSb0pVSTRocTdrREY5MS1VR2F5aDRiNmpDVFU0NE9UR1IzdnJUT1hFZ2VvTDBBUnBpdg?oc=5"
+       }
+      ]
+     }
+    ]
    },
    "home": {
     "name": "Vanderbilt",
@@ -5974,7 +6210,18 @@
      }
     ],
     "win_pct": 19,
-    "news": null
+    "news": [
+     {
+      "text": "The first Vanderbilt football injury report was released before the rivalry game against Tennessee.",
+      "sources": [
+       {
+        "title": "First Vanderbilt Football Injury Report Before Rivalry Game Against No. 5 Tennessee",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON3FvUHEtWVFoNDFmYTAtY0dIOTNfVmFtVzdneUNxNWY0V1JIbHM2OFBJbW9wSWdPTFVZUmZIYVpHS0UtRGdGcjFZN3FnWjJyaDhGcF8xY2pEUElYeHk2RGx2TjhDTVViV19CUFhyZ2RVQ0o2YTA3bFM1N25ZcmsxVm1CaUN2TXVTZ3JWVEcwSHhmcHNsbllmdGhjdC00a09kcXpHejNCUlA?oc=5"
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -5991,7 +6238,7 @@
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "54°F · Wind 5 mph · Rain or snow 0%",
+   "weather": "51°F · Wind 6 mph · Rain or snow 0%",
    "flags": [
     "Alabama: ranked #6 (CFP)"
    ],
@@ -6028,7 +6275,28 @@
      }
     ],
     "win_pct": 15,
-    "news": null
+    "news": [
+     {
+      "text": "Auburn quarterback Byrum Brown received a Thursday status update ahead of the Iron Bowl.",
+      "sources": [
+       {
+        "title": "Auburn QB Byrum Brown Receives Thursday Status Update Ahead of Iron Bowl",
+        "source": "Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRC0zODFtQWhFNzF6RTI1Vm9QSV9GdFZFc3U3Qjlid0pRZ1VjcDRNRENYVGVWSWJhXzk5emVyMWNmSFFUUDJ1MnlRY3pOZFdadEp1NmFoZFdGUE5kbFI5X1NYVTJXellxdDNpNzRiNU9SOEFBQmtjQWVVaXpOQV9ZVmUwSEtsbXhJRVNRVldNLU8yTXRuUkdHM2tVRjZadzkwSGYwS1pwYjE4R2pMU2c?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "Auburn quarterback Byrum Brown is questionable to play against Alabama.",
+      "sources": [
+       {
+        "title": "Auburn quarterback Byrum Brown is questionable vs Alabama",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOVhudEVzakwzQW9NLUZDRTQtOGw5WWR2UXNqZi02OXZQMGl0QjlqTUR2WEZpNjlPSTFYbDNxT18xT0FiblBOOTJaamtCcW5ENWJ4N3ByWTNvOGdJM0JIcS1MWmhLRklZZGlvdFlTZGhNU040dVlkOW01ZzRlZmFoVDF1bTZIekNKQVBoWjd4RlkzLWZ5U2haQWxyODhvVEJxRWFRUjdqbVlYYm5WbXc?oc=5"
+       }
+      ]
+     }
+    ]
    },
    "home": {
     "name": "Alabama",
@@ -6063,7 +6331,7 @@
      }
     ],
     "win_pct": 85,
-    "news": null
+    "news": []
    }
   },
   {
@@ -6080,7 +6348,7 @@
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "65°F · Wind 5 mph · Rain or snow 0%",
+   "weather": "64°F · Wind 10 mph · Rain or snow 0%",
    "flags": [],
    "away": {
     "name": "Pittsburgh",
@@ -6115,7 +6383,18 @@
      }
     ],
     "win_pct": 75,
-    "news": null
+    "news": [
+     {
+      "text": "The Pittsburgh Panthers football team is looking to end a losing skid in their upcoming game at California.",
+      "sources": [
+       {
+        "title": "Pitt football | Panthers look to end losing skid at California",
+        "source": "The Tribune-Democrat",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNS2VudEJJV2hZaHk3b3ZVSzAzT1l0UzVTcGdKdDRaT3AzSklUZk9LdC1YS0JfZEN4Q2RsUi1YODdMRnNCYXhOMUtadksyc21mQzFzcUYzWHZKbEc1WkhQNkFlUkZiNUh2RnBkT0FhaEhtNVNwS0NrZ0pCV1I0QldRNndYRHg1LU9HZEVNeHptRUVUTlRIb1ZlNklDa3lrNVRLQXlMc3BUZmVzUkpiM2ZvbURqdGw2ZTRQWXZvUzgxM0YxSkhrbzZJb2lXWkhORzhZTXdhaHZEczZTWDNKRVVEYQ?oc=5"
+       }
+      ]
+     }
+    ]
    },
    "home": {
     "name": "California",
@@ -6150,7 +6429,28 @@
      }
     ],
     "win_pct": 25,
-    "news": null
+    "news": [
+     {
+      "text": "Key Cal defensive backs are listed as questionable for the game against Pitt.",
+      "sources": [
+       {
+        "title": "Cal-Pitt Injury Report: Pitt's Top RB Ferguson Doubtful; Key Cal DBs Questionable",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQb1FGd3BMVUJ4VFNPeE5EbEJBdi1UZGpUcFdmRzdZSzZOdmNYY1RrYi13Y2F0eXRFd2pRTlNPV3RJSEUxNzFRWGZYYjFMZ045bW0xNW5OcVJjbERLamlORDVqSmNQQUFOVExya2U1Y1VvcWJkWFlyczh3UVJzQ2hJWVJKN05ZSGhPLXFxQkZsVFZqUUhQWlR6Wnl3?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "Cal's result on Saturday could determine whether Tosh Lupoi is fired.",
+      "sources": [
+       {
+        "title": "Will Cal's Result on Saturday Determine Whether Tosh Lupoi Is Fired?",
+        "source": "Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSWlBbXI2TVBjT2VFbGJEbHBDVWVncURDclU2ZVFydU9CQkV5UHpRUUxfQ1JwRUduVzF5YXVKcUtyV0J1MXVsNmtJTDBFb2VZR1Y1WFNhOGx4LUE3dWdWZlpQT3FxSDZBMFdyTjhZN2VkcTZFT296bUhNejRsR2Y3ODhZNWo5NmVLeUh5WnFPeEE0WmEwb3FvUS1XcnZmVC1KU2plbC1keGFucEVzT2x5b29tSTV0cUhDNFBudw?oc=5"
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -6163,11 +6463,11 @@
    "neutral": false,
    "venue": "Autzen Stadium, Eugene, OR",
    "final": null,
-   "spread": "Oregon −14",
+   "spread": "Oregon −13.5",
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "49°F · Wind 4 mph · Rain or snow 3%",
+   "weather": "49°F · Wind 6 mph · Rain or snow 6%",
    "flags": [
     "Washington: ranked #24 (CFP)",
     "Oregon: ranked #12 (CFP)"
@@ -6205,7 +6505,28 @@
      }
     ],
     "win_pct": 17,
-    "news": null
+    "news": [
+     {
+      "text": "The Oregon Ducks injury report saw no changes ahead of the game against the Washington Huskies.",
+      "sources": [
+       {
+        "title": "Oregon Ducks' Injury Report vs. Washington Huskies Sees No Changes",
+        "source": "Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaFp2bjA0QV90RkdjYmtKVVRpVVhZdENFRjlIemt6UkNvXzVrVWZrZVBCTnBpRlJjN1J0UTVLdG1GdGhjUmR3c0tSczZ3Y2ttVTZqaGYwS1FpYkRpczVVdXNObmdfQXZWMF9QSHZYb3Vadmx0M1pVQ0tTRTNLZ1NPM2VSNk5HSXIxMkE4aFVkT0JTZV9wTGhpYUN0cGJsVmk3VE9kYU45TQ?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "The Washington football wide receiver duo is questionable for the season finale at Oregon.",
+      "sources": [
+       {
+        "title": "Washington Football WR Duo Questionable For Season Finale at Oregon",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSXZLYl90UkZlVUp2Vmd5Y3loeGJMMXNGTE1tNVg2clM2R08xbnJKMVpCRktJTGVIUW9GNzNId1pzcW5mTUJENnFUVFBGelZST29sZk1fby1WX1AwY3dnbVRFVFIxZ1ZURTZmZzUxbVA2V3dvSXdfY3dPRy15OWp1dDFMek5TUWVqNHJKSUh6TG1xaElRMkhtX2g1NzAxZTNsXzJZcTRHeDQ?oc=5"
+       }
+      ]
+     }
+    ]
    },
    "home": {
     "name": "Oregon",
@@ -6240,7 +6561,28 @@
      }
     ],
     "win_pct": 83,
-    "news": null
+    "news": [
+     {
+      "text": "The Oregon Ducks' injury report saw no changes ahead of the game against the Washington Huskies.",
+      "sources": [
+       {
+        "title": "Oregon Ducks' Injury Report vs. Washington Huskies Sees No Changes",
+        "source": "Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaFp2bjA0QV90RkdjYmtKVVRpVVhZdENFRjlIemt6UkNvXzVrVWZrZVBCTnBpRlJjN1J0UTVLdG1GdGhjUmR3c0tSczZ3Y2ttVTZqaGYwS1FpYkRpczVVdXNObmdfQXZWMF9QSHZYb3Vadmx0M1pVQ0tTRTNLZ1NPM2VSNk5HSXIxMkE4aFVkT0JTZV9wTGhpYUN0cGJsVmk3VE9kYU45TQ?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "The Oregon Ducks' backfield depth is being tested ahead of their rivalry finale.",
+      "sources": [
+       {
+        "title": "Ducks' backfield depth tested ahead of rivalry finale",
+        "source": "OregonLive.com",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNb1d0ZXljUTJaTWlWMXI3RFVmMENDd2lvS1FXV3JHTUQ1al9BWWM5bW14dDJZYUVLQ3pKaFlLeFNLdVJWZGU4eDBIcVFaWm5zT1AxZE1Cb29CR3dWVFptdVdXU3pEODJwOHVtQzVyS3A1QWpJSF9zdEQ4Zm1EcFNnckc2M2FlVHdJclQxM2tUREZPYnFYT2tOcy01bHExVzFTUzJieE04SlZkZ2hmTUlPVTZEY0Q1Nk5HSlJvNWExTzJCd2VF?oc=5"
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -6253,11 +6595,11 @@
    "neutral": false,
    "venue": "Arizona Stadium, Tucson, AZ",
    "final": null,
-   "spread": "Arizona −8.5",
+   "spread": "Arizona −7.5",
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "69°F · Wind 3 mph · Rain or snow 0%",
+   "weather": "60°F · Wind 6 mph · Rain or snow 0%",
    "flags": [
     "Arizona: ranked #16 (CFP)"
    ],
@@ -6294,7 +6636,7 @@
      }
     ],
     "win_pct": 27,
-    "news": null
+    "news": []
    },
    "home": {
     "name": "Arizona",
@@ -6320,16 +6662,16 @@
      {
       "result": "W 29–28",
       "opponent": "vs TCU",
-      "opp_record": "(5–6, SP+ #40)"
+      "opp_record": "(5–7, SP+ #40)"
      },
      {
       "result": "L 26–34",
       "opponent": "at Texas Tech",
-      "opp_record": "(10–1, SP+ #13)"
+      "opp_record": "(11–1, SP+ #13)"
      }
     ],
     "win_pct": 73,
-    "news": null
+    "news": []
    }
   },
   {
@@ -6383,7 +6725,7 @@
      }
     ],
     "win_pct": 34,
-    "news": null
+    "news": []
    },
    "home": {
     "name": "UNLV",
@@ -6418,7 +6760,7 @@
      }
     ],
     "win_pct": 66,
-    "news": null
+    "news": []
    }
   },
   {
@@ -6435,7 +6777,7 @@
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "66°F · Wind 10 mph · Rain or snow 3%",
+   "weather": "67°F · Wind 8 mph · Rain or snow 3%",
    "flags": [
     "Houston: ranked #18 (CFP)"
    ],
@@ -6453,7 +6795,7 @@
      {
       "result": "L 10–20",
       "opponent": "vs Texas Tech",
-      "opp_record": "(10–1, SP+ #13)"
+      "opp_record": "(11–1, SP+ #13)"
      },
      {
       "result": "L 7–28",
@@ -6472,7 +6814,18 @@
      }
     ],
     "win_pct": 36,
-    "news": null
+    "news": [
+     {
+      "text": "Baylor has targeted UTSA head coach Jeff Traylor and could finalize a deal before the end of the week.",
+      "sources": [
+       {
+        "title": "Baylor targets UTSA HC Jeff Traylor and could finalize deal before week’s end",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcnZyWFd6VkxReWE4b0o1S2ljWS1fSGhCVTFDbGxxbmVlOW9sYmZLMjA5NUk3NldsUzl3dV9WMGp3ZXVVZ3drU2UteUtKNWFzTVNORFBGWUdHczR4M0prOHR3d3dFSFpGSF96UjJvQy01NVJKbzZkT3NBZnVhT0xQeWl1VGJaWWlqX0dzbjluTmxyeHduMmZScw?oc=5"
+       }
+      ]
+     }
+    ]
    },
    "home": {
     "name": "Houston",
@@ -6507,7 +6860,7 @@
      }
     ],
     "win_pct": 64,
-    "news": null
+    "news": []
    }
   },
   {
@@ -6520,11 +6873,11 @@
    "neutral": false,
    "venue": "Maverik Stadium, Logan, UT",
    "final": null,
-   "spread": "Texas State −7",
+   "spread": "Texas State −7.5",
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "35°F · Wind 6 mph · Rain or snow 5%",
+   "weather": "34°F · Wind 7 mph · Rain or snow 1%",
    "flags": [],
    "away": {
     "name": "Texas State",
@@ -6558,8 +6911,8 @@
       "opp_record": "(9–2, SP+ #22)"
      }
     ],
-    "win_pct": 70,
-    "news": null
+    "win_pct": 72,
+    "news": []
    },
    "home": {
     "name": "Utah State",
@@ -6593,8 +6946,8 @@
       "opp_record": "(3–8, SP+ #120)"
      }
     ],
-    "win_pct": 30,
-    "news": null
+    "win_pct": 28,
+    "news": []
    }
   },
   {
@@ -6611,7 +6964,7 @@
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "60°F · Wind 3 mph · Rain or snow 0%",
+   "weather": "52°F · Wind 3 mph · Rain or snow 0%",
    "flags": [],
    "away": {
     "name": "Oregon State",
@@ -6646,7 +6999,18 @@
      }
     ],
     "win_pct": 42,
-    "news": null
+    "news": [
+     {
+      "text": "Oregon State running backs and defensive backs are expected to play against Fresno State.",
+      "sources": [
+       {
+        "title": "Oregon State RBs, DBs expected to play vs. Fresno State",
+        "source": "OregonLive.com",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaGdGOFlIZ1AzbEJjWEpxLUZNYW5fbFM3eGpoZWRMTkp4OF9JY1IwZXB4RS1xdVdTNGNuZzhUdUVyUXZvcXRXeGpSRmVGd3RaT1J3b01vZlQ0aF81Y25qLUhQSEh5ajdIRXRhbThWbk5VS2ZsWkc3REVFQ3hjWXV1R081SS0tc3BENGJ4cnNBYnpRQXFKaWM3emJubXB5M19lbnNNSmEzN2lVUS1fTHdTZkk3S0pXMzBuWHhRV3lFOA?oc=5"
+       }
+      ]
+     }
+    ]
    },
    "home": {
     "name": "Fresno State",
@@ -6681,7 +7045,7 @@
      }
     ],
     "win_pct": 58,
-    "news": null
+    "news": []
    }
   },
   {
@@ -6698,7 +7062,7 @@
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "71°F · Wind 8 mph · Rain or snow 5%",
+   "weather": "71°F · Wind 8 mph · Rain or snow 0%",
    "flags": [
     "Sacramento State: off a bye week"
    ],
@@ -6735,7 +7099,7 @@
      }
     ],
     "win_pct": 18,
-    "news": null
+    "news": []
    },
    "home": {
     "name": "Hawai'i",
@@ -6770,7 +7134,7 @@
      }
     ],
     "win_pct": 82,
-    "news": null
+    "news": []
    }
   }
  ]
