@@ -3,8 +3,8 @@
  "week": 14,
  "season_type": "regular",
  "title": "Week 14",
- "generated_at": "2026-12-03T15:26:33.120270+00:00",
- "generated_label": "Thu, Dec 3 at 9:26 AM CT",
+ "generated_at": "2026-12-04T14:18:28.492614+00:00",
+ "generated_label": "Fri, Dec 4 at 8:18 AM CT",
  "news_status": "20 of 20 teams checked",
  "sp_teams": 138,
  "games": [
@@ -18,11 +18,11 @@
    "neutral": false,
    "venue": "Williams Stadium (VA), Lynchburg, VA",
    "final": null,
-   "spread": "Liberty −13.5",
+   "spread": "Liberty −11.5",
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "54°F · Wind 6 mph · Rain 37%",
+   "weather": "58°F · Wind 6 mph · Rain or snow 16%",
    "flags": [
     "Liberty: ranked #22 (AP)"
    ],
@@ -58,7 +58,7 @@
       "opp_record": "(1–11, SP+ #131)"
      }
     ],
-    "win_pct": 19,
+    "win_pct": 20,
     "news": []
    },
    "home": {
@@ -93,7 +93,7 @@
       "opp_record": "(3–9, SP+ #129)"
      }
     ],
-    "win_pct": 81,
+    "win_pct": 80,
     "news": []
    }
   },
@@ -111,7 +111,7 @@
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "70°F · Wind 4 mph · Rain 22%",
+   "weather": "71°F · Wind 6 mph · Rain or snow 7%",
    "flags": [],
    "away": {
     "name": "Louisiana Tech",
@@ -198,7 +198,7 @@
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "39°F · Wind 14 mph · Rain 20%",
+   "weather": "39°F · Wind 11 mph · Rain or snow 13%",
    "flags": [
     "Boise State: ranked #23 (AP)"
    ],
@@ -234,7 +234,7 @@
       "opp_record": "(3–9, SP+ #117)"
      }
     ],
-    "win_pct": 15,
+    "win_pct": 14,
     "news": [
      {
       "text": "San Diego State received encouraging injury news ahead of the Pac-12 championship game.",
@@ -280,7 +280,7 @@
       "opp_record": "(3–9, SP+ #120)"
      }
     ],
-    "win_pct": 85,
+    "win_pct": 86,
     "news": []
    }
   },
@@ -384,11 +384,11 @@
    "neutral": false,
    "venue": "University Stadium (NM), Albuquerque, NM",
    "final": null,
-   "spread": "New Mexico −7",
+   "spread": "New Mexico −9.5",
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "46°F · Wind 5 mph · Rain or snow 2%",
+   "weather": "50°F · Wind 6 mph · Rain or snow 2%",
    "flags": [],
    "away": {
     "name": "North Dakota State",
@@ -422,7 +422,7 @@
       "opp_record": "(1–11, SP+ #138)"
      }
     ],
-    "win_pct": 29,
+    "win_pct": 25,
     "news": []
    },
    "home": {
@@ -457,7 +457,7 @@
       "opp_record": "(5–7, SP+ #86)"
      }
     ],
-    "win_pct": 71,
+    "win_pct": 75,
     "news": [
      {
       "text": "The New Mexico Lobos have begun the search for Jason Eck's replacement.",
@@ -573,7 +573,7 @@
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "74°F · Wind 9 mph · Rain or snow 8%",
+   "weather": "71°F · Wind 4 mph · Rain or snow 2%",
    "flags": [
     "Wake Forest: ranked #7 (CFP)",
     "Miami: ranked #6 (CFP)"
@@ -681,7 +681,7 @@
    "neutral": true,
    "venue": "Mercedes-Benz Stadium, Atlanta, GA",
    "final": null,
-   "spread": "Georgia −8.5",
+   "spread": "Georgia −7.5",
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
@@ -880,6 +880,16 @@
         "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbWU5c3NZNHRBYzc2VkVRX1V2c3ZZbnNqMUJuZDRYSUotZDI2SU5LWXlMUTNqMXM3SkJpMkRabzJ5aGlUaE51QTJnNW5qNmVNZnVwR3ZPVXdpbkJ2ZkZDeHFGLUh0UzY0ai1feUZMdVppaTVFMV9oWGlfa285aXpMU1VaejdKSWdSTlZ3OHZtMTVPR0plR3RrdDFkWmh2WDA5QUYycFRLcWlqTXJab1VsM19NczZTWklXZ3htdVh2QQ?oc=5"
        }
       ]
+     },
+     {
+      "text": "Both Indiana and UCLA are relying on quarterbacks fighting through late-season injuries.",
+      "sources": [
+       {
+        "title": "No. 10 Indiana and No. 15 UCLA are relying on quarterbacks fighting through late-season injuries",
+        "source": "dailyrecordnews.com",
+        "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNNnZQQjR3QmNvRUtwRDZXVWltRG1PSXJEWkhRbmwxdFd0LWcxbVAwcjBGcURfNTFLal9wUm1NMF9UekpMb1JEbWRaUkxZTkRHZnIwZnlLMXJSdVo4eXNFWXNja2hpLUsxaTFvQlY4LVpXQlc1bE1IUW05OW5JYWZyWEY5VFYwMHJaU1h0UkhkaFFkTjVvMHY1b2RZMGVPaEd4dlVVZWhfLXF4akRLRmhRLUVxblNfZ0tKZ3hvN2x0RzRlYUN0OXpMUGw3aUtFSXFZTWEtZGl6SklTRzVzb0Q1VlFTV1JWNEVVaUppY2NKdHh3a3JoU3JDTDVTNDZIWFNsZFFPTg?oc=5"
+       }
+      ]
      }
     ]
    }
@@ -894,7 +904,7 @@
    "neutral": false,
    "venue": "Alamodome, San Antonio, TX",
    "final": null,
-   "spread": "UTSA −6.5",
+   "spread": "UTSA −4.5",
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
@@ -932,7 +942,7 @@
       "opp_record": "(2–10, SP+ #124)"
      }
     ],
-    "win_pct": 30,
+    "win_pct": 36,
     "news": []
    },
    "home": {
@@ -967,7 +977,7 @@
       "opp_record": "(8–4, SP+ #55)"
      }
     ],
-    "win_pct": 70,
+    "win_pct": 64,
     "news": [
      {
       "text": "Head coach Jeff Traylor is leaving UTSA for Baylor.",
@@ -981,6 +991,46 @@
         "title": "How UTSA’s players reacted to news of Jeff Traylor leaving for Baylor",
         "source": "San Antonio Express-News",
         "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU2VielNSRDFZaExmSXBiSjVjTFZmM2M2WDVLV0lsS1JnZlcxVHp5VTNpc1ctWDRLVjlGMXNqVS1XRVBsWDF2NmJoTTk5UnBzUTN5bHRZN2w3TmxKbE5TdHRKY2xid0Z1bUlFWUh3bVpPNHVmUEk1SHZRcU13LUdsT2NlWDhlUElUTC1sblBJRzdJYnpMcXN5aUNNX2JJY2RaRWZnM09Ud29jbExLVDVZ?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "UTSA is set to hire Zach Kittley as their new football head coach.",
+      "sources": [
+       {
+        "title": "UTSA set to hire Florida Atlantic’s Zach Kittley as football head coach",
+        "source": "KSAT",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMGg4QWFsY1dOcUlsWE11b0Jla0diV2ZPUXhlTi1tLUVyNDNuQnIzQV93SW5sUDlac3FtbnduWTlyTTZ2OWxRSy1nSEh6RXNnSGVYTmVGbEM5eU9XRmk5eGxETGU5WVZvWS0zWDNPUzlFRm1BdmdpcW85b3JPakFHaWhvNUdEMkEwYWZsSzNHRWJuZEhCVDVhVmhOMXgwb2Z3cFMxUjJHdDBpcVZzQTBJ?oc=5"
+       },
+       {
+        "title": "Zach Kittley leaving FAU for UTSA football head coaching job",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNUFQSFRnbGR5QlRYMWhGY21icXZfRWlrTEtBTVpHbUNkY1hEV1htdEZFN2tscG8zTEFtcENRQlhNWlZ4dW0zTFpwWmxUOU5obkFyRnotS21VNDQtTjU5aVh6eHFDdU5VQVBIcnVnVGNTM1NlN19KeEwzcU9INnVVUXV1UXR1NFE0b0dxV0dieGZkNDdhazROdXVnVQ?oc=5"
+       },
+       {
+        "title": "Zach Kittley Agrees to Coach UTSA Roadrunners",
+        "source": "Peradaban.id",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBScTYzT2VmdEN5T3NfZTdiZ21Sd0dwQVpzVV9IRUUtbUZfd2ZGekV2TXUzY1Vrb2dpbmlZSE5JVFB0RFRzNEg0aFp5UEdHeDVUMkJMRXd5MVpiSExXeW4wRmNXTmNXWklmQzBF?oc=5"
+       },
+       {
+        "title": "Grading UTSA football coaching hire: Zach Kittley counts as a prime plunder",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVE1YNWhhcXZMcmkyd2R5bHRhc244M3M5MG1ES0NseTdyaUFvTmN1N2EwczZ5U09teWlZZ1ZaZS16UFZRZHZuejk4amZnQVgyQmRLelRYdFdpSF9GX3g0QW1zaF9TbTBhb1dUZjVGek80TklnWC1SdG5wYXpMTUN0TDg4RURhdmZwa1ZjRWFSOTBOMUpHcU5NSndCNDVTc2xTdFdz?oc=5"
+       },
+       {
+        "title": "Florida Atlantic head coach Zach Kittley has agreed in 'good faith' to coach UTSA Roadrunners",
+        "source": "kens5.com",
+        "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQTE1iU0o2M3JrTkg1YURXNUpJR0Zfb0l4dURaMHFidW9CYms3SFQtdThlenF3RHpFTGNheS1xZnU2c0J5Uzd4Y083VHBhcFQ4R0QwSU9RTFRHSnY4OWJ3TWVMNDg5U0h0VnNjOVJVcnlaQkpjUFNTRm5RYVFUWGMwVHNPem84UWR6WVhlbEdENXd6WlF1cGlLb1M3WmgwcC11SHRIUkJCWXVwX0hCUGc5em9JUXZHRUlTUTF1QnFTUnd5N2pxZWYyVk5Uelo3T1lQczA1dFFONWZ6bXlXRThGZGx6bWc5czRKRzF4dGVmX25FRVY2MTUzNFJ4OTdFbXV6UVBvR015QlNTdw?oc=5"
+       },
+       {
+        "title": "UTSA hires Abilene native Zach Kittley as next football coach | Report",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVHJELXNHS1EtOGpJTGNzcWF5OFNuRGtjaGN6cTNMb2QzVGl1WEdIZUZRLVk1Z3kzQnF2ejliVk9lcUltYlJxQ1hRNFdYSVZpMS1zS3FoWjNndFhwVXp3SDl6YjZTbHl6VXJhc0l2d251Z2NfcURzQ1dPVDRMbVBGZG1GR2NfZnlETFU3b3VQcENoSzlRcTZUb0xweUw?oc=5"
+       },
+       {
+        "title": "UTSA to name FAU’s Zach Kittley next head football coach: Source - The Athletic",
+        "source": "The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdEgxd21LR3REekhqSkxqVjlpLUlzdkE0Qk1OanNBTTRCdzZjOC0xaDl1SEVfeWp2SEZzU1NJb0stZFJXU0VWU0ktREp1X2VFZDVQYW81QWNvcEFMczJsdHFIU2RqQnQ1dTlnSTA0dWpKYlY5S0ZsNmZYR05UYnNGTmo5UnZqZWdRX3hEYnJB?oc=5"
        }
       ]
      }
