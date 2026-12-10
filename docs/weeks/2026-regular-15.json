@@ -1,0 +1,103 @@
+{
+ "season": 2026,
+ "week": 15,
+ "season_type": "regular",
+ "title": "Week 15",
+ "generated_at": "2026-12-10T14:55:16.029149+00:00",
+ "generated_label": "Thu, Dec 10 at 8:55 AM CT",
+ "news_status": "2 of 2 teams checked",
+ "sp_teams": 138,
+ "games": [
+  {
+   "id": 401862844,
+   "anchor": "game-401862844",
+   "start": "2026-12-12T20:00:00+00:00",
+   "day": "Saturday, Dec 12",
+   "time": "2:00 PM CT",
+   "kickoff": "Sat, Dec 12 · 2:00 PM CT",
+   "neutral": true,
+   "venue": "MetLife Stadium, East Rutherford, NJ",
+   "final": null,
+   "spread": "Navy −3",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "48°F · Wind 9 mph · Rain or snow 0%",
+   "flags": [
+    "Navy: one win from bowl eligibility",
+    "Navy: off a bye week",
+    "Army: off a bye week"
+   ],
+   "away": {
+    "name": "Navy",
+    "rank": "",
+    "record": "5–6",
+    "ats": "ATS 4–7",
+    "sp": {
+     "overall": 80,
+     "offense": 35,
+     "defense": 115
+    },
+    "last": [
+     {
+      "result": "W 28–26",
+      "opponent": "at Charlotte",
+      "opp_record": "(1–11, SP+ #135)"
+     },
+     {
+      "result": "W 38–34",
+      "opponent": "vs Memphis",
+      "opp_record": "(8–4, SP+ #38)"
+     },
+     {
+      "result": "W 42–35",
+      "opponent": "vs Temple",
+      "opp_record": "(3–9, SP+ #111)"
+     },
+     {
+      "result": "L 13–35",
+      "opponent": "vs Notre Dame (neutral)",
+      "opp_record": "(11–1, SP+ #2)"
+     }
+    ],
+    "win_pct": 57,
+    "news": []
+   },
+   "home": {
+    "name": "Army",
+    "rank": "",
+    "record": "6–5",
+    "ats": "ATS 4–6–1",
+    "sp": {
+     "overall": 77,
+     "offense": 55,
+     "defense": 104
+    },
+    "last": [
+     {
+      "result": "W 35–17",
+      "opponent": "at Rice",
+      "opp_record": "(2–10, SP+ #124)"
+     },
+     {
+      "result": "L 6–10",
+      "opponent": "vs East Carolina",
+      "opp_record": "(7–5, SP+ #89)"
+     },
+     {
+      "result": "L 21–24",
+      "opponent": "vs Air Force",
+      "opp_record": "(9–3, SP+ #56)"
+     },
+     {
+      "result": "L 22–49",
+      "opponent": "at Memphis",
+      "opp_record": "(8–4, SP+ #38)"
+     }
+    ],
+    "win_pct": 43,
+    "news": []
+   }
+  }
+ ]
+}
