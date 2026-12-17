@@ -1,79 +1,2818 @@
 {
  "season": 2026,
- "week": 15,
- "season_type": "regular",
- "title": "Week 15",
- "generated_at": "2026-12-11T14:49:43.183526+00:00",
- "generated_label": "Fri, Dec 11 at 8:49 AM CT",
- "news_status": "2 of 2 teams checked",
+ "week": 1,
+ "season_type": "postseason",
+ "title": "Bowl season",
+ "generated_at": "2026-12-17T13:55:38.234904+00:00",
+ "generated_label": "Thu, Dec 17 at 7:55 AM CT",
+ "news_status": "73 of 74 teams checked",
  "sp_teams": 138,
  "games": [
   {
-   "id": 401862844,
-   "anchor": "game-401862844",
-   "start": "2026-12-12T20:00:00+00:00",
-   "day": "Saturday, Dec 12",
-   "time": "2:00 PM CT",
-   "kickoff": "Sat, Dec 12 · 2:00 PM CT",
+   "id": 401874403,
+   "anchor": "game-401874403",
+   "start": "2026-12-15T22:30:00+00:00",
+   "day": "Tuesday, Dec 15",
+   "time": "4:30 PM CT",
+   "kickoff": "Tue, Dec 15 · 4:30 PM CT",
    "neutral": true,
-   "venue": "MetLife Stadium, East Rutherford, NJ",
-   "final": null,
-   "spread": "Navy −3",
+   "venue": "Cramton Bowl, Montgomery, AL",
+   "final": "Final: Kennesaw State 23, Tulsa 29",
+   "spread": "Tulsa −3.5",
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "47°F · Wind 8 mph · Rain or snow 0%",
-   "flags": [
-    "Navy: one win from bowl eligibility",
-    "Navy: off a bye week",
-    "Army: off a bye week"
-   ],
+   "weather": "Game finished",
+   "flags": [],
    "away": {
-    "name": "Navy",
+    "name": "Kennesaw State",
     "rank": "",
-    "record": "5–6",
-    "ats": "ATS 4–7",
+    "record": "6–7",
+    "ats": "ATS 9–3",
     "sp": {
-     "overall": 80,
-     "offense": 35,
-     "defense": 115
+     "overall": 94,
+     "offense": 86,
+     "defense": 99
     },
     "last": [
      {
-      "result": "W 28–26",
-      "opponent": "at Charlotte",
+      "result": "W 35–31",
+      "opponent": "at Western Kentucky",
+      "opp_record": "(4–8, SP+ #120)"
+     },
+     {
+      "result": "W 35–24",
+      "opponent": "vs Florida International",
+      "opp_record": "(5–7, SP+ #107)"
+     },
+     {
+      "result": "W 26–7",
+      "opponent": "at Sam Houston",
+      "opp_record": "(1–11, SP+ #131)"
+     },
+     {
+      "result": "W 42–40",
+      "opponent": "vs Delaware",
+      "opp_record": "(6–6, SP+ #100)"
+     }
+    ],
+    "win_pct": 38,
+    "news": null
+   },
+   "home": {
+    "name": "Tulsa",
+    "rank": "",
+    "record": "8–5",
+    "ats": "ATS 7–5",
+    "sp": {
+     "overall": 50,
+     "offense": 39,
+     "defense": 57
+    },
+    "last": [
+     {
+      "result": "L 22–28",
+      "opponent": "at UTSA",
+      "opp_record": "(11–2, SP+ #58)"
+     },
+     {
+      "result": "W 42–14",
+      "opponent": "vs Charlotte",
       "opp_record": "(1–11, SP+ #135)"
      },
      {
-      "result": "W 38–34",
-      "opponent": "vs Memphis",
-      "opp_record": "(8–4, SP+ #38)"
+      "result": "W 38–21",
+      "opponent": "vs Florida Atlantic",
+      "opp_record": "(8–4, SP+ #54)"
      },
      {
-      "result": "W 42–35",
-      "opponent": "vs Temple",
-      "opp_record": "(3–9, SP+ #111)"
+      "result": "W 60–10",
+      "opponent": "at Tulane",
+      "opp_record": "(6–6, SP+ #105)"
+     }
+    ],
+    "win_pct": 62,
+    "news": null
+   }
+  },
+  {
+   "id": 401874404,
+   "anchor": "game-401874404",
+   "start": "2026-12-16T02:00:00+00:00",
+   "day": "Tuesday, Dec 15",
+   "time": "8:00 PM CT",
+   "kickoff": "Tue, Dec 15 · 8:00 PM CT",
+   "neutral": true,
+   "venue": "Ford Center At The Star, Frisco, TX",
+   "final": "Final: Buffalo 35, North Texas 44",
+   "spread": "North Texas −13.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "Game finished",
+   "flags": [],
+   "away": {
+    "name": "Buffalo",
+    "rank": "",
+    "record": "9–5",
+    "ats": "ATS 9–4",
+    "sp": {
+     "overall": 93,
+     "offense": 110,
+     "defense": 58
+    },
+    "last": [
+     {
+      "result": "L 16–17",
+      "opponent": "vs Toledo (neutral)",
+      "opp_record": "(11–2, SP+ #49)"
      },
      {
-      "result": "L 13–35",
-      "opponent": "vs Notre Dame (neutral)",
-      "opp_record": "(11–1, SP+ #2)"
+      "result": "W 17–9",
+      "opponent": "at Akron",
+      "opp_record": "(2–10, SP+ #134)"
+     },
+     {
+      "result": "W 40–21",
+      "opponent": "vs Central Michigan",
+      "opp_record": "(6–6, SP+ #116)"
+     },
+     {
+      "result": "W 28–7",
+      "opponent": "at Ball State",
+      "opp_record": "(3–9, SP+ #130)"
+     }
+    ],
+    "win_pct": 22,
+    "news": null
+   },
+   "home": {
+    "name": "North Texas",
+    "rank": "",
+    "record": "9–5",
+    "ats": "ATS 8–5",
+    "sp": {
+     "overall": 59,
+     "offense": 20,
+     "defense": 107
+    },
+    "last": [
+     {
+      "result": "L 38–39",
+      "opponent": "at UTSA",
+      "opp_record": "(11–2, SP+ #58)"
+     },
+     {
+      "result": "W 23–8",
+      "opponent": "vs UAB",
+      "opp_record": "(6–6, SP+ #91)"
+     },
+     {
+      "result": "L 24–28",
+      "opponent": "at Tulane",
+      "opp_record": "(6–6, SP+ #105)"
+     },
+     {
+      "result": "L 16–35",
+      "opponent": "at UTSA",
+      "opp_record": "(11–2, SP+ #58)"
+     }
+    ],
+    "win_pct": 78,
+    "news": null
+   }
+  },
+  {
+   "id": 401932016,
+   "anchor": "game-401932016",
+   "start": "2026-12-17T00:30:00+00:00",
+   "day": "Wednesday, Dec 16",
+   "time": "6:30 PM CT",
+   "kickoff": "Wed, Dec 16 · 6:30 PM CT",
+   "neutral": true,
+   "venue": "Hiram Bithorn Stadium, San Juan",
+   "final": "Final: South Alabama 7, Fresno State 38",
+   "spread": "Fresno State −2.5",
+   "line_source": "DraftKings",
+   "tossup": true,
+   "prob_source": "betting odds",
+   "weather": "Game finished",
+   "flags": [],
+   "away": {
+    "name": "South Alabama",
+    "rank": "",
+    "record": "7–6",
+    "ats": "ATS 7–5",
+    "sp": {
+     "overall": 103,
+     "offense": 71,
+     "defense": 126
+    },
+    "last": [
+     {
+      "result": "W 20–13",
+      "opponent": "vs App State",
+      "opp_record": "(7–5, SP+ #90)"
+     },
+     {
+      "result": "W 40–35",
+      "opponent": "at Southern Miss",
+      "opp_record": "(4–8, SP+ #123)"
+     },
+     {
+      "result": "W 27–14",
+      "opponent": "vs Troy",
+      "opp_record": "(4–8, SP+ #127)"
+     },
+     {
+      "result": "L 26–28",
+      "opponent": "at Louisiana",
+      "opp_record": "(9–3, SP+ #47)"
+     }
+    ],
+    "win_pct": 44,
+    "news": null
+   },
+   "home": {
+    "name": "Fresno State",
+    "rank": "",
+    "record": "7–6",
+    "ats": "ATS 7–5",
+    "sp": {
+     "overall": 69,
+     "offense": 59,
+     "defense": 80
+    },
+    "last": [
+     {
+      "result": "L 10–38",
+      "opponent": "vs Oregon State",
+      "opp_record": "(7–5, SP+ #44)"
+     },
+     {
+      "result": "W 49–42",
+      "opponent": "vs Colorado State",
+      "opp_record": "(3–9, SP+ #120)"
+     },
+     {
+      "result": "L 35–37",
+      "opponent": "at Texas State",
+      "opp_record": "(7–5, SP+ #43)"
+     },
+     {
+      "result": "L 10–17",
+      "opponent": "at Utah State",
+      "opp_record": "(5–7, SP+ #97)"
+     }
+    ],
+    "win_pct": 56,
+    "news": null
+   }
+  },
+  {
+   "id": 401874405,
+   "anchor": "game-401874405",
+   "start": "2026-12-18T16:00:00+00:00",
+   "day": "Friday, Dec 18",
+   "time": "10:00 AM CT",
+   "kickoff": "Fri, Dec 18 · 10:00 AM CT",
+   "neutral": false,
+   "venue": "FAU Stadium, Boca Raton, FL",
+   "final": null,
+   "spread": "UConn −2.5",
+   "line_source": "DraftKings",
+   "tossup": true,
+   "prob_source": "betting odds",
+   "weather": "72°F · Wind 15 mph · Rain or snow 10%",
+   "flags": [],
+   "away": {
+    "name": "UConn",
+    "rank": "",
+    "record": "7–5",
+    "ats": "ATS 7–5",
+    "sp": {
+     "overall": 73,
+     "offense": 40,
+     "defense": 95
+    },
+    "last": [
+     {
+      "result": "W 17–10",
+      "opponent": "at Wyoming",
+      "opp_record": "(7–5, SP+ #87)"
+     },
+     {
+      "result": "W 29–21",
+      "opponent": "vs Old Dominion",
+      "opp_record": "(3–9, SP+ #125)"
+     },
+     {
+      "result": "W 46–22",
+      "opponent": "vs James Madison",
+      "opp_record": "(9–3, SP+ #24)"
+     },
+     {
+      "result": "L 21–38",
+      "opponent": "vs North Carolina",
+      "opp_record": "(6–6, SP+ #54)"
+     }
+    ],
+    "win_pct": 54,
+    "news": []
+   },
+   "home": {
+    "name": "Florida Atlantic",
+    "rank": "",
+    "record": "8–4",
+    "ats": "ATS 8–4",
+    "sp": {
+     "overall": 54,
+     "offense": 26,
+     "defense": 106
+    },
+    "last": [
+     {
+      "result": "W 42–16",
+      "opponent": "at East Carolina",
+      "opp_record": "(7–5, SP+ #89)"
+     },
+     {
+      "result": "W 35–14",
+      "opponent": "vs South Florida",
+      "opp_record": "(7–5, SP+ #67)"
+     },
+     {
+      "result": "L 21–38",
+      "opponent": "at Tulsa",
+      "opp_record": "(8–5, SP+ #50)"
+     },
+     {
+      "result": "W 60–29",
+      "opponent": "vs UTSA",
+      "opp_record": "(11–2, SP+ #58)"
+     }
+    ],
+    "win_pct": 46,
+    "news": [
+     {
+      "text": "Shannon Dawson was introduced as the new head football coach for the Florida Atlantic Owls.",
+      "sources": [
+       {
+        "title": "Shannon Dawson introduced as new Florida Atlantic Owls head football coach",
+        "source": "WFLX",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOU0ZLRFljMG1WaEZhTV9fM0x4TWhkX2FRVTczN2cyQXRkM1dCUUxtOEp6WGpkdjVjRUhuTDVTQ05BMGFWQTd3UXJ0UjUwU0dnYjUxMFR6aTItcVJNdWRYc2x1R3U0M0toQjFTVEVMaEVGUGdKUm5uUThEYjdIZEpIc3ZHUGNqREdjNElpRHN3cW9NQUs5bVRTTkFrYjY2alkwNTNTeEpFa1Z6SnRwQ3U0?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 401874406,
+   "anchor": "game-401874406",
+   "start": "2026-12-18T19:30:00+00:00",
+   "day": "Friday, Dec 18",
+   "time": "1:30 PM CT",
+   "kickoff": "Fri, Dec 18 · 1:30 PM CT",
+   "neutral": true,
+   "venue": "Raymond James Stadium, Tampa, FL",
+   "final": null,
+   "spread": "Alabama −16.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "57°F · Wind 6 mph · Rain or snow 3%",
+   "flags": [
+    "Alabama: ranked #13 (CFP)"
+   ],
+   "away": {
+    "name": "Cincinnati",
+    "rank": "",
+    "record": "6–6",
+    "ats": "ATS 6–6",
+    "sp": {
+     "overall": 79,
+     "offense": 32,
+     "defense": 117
+    },
+    "last": [
+     {
+      "result": "L 10–42",
+      "opponent": "at BYU",
+      "opp_record": "(10–2, SP+ #12)"
+     },
+     {
+      "result": "W 35–28",
+      "opponent": "vs Colorado",
+      "opp_record": "(5–7, SP+ #82)"
+     },
+     {
+      "result": "L 13–41",
+      "opponent": "at Iowa State",
+      "opp_record": "(6–6, SP+ #75)"
+     },
+     {
+      "result": "L 24–31",
+      "opponent": "at Houston",
+      "opp_record": "(9–3, SP+ #27)"
+     }
+    ],
+    "win_pct": 17,
+    "news": [
+     {
+      "text": "Alabama will be missing 10 to 12 players for the Gasparilla Bowl matchup against Cincinnati.",
+      "sources": [
+       {
+        "title": "Alabama Down '10 to 12' Players For Gasparilla Bowl Matchup Against Cincinnati",
+        "source": "Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVzlsYUlkQkJra0M5T19kTVN5NTlBdExsM04xMFFYaWdkbXgxeG5lc0plTkpReW16Z2tOQ0Y3MW1oRVRsTDEyZHNMNmdoUmtmWEJuc3ZTV0x4SjZnTmpuRVdad1owcWZ6bFhnU1I5M3hzWVhlVVhqaHNudXNleEpMVmdQM3ptdzNaN2hTX1M5VWItbFF6aDlMVF9BRjFNR2kxMEZrUlRaQlNWcHpQODhXemh6UnhHSkJTcnJxQ01QNkk3R09Ea3lMbHEtclhLVjhkUWc?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "Alabama will be missing starters against the Cincinnati Bearcats.",
+      "sources": [
+       {
+        "title": "Alabama will be missing starters against Cincinnati Bearcats",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPckdCUU9sTFhjbGdHSXRQOGxDTTVqR015VXZqd1ZPYjBoRDRPamRVRFZnZTFnR3VocXpMWG05UmRSbTZvV1o2T0pFRXJPNG5LbXdqWXF3dEFTZzNMVXB2VVlCTjk2X2FENVBzWjQxMnVhMkRBTnQ0WFZWV1Roa0x0QTRiOE1Fb3Vlc25LYUlkUGI1T1RodVltSFFlR3F2UmcxdkRHR1FMSUI5NmxnR0E?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   "home": {
+    "name": "Alabama",
+    "rank": "#13",
+    "record": "9–3",
+    "ats": "ATS 6–6",
+    "sp": {
+     "overall": 6,
+     "offense": 17,
+     "defense": 11
+    },
+    "last": [
+     {
+      "result": "L 23–30",
+      "opponent": "vs Auburn",
+      "opp_record": "(8–4, SP+ #30)"
+     },
+     {
+      "result": "W 47–0",
+      "opponent": "vs Chattanooga",
+      "opp_record": "(7–5)"
+     },
+     {
+      "result": "W 21–6",
+      "opponent": "at Vanderbilt",
+      "opp_record": "(4–8, SP+ #84)"
+     },
+     {
+      "result": "W 31–13",
+      "opponent": "at LSU",
+      "opp_record": "(7–5, SP+ #14)"
+     }
+    ],
+    "win_pct": 83,
+    "news": [
+     {
+      "text": "Alabama will be missing starters against the Cincinnati Bearcats.",
+      "sources": [
+       {
+        "title": "Alabama will be missing starters against Cincinnati Bearcats",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPckdCUU9sTFhjbGdHSXRQOGxDTTVqR015VXZqd1ZPYjBoRDRPamRVRFZnZTFnR3VocXpMWG05UmRSbTZvV1o2T0pFRXJPNG5LbXdqWXF3dEFTZzNMVXB2VVlCTjk2X2FENVBzWjQxMnVhMkRBTnQ0WFZWV1Roa0x0QTRiOE1Fb3Vlc25LYUlkUGI1T1RodVltSFFlR3F2UmcxdkRHR1FMSUI5NmxnR0E?oc=5"
+       },
+       {
+        "title": "How to watch Gasparilla Bowl Cincinnati vs. No. 13 Alabama: TV channel and streaming options for December 18",
+        "source": "The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNclFMVGFISG1OaUotdTFGM3dNXzZFNEhBUm94UFljN2lGdUtkWFVPaFpHaDcwRWZucWZLYzNyWllUSzNFVi1UU081T1otTlNyUjhjUExEVnhmRF9GOXl0dkxjZ29tWENCQlpUaHZRS3R1Q3Z4SmNzOTVmUUgwQVZyQjhnVnpQZmtPMVBJSU5NN3k5dzNlaG56MDB3NV9Ca0lwS05n?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "Kalen DeBoer announced injury news ahead of the bowl game.",
+      "sources": [
+       {
+        "title": "Alabama’s Kalen DeBoer Announces Injury News Ahead of Bowl Game",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYnEzemZGTmNFaFBGNnZucmUxemtpOVZKU2ZJWG5WMkNlUTJVQXpXQjVwUG5KczNYcDJEN2tpcTdrbGF3U1Q5TXo3MVM4VEp1VGRnbGl1VjhueXFyeTZYaEhJd3RIWTJ3QWJZUWFDSS1rMUxaNHFSU0trcEdPQ1Q0dUVkaHNSRnFEUVYwT3hHYUJKN3dUMjdXWjFnMHJ3X3VzSW1hS2VB?oc=5"
+       },
+       {
+        "title": "How to watch Gasparilla Bowl Cincinnati vs. No. 13 Alabama: TV channel and streaming options for December 18",
+        "source": "The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNclFMVGFISG1OaUotdTFGM3dNXzZFNEhBUm94UFljN2lGdUtkWFVPaFpHaDcwRWZucWZLYzNyWllUSzNFVi1UU081T1otTlNyUjhjUExEVnhmRF9GOXl0dkxjZ29tWENCQlpUaHZRS3R1Q3Z4SmNzOTVmUUgwQVZyQjhnVnpQZmtPMVBJSU5NN3k5dzNlaG56MDB3NV9Ca0lwS05n?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "A star Alabama football defender is reportedly declaring for the NFL draft.",
+      "sources": [
+       {
+        "title": "Star Alabama football defender reportedly declaring for NFL draft",
+        "source": "Roll Tide Wire",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQaFROTlE4enlVYW1WanpuTmxjMlVRYkE4WWlWeFZZay1tZXUtN3ZGbExNVWRpS0dSbjVpd3RlZlNLSXduLUh1SU5tVGtiLWhCZU11MjJVNGVEajd5a3FwNW1mM1JiRS1MVmJVUlRzb3JvQmJIU2ptOUIyX1I4UG0tUTdCU0xxR0JISVZHWktvb19OWmRWSmFad1BSYi1idVJuT2pnUXBZcENEQnlxUm4xeDlEcW1iQTZhaUFLbi1IRi02ZUNSdUtQaUg0TjhuUzZqTy1yX0VyWjRyWHdFdndnSUg1VzJjUQ?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 401874295,
+   "anchor": "game-401874295",
+   "start": "2026-12-19T01:00:00+00:00",
+   "day": "Friday, Dec 18",
+   "time": "7:00 PM CT",
+   "kickoff": "Fri, Dec 18 · 7:00 PM CT",
+   "neutral": false,
+   "venue": "LaVell Edwards Stadium, Provo, UT",
+   "final": null,
+   "spread": "Indiana −1.5",
+   "line_source": "DraftKings",
+   "tossup": true,
+   "prob_source": "betting odds",
+   "weather": "40°F · Wind 2 mph · Rain or snow 0%",
+   "flags": [
+    "Indiana: ranked #9 (CFP)",
+    "BYU: ranked #8 (CFP)"
+   ],
+   "away": {
+    "name": "Indiana",
+    "rank": "#9",
+    "record": "11–2",
+    "ats": "ATS 3–10",
+    "sp": {
+     "overall": 10,
+     "offense": 25,
+     "defense": 2
+    },
+    "last": [
+     {
+      "result": "W 31–21",
+      "opponent": "vs UCLA (neutral)",
+      "opp_record": "(10–3, SP+ #21)"
+     },
+     {
+      "result": "W 41–14",
+      "opponent": "vs Purdue",
+      "opp_record": "(3–9, SP+ #102)"
+     },
+     {
+      "result": "L 24–27",
+      "opponent": "at Washington",
+      "opp_record": "(8–4, SP+ #34)"
+     },
+     {
+      "result": "W 27–13",
+      "opponent": "vs USC",
+      "opp_record": "(9–3, SP+ #18)"
+     }
+    ],
+    "win_pct": 52,
+    "news": []
+   },
+   "home": {
+    "name": "BYU",
+    "rank": "#8",
+    "record": "10–2",
+    "ats": "ATS 8–4",
+    "sp": {
+     "overall": 12,
+     "offense": 22,
+     "defense": 14
+    },
+    "last": [
+     {
+      "result": "W 42–10",
+      "opponent": "vs Cincinnati",
+      "opp_record": "(6–6, SP+ #79)"
+     },
+     {
+      "result": "W 31–29",
+      "opponent": "at Kansas",
+      "opp_record": "(4–8, SP+ #57)"
+     },
+     {
+      "result": "W 28–7",
+      "opponent": "vs Baylor",
+      "opp_record": "(6–6, SP+ #40)"
+     },
+     {
+      "result": "L 20–28",
+      "opponent": "at Utah",
+      "opp_record": "(13–0, SP+ #6)"
+     }
+    ],
+    "win_pct": 48,
+    "news": [
+     {
+      "text": "Headlines mention that BYU transfers could have an impact on the upcoming game against Indiana.",
+      "sources": [
+       {
+        "title": "What BYU transfers will have an impact on Indiana game?",
+        "source": "BYU Cougars Wire",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQmh1V1IwU0p1d0xxeHdvU1ZxTVNCX0NUekF2QUxESHdyM2tpMVB1cGVKQnVxZzNqN1hDVzh4V0thNVluTnAzZ1BWT0dBMFBuSERoQ2kzUTNXeG9ESnk0M3lJaGZTV1Z2bDhxdkZDZU4wMmhiSGZWbk9SOUl3NHBzT2RNWnM4NDZjRTcyMWZCSUFIa2RxaktxcDByY2xZRnNHMDFweUlvRzhvNkl0R3Q3QUNrMjA3OUg4UzltMW5sS1ZKcTJTaUxYN2ZBeEp1ME5aZmZ1TG40X25WRTJWY1UxMEtJa0lQZmhl?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 401874296,
+   "anchor": "game-401874296",
+   "start": "2026-12-19T17:00:00+00:00",
+   "day": "Saturday, Dec 19",
+   "time": "11:00 AM CT",
+   "kickoff": "Sat, Dec 19 · 11:00 AM CT",
+   "neutral": false,
+   "venue": "Neyland Stadium, Knoxville, TN",
+   "final": null,
+   "spread": "Tennessee −4.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "40°F · Wind 3 mph · Rain or snow 0%",
+   "flags": [
+    "Iowa: ranked #11 (CFP)",
+    "Tennessee: ranked #6 (CFP)"
+   ],
+   "away": {
+    "name": "Iowa",
+    "rank": "#11",
+    "record": "10–2",
+    "ats": "ATS 9–3",
+    "sp": {
+     "overall": 13,
+     "offense": 36,
+     "defense": 5
+    },
+    "last": [
+     {
+      "result": "W 31–7",
+      "opponent": "vs Nebraska",
+      "opp_record": "(7–5, SP+ #28)"
+     },
+     {
+      "result": "W 34–17",
+      "opponent": "at Illinois",
+      "opp_record": "(6–6, SP+ #52)"
+     },
+     {
+      "result": "W 28–7",
+      "opponent": "vs Purdue",
+      "opp_record": "(3–9, SP+ #102)"
+     },
+     {
+      "result": "W 24–10",
+      "opponent": "at Northwestern",
+      "opp_record": "(7–5, SP+ #31)"
+     }
+    ],
+    "win_pct": 36,
+    "news": [
+     {
+      "text": "Iowa released its initial College Football Playoff injury report ahead of the game against Tennessee.",
+      "sources": [
+       {
+        "title": "Iowa football releases initial CFP injury report vs. Tennessee",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcnh5SXVUdXVsMW9lMmRUZVBBV3BYWmFsTkg2aE1BaGtlY2U0VV9tUlNQQ0dBbkZDMWxscGk2Y2kxS09xdC0zRkwydlY3NkxDMmpfQUl5NWJhcVRFYTVjUUp0RzR4ZXFNcHZESk5QY1I0NmhJSW9HZEc0SEVEVGdXQkM2YU1GY1RCOThjb19LaEI0T3ppOTBxUV9ETm5VYms1Nnc?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   "home": {
+    "name": "Tennessee",
+    "rank": "#6",
+    "record": "10–2",
+    "ats": "ATS 7–4–1",
+    "sp": {
+     "overall": 8,
+     "offense": 27,
+     "defense": 3
+    },
+    "last": [
+     {
+      "result": "W 26–12",
+      "opponent": "at Vanderbilt",
+      "opp_record": "(4–8, SP+ #84)"
+     },
+     {
+      "result": "W 27–13",
+      "opponent": "vs LSU",
+      "opp_record": "(7–5, SP+ #14)"
+     },
+     {
+      "result": "W 22–7",
+      "opponent": "at Texas A&M",
+      "opp_record": "(4–8, SP+ #50)"
+     },
+     {
+      "result": "W 34–6",
+      "opponent": "vs Kentucky",
+      "opp_record": "(8–4, SP+ #45)"
+     }
+    ],
+    "win_pct": 64,
+    "news": [
+     {
+      "text": "Tennessee DB Dylan Lewis received positive news ahead of the playoff game against Iowa.",
+      "sources": [
+       {
+        "title": "Tennessee DB Dylan Lewis Receives Positive News Before Playoff Game vs. Iowa",
+        "source": "Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYThyczQ0Q3RYSFpTVFdoOWVwbE1IZ0QzVGdMOUFabTE2TnRFNGgwMUZfa050U19UWFE4cFJBczB3emxTYzRYNnpUczcteHlPU2pEWUtHOFQ1V20xMlpSbjB1eXEwc0FCWVFjQ2VsTHk3VGJpeTJMbzlHRmhBWFR1TjNLOTU5ZmRWdnZ6TW9Pa0VlWEw0RlR6eldtdlBPdFZVMThmQXE2VlNLOGRkSUFYaHlYTkExdXFQeDlsU3FfeGFRVVIzUXlFN05Vd1dHbnRwN3EzWWlpUQ?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "Injury reports provide the latest player updates for the Tennessee versus Iowa football game.",
+      "sources": [
+       {
+        "title": "Tennessee vs. Iowa football injury report: Latest player updates",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSUJrVHVBTG8xM29yd0RSc3h0MC1aVUgwZTJzajRiXzk4QmJFdnJpbmtsanlqcU5DTTZXa1VpM3VUM29kTVBrSDNZMEF1eTZacGZpa0R4ZnVxbl80Yy1HUU93QWpMTXU3MVBJZElfbDYxNG91azYxdlhUY1BfY083bk8xRGFlekE3YVlMTVQ5dnV3SjZlRjRzNTItZGVTYU5T?oc=5"
+       },
+       {
+        "title": "Tennessee vs. Iowa football injury report: Latest player updates",
+        "source": "Vols Wire",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORkpZZGNDaHNlMzJxcEN0M0lyWWxxOENHRDd3SkhsRS05a19kQjRFNjhoekFkNVFJVUwzQ3hnZ2ZQd2JWUktweThPeFAxeVFrZjMxa0ZncDIwdXVwTXBVMTBjUDg0LTBaOFNCZFFyaGtYT2FYeWZlTmI2UWV0WEowVXJ1NTU5TUFaZ2YxdWM1Wl9keWhkWm1SS1VnOXVWQ18zeVh3b2ZqeVltcWdFQ0pUeWI4SDFfQkpnMWxGSzFLaFFfU25GQUV4U2xmcXowaExQ?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "A Tennessee backup running back is questionable to play against Iowa in the College Football Playoff.",
+      "sources": [
+       {
+        "title": "Tennessee Backup Running Back Questionable to Play vs. Iowa in College Football Playoff",
+        "source": "Rocky Top Insider",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORVZ0eDMwUXZZNmp0aWg2UndkYWZGUm5xNkdYU0JZTmFITFd4Z29BLWI2YlhWLWZWcVpHWW1yUDl6RkE1UEZLR1BQVlozT0F0a05EZUtsMHBhMGtHRzFzV2d2ZHpuQUZ6ajN3Q283V2RVTlRJekltUTdTeVJjZ0pqRlRtUGV1ekpyLVcwOTdJZzZoYXQ0amVYek4yZEpJOVpHS3k3SWFoWWtfZU9PN2xmRjdzWGc2U3N6QTZwNTA4VklOVjg4U0c1NFdQWEZsYXQ4eWN6QnBDZ0RMeVU?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 401874297,
+   "anchor": "game-401874297",
+   "start": "2026-12-19T20:30:00+00:00",
+   "day": "Saturday, Dec 19",
+   "time": "2:30 PM CT",
+   "kickoff": "Sat, Dec 19 · 2:30 PM CT",
+   "neutral": false,
+   "venue": "DKR-Texas Memorial Stadium, Austin, TX",
+   "final": null,
+   "spread": "Texas −18.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "62°F · Wind 3 mph · Rain or snow 0%",
+   "flags": [
+    "Boise State: ranked #21 (AP)",
+    "Texas: ranked #5 (CFP)"
+   ],
+   "away": {
+    "name": "Boise State",
+    "rank": "#21",
+    "record": "11–2",
+    "ats": "ATS 5–8",
+    "sp": {
+     "overall": 22,
+     "offense": 6,
+     "defense": 64
+    },
+    "last": [
+     {
+      "result": "W 28–17",
+      "opponent": "vs San Diego State",
+      "opp_record": "(6–7, SP+ #92)"
+     },
+     {
+      "result": "W 49–28",
+      "opponent": "at Colorado State",
+      "opp_record": "(3–9, SP+ #120)"
+     },
+     {
+      "result": "L 20–22",
+      "opponent": "vs San Diego State",
+      "opp_record": "(6–7, SP+ #92)"
+     },
+     {
+      "result": "W 46–41",
+      "opponent": "vs Oregon State",
+      "opp_record": "(7–5, SP+ #44)"
+     }
+    ],
+    "win_pct": 12,
+    "news": null
+   },
+   "home": {
+    "name": "Texas",
+    "rank": "#5",
+    "record": "10–3",
+    "ats": "ATS 6–6–1",
+    "sp": {
+     "overall": 9,
+     "offense": 28,
+     "defense": 4
+    },
+    "last": [
+     {
+      "result": "L 17–34",
+      "opponent": "vs Georgia (neutral)",
+      "opp_record": "(12–1, SP+ #1)"
+     },
+     {
+      "result": "W 16–6",
+      "opponent": "at Texas A&M",
+      "opp_record": "(4–8, SP+ #50)"
+     },
+     {
+      "result": "W 45–3",
+      "opponent": "vs Arkansas",
+      "opp_record": "(4–8, SP+ #96)"
+     },
+     {
+      "result": "W 22–21",
+      "opponent": "at LSU",
+      "opp_record": "(7–5, SP+ #14)"
+     }
+    ],
+    "win_pct": 88,
+    "news": [
+     {
+      "text": "Hollywood Smothers is ruled out for the upcoming game against Boise State.",
+      "sources": [
+       {
+        "title": "Texas football injury update: Hollywood Smothers out for Longhorns vs. Boise State",
+        "source": "Austin American-Statesman",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNV1hobHU4bUhHYnlGMmQ0Ym8yTUt3TXhjc0FNTGs1dGJISEdHcXFZYlNmbEQ4NjRFX2dHZHRNcWVWNmt3S1UyVk8wUVFtNE8tZi10THY4UldIb3h0aDBNZVIzVVl2TktjcG5kMTI3dGx4TUJkRWlsYzJodmdOSGdTeVMzWV91MDQ4VU5pM21SZVB0dnJ0dGdvWUIwaW5vOEhwVzNIaElqOA?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "Six Texas players have been ruled out for the College Football Playoff first round game.",
+      "sources": [
+       {
+        "title": "Texas lists six on CFB Playoff's Initial Injury Report vs Boise State",
+        "source": "On3",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOGIyQmxXS0ZoeGh3YUJBaHRwa0RDRmxlLTNfcVdRQ2JRLUhzS3Z4Y2dUTXA2VXl6WmFNOXYwY3BhSzRRRVFkcFVuZEUzWU9oN1prTVpESkRqc0RMOHNGQWhPcEFOWUVCVG5Hd0Y3Q2RNb05lSUlxVDM4SkJIa2lrWlJBbm9ZQ0p4aWJGQTc3OG9PRFBsaVRySFFMYXVacG5EOWw4?oc=5"
+       },
+       {
+        "title": "6 Texas Players Ruled Out for CFP First Round vs. Boise State",
+        "source": "Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTmNJOUlmSmNyQlpUekVnejl1eVk0cXVyTjFvNERIN3d2WHJOdlI2UEF2d3l5T2pKVnAzTFJHRlBLUmJUSFl4RVJSQXdxQUdFMW00b2YwSzJOR0dVcjR0ejlkSGEwWmpMWUE1cUNRaTQxNEVyM2xjb3VfajJ4YksycVZHOGQ1ZmZ3U3UzVTB6UmNBTlJhWUhXMkt3bExNbzBMeDk3bQ?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "Steve Sarkisian is considering adjustments to the Texas offense before the game against Boise State.",
+      "sources": [
+       {
+        "title": "Steve Sarkisian still open to tweaking underperforming Texas football offense ahead of CFP vs Boise State",
+        "source": "247Sports",
+        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPOHZoQUVlSVhCcXhhaThwdjhJWVh6dl90REZCbHVENWlMdnFMWFBucXNlVmZ4MFVSanVidnpmekZWRkZ1cHJFUU9hYUp4bDVaUVM1ZTFucER5NmVSWnAyRVFPS2FDblc5THg4a254UldObEJPbmV5YUhsd2l0R3VmSzFfbDRLOXRReG5kWk12LVJzby0yNlctWGFHSnhEb3RJTWFveWVrcUZBck93TXNtOUNnUnJhZzM1NGd5RmJ2Y3JHcWZVVXd4ZU9BZWV4T0FwMnZRYVphb01qbGZ4Yml4azVqM2RPWm9pOFQ2UFJxaXU2Zw?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 401874298,
+   "anchor": "game-401874298",
+   "start": "2026-12-20T00:30:00+00:00",
+   "day": "Saturday, Dec 19",
+   "time": "6:30 PM CT",
+   "kickoff": "Sat, Dec 19 · 6:30 PM CT",
+   "neutral": false,
+   "venue": "Hard Rock Stadium, Miami Gardens, FL",
+   "final": null,
+   "spread": "Miami −8.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "67°F · Wind 15 mph · Rain or snow 1%",
+   "flags": [
+    "Texas Tech: ranked #10 (CFP)",
+    "Miami: ranked #7 (CFP)"
+   ],
+   "away": {
+    "name": "Texas Tech",
+    "rank": "#10",
+    "record": "11–2",
+    "ats": "ATS 8–5",
+    "sp": {
+     "overall": 11,
+     "offense": 9,
+     "defense": 28
+    },
+    "last": [
+     {
+      "result": "L 33–34",
+      "opponent": "vs Utah (neutral)",
+      "opp_record": "(13–0, SP+ #6)"
+     },
+     {
+      "result": "W 48–27",
+      "opponent": "vs TCU",
+      "opp_record": "(5–7, SP+ #64)"
+     },
+     {
+      "result": "W 20–10",
+      "opponent": "at Baylor",
+      "opp_record": "(6–6, SP+ #40)"
+     },
+     {
+      "result": "W 52–27",
+      "opponent": "at Oklahoma State",
+      "opp_record": "(8–4, SP+ #24)"
+     }
+    ],
+    "win_pct": 26,
+    "news": [
+     {
+      "text": "Texas Tech faces a potential forfeit if quarterback Thomas Castellanos plays in the upcoming game against Miami.",
+      "sources": [
+       {
+        "title": "Will Texas Tech QB Thomas Castellanos Play Against Miami?",
+        "source": "Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSF9JbnloUkJYYUFoaGxnbm8xTHA0Ym5MZWFfVTdiNFFacGdyYmN3eGJCY1dvNk1uTVZBWEN4TWdqYm5kRUtxYWI2MTR5dFdtSWhscVJTZUVXNTRKaWU2OEd6NnYzNHcxNmt5TWwta2d6VU1mdExUWGI3Slg3elVuWFFub181SnZRcmVKU2M2LWVPS0o2d0JNMzBNRzRORktZOEJpSFd3?oc=5"
+       },
+       {
+        "title": "CFP Committee stands by NCAA rule preventing Texas Tech QB Thomas Castellanos from playing vs. Miami",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZVdQcld2RUw2Njg4bkRLUkZhanpxWkhXaF82Ukxmc0RuOFdnQThrUHFRSHFtZk5rT3VHM3N2YWo3NUNhNFdSYThyOFBtX0pDMjJsZUFfVlBHUVVWdlBCQm8xVG1hZmN2aVFxd2hocnk2SzF0NEoyeXJCQUNIc2F0emZ1YmFOc0YxcjhKNVZYTkFfNjhqeTFqNE5jLU0?oc=5"
+       },
+       {
+        "title": "Will Thomas Castellanos Play For Texas Tech In The College Football Playoff?! | Pure Chaos!",
+        "source": "BVM Sports",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWHdnVnZORXRLUVBoakxQV0pmR3VDSHJqQ1kzc01Ia2xIZnl4QUlKd3JNbXMyN3RnQ09QTmdTVHU2QWdfeUo3UVVkdUJlOE9wbURBNHVneV9jdEtrTUtCbUlQNlA1ekJpZklCbWt1cHVxcm93eFg0OGpJaVMxUzVmTE1iekRFYzZYNGRyeURKMm5Fbk5WUnNlTnRPUXNFYkpOeG5Zc1lxX3EwRXhrR24zYXhiVHNVRnoyamdyVA?oc=5"
+       },
+       {
+        "title": "Cody Campbell threatens lawsuit after CFP says Texas Tech will forfeit if Castellanos plays",
+        "source": "Dallas News",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeDhBa1dmVjNIdXl0bDBGd1l6X3AtLXNMa0RUTkhwVE5HaGJNdGZpazhpb2JOeGtHOHpRMHZYM1BTSEUtcWsybnk5WktZY0xza1g5WFFvNzdUQjloYUNTZGd5Vk5LTTJ5U013SHI3a3ZhaVJ3SzZURGlDT2lXaDdoLTZLVzVNd1B2bXlubi1ubE5McTh4eDVTSmw2aGhldXRnNlYxSVhwQ240VkFlYmxVT2ZzcXBKMWtFSUM0N1ZDSGdEWnR5ZkE?oc=5"
+       },
+       {
+        "title": "Texas Tech Could Forfeit First-Round CFP Game If QB Thomas Castellanos Plays",
+        "source": "FOX Sports",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWDB3cGw1RzQ3eHI3UWQ3R093b1hTNENIMEVKajFyZnJaaDlOY1kyeTdGcnVYbWZpcFg2QXpUNkY0YUo4YzRjNTJBa3RjRVZRdGxOaC1ITVNLZEFoMU1TYUlBNEZnSVptYVJjb3l0eV8xcjBnY0YtdjJZZWRIXzFsdThYci1MSTJMSzlGWUxmY1JHMklRdGI4VFR3WGlQOExyd3lUVkFTcnBQa0FTVXY0R1RpQXBuNGM2WXFYaTRsT2PSAcABQVVfeXFMTjhueTlxcVgxWWJ3QnZFSWh2Y2tXc0dkd2dfU29DQU1oRmZMaFZId1JQQnhrVmszc0VYLTRUdHdmbzlHYTI1a2o5TGpJb295RldhWDRVVmhjczR1MWIyZEJTc1pvcnBGc1ZRYjh6bkVoVGNxekNQdW1DZGlqRmhILXUwcENfSkVlbUVMOTRkQkZ3c0xTdHpybXFSMVhNeEtCdGtIQUMwSDQxc0Rtd2N6WDU5ZWZ4ZUlpSXdBbHRWNHJN?oc=5"
+       },
+       {
+        "title": "What to know on Thomas Castellanos' eligibility saga: Will he play, what if he plays, more",
+        "source": "Dallas News",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZjh2YVBPMGRvWGtXV0xkQTduQ0U4Y1F3RUhPS0RxZHNIS3EwN3QzcEdUUWxha1g2ZmJoS0M1UGJJSXJhMGFKMk9MNm41amphOXQtMml5X0xPbE02dGpoODlhQ3laY3Y5X2VldjI3YUR4RFU3WFZfM0JsNWxseERuM2dmQXRBbDJQallMaWNFem5iQlVQUVB4NVVtZ1ZkRG5ORFVmWFB1czZ5ZGpYUXZ6ZEc5dzBsS2QwZDN4TlA0alZCV3pvblE?oc=5"
+       },
+       {
+        "title": "Texas Tech plans to play Thomas Castellanos with explosive CFP punishment looming",
+        "source": "New York Post",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQ3ZSWnNvM2pVZTRWcnJLYV9CVElxSjdpUGJsNkNMdTJNRHpzYlNWVGRzcHpTS2lDZHE2ZFEwQ3pKcFdHSGw5Y2hfNzF4T2UxUDZqVWpjSXh5YzJHUDNvYkE1UHAtRnZnbEdZNnYyNlpnYW43VE5zSHhwOWRjc251aXVTcFRmZkc4M0p3U0l5RVNwRXpaODJ5TUxSaGRPbXVaelJrN2JyVl90VVlFaHZKeGdDclFhd1BvSEt3?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   "home": {
+    "name": "Miami",
+    "rank": "#7",
+    "record": "11–2",
+    "ats": "ATS 7–6",
+    "sp": {
+     "overall": 5,
+     "offense": 2,
+     "defense": 24
+    },
+    "last": [
+     {
+      "result": "L 31–34",
+      "opponent": "vs Wake Forest (neutral)",
+      "opp_record": "(12–1, SP+ #2)"
+     },
+     {
+      "result": "W 45–11",
+      "opponent": "vs Boston College",
+      "opp_record": "(5–7, SP+ #115)"
+     },
+     {
+      "result": "W 28–20",
+      "opponent": "vs Virginia Tech",
+      "opp_record": "(6–6, SP+ #73)"
+     },
+     {
+      "result": "W 36–25",
+      "opponent": "vs Duke",
+      "opp_record": "(7–5, SP+ #46)"
+     }
+    ],
+    "win_pct": 74,
+    "news": [
+     {
+      "text": "Three Miami players have returned to practice, but two remain out for the playoff opener.",
+      "sources": [
+       {
+        "title": "Three Hurricanes have returned to practice, but two remain out for playoff opener",
+        "source": "Miami Herald",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRFZtSk9tSkZUR1ZnZWdGZE9NazhTcmZnNTMyMmJUYWhzYWpXUmtvU2ZoZWdEdG5oTGxxVmw1UG9rVVRxR1JwY284dEMwTUVSM3RfYlNBZENSc3NCOGZ3Sk5ZSF9ERUVIY3dpTkREdTlBYjBxeGpZSGNKZ01vaDJFYUFqR2ozbGprbHNqVklrUzNyZ9IBkgFBVV95cUxOVk9hdWRSLWw3cnFzR2oyZkNPSDBDV2Y0aWlDTnpBaHpIZndaQ3o2TUdUM21WMDU1MHVadkdwTkF3Q3Z6RmNCZTBJWGhKNGloMTJWOVdWVXA2YmUyTmlPNHlpVHNkQXZoVEk4QW5tNHlxeVQxazB1aHpMZ20ta1BSaGV5SGh6NzFNd3NRSVlIZ2VCZw?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 401874407,
+   "anchor": "game-401874407",
+   "start": "2026-12-21T16:00:00+00:00",
+   "day": "Monday, Dec 21",
+   "time": "10:00 AM CT",
+   "kickoff": "Mon, Dec 21 · 10:00 AM CT",
+   "neutral": true,
+   "venue": "Brooks Stadium (SC), Conway, SC",
+   "final": null,
+   "spread": "App State −6",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "55°F · Wind 8 mph · Rain or snow 0%",
+   "flags": [],
+   "away": {
+    "name": "App State",
+    "rank": "",
+    "record": "7–5",
+    "ats": "ATS 6–6",
+    "sp": {
+     "overall": 90,
+     "offense": 102,
+     "defense": 64
+    },
+    "last": [
+     {
+      "result": "L 13–20",
+      "opponent": "at South Alabama",
+      "opp_record": "(7–6, SP+ #103)"
+     },
+     {
+      "result": "W 17–16",
+      "opponent": "vs UL Monroe",
+      "opp_record": "(2–10, SP+ #133)"
+     },
+     {
+      "result": "W 20–16",
+      "opponent": "at Marshall",
+      "opp_record": "(7–5, SP+ #107)"
+     },
+     {
+      "result": "L 23–39",
+      "opponent": "vs Georgia State",
+      "opp_record": "(5–7, SP+ #101)"
+     }
+    ],
+    "win_pct": 66,
+    "news": []
+   },
+   "home": {
+    "name": "Middle Tennessee",
+    "rank": "",
+    "record": "7–5",
+    "ats": "ATS 8–4",
+    "sp": {
+     "overall": 106,
+     "offense": 83,
+     "defense": 127
+    },
+    "last": [
+     {
+      "result": "W 49–35",
+      "opponent": "vs New Mexico State",
+      "opp_record": "(3–9, SP+ #129)"
+     },
+     {
+      "result": "W 31–28",
+      "opponent": "at Sam Houston",
+      "opp_record": "(1–11, SP+ #131)"
+     },
+     {
+      "result": "L 23–28",
+      "opponent": "at Liberty",
+      "opp_record": "(11–2, SP+ #16)"
+     },
+     {
+      "result": "W 51–42",
+      "opponent": "vs Western Kentucky",
+      "opp_record": "(4–8, SP+ #120)"
+     }
+    ],
+    "win_pct": 34,
+    "news": [
+     {
+      "text": "Middle Tennessee enters their upcoming game against UAB on a three-game losing streak.",
+      "sources": [
+       {
+        "title": "Middle Tennessee faces UAB on 3-game skid",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPekRieVNKN2NyTFNWdWVyOFlWWjMyVWVMdnVUU19ydC1uazZhbV9aNDg4dGxiZkFEc0RkWDg0VTI0V2g3c0ZMRVFZR1NyYUJUM3Naa1l0UzJiNDNvdGtYcWs0RnQ1OHZ0c214WDRPMGc4NWJGa1NhM20xT2hWd29Va0ZiUmJVUjRXWjZDQUFGVmJPNFpHTE5mZnl3NUhsckdXUGhn?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 401874408,
+   "anchor": "game-401874408",
+   "start": "2026-12-21T19:30:00+00:00",
+   "day": "Monday, Dec 21",
+   "time": "1:30 PM CT",
+   "kickoff": "Mon, Dec 21 · 1:30 PM CT",
+   "neutral": true,
+   "venue": "Albertsons Stadium, Boise, ID",
+   "final": null,
+   "spread": "Texas State −13.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "35°F · Wind 3 mph · Rain or snow 19%",
+   "flags": [],
+   "away": {
+    "name": "Western Michigan",
+    "rank": "",
+    "record": "8–4",
+    "ats": "ATS 4–8",
+    "sp": {
+     "overall": 60,
+     "offense": 81,
+     "defense": 51
+    },
+    "last": [
+     {
+      "result": "L 24–28",
+      "opponent": "vs Miami (OH)",
+      "opp_record": "(8–4, SP+ #77)"
+     },
+     {
+      "result": "W 34–27",
+      "opponent": "vs Eastern Michigan",
+      "opp_record": "(5–7, SP+ #126)"
+     },
+     {
+      "result": "W 42–14",
+      "opponent": "at Akron",
+      "opp_record": "(2–10, SP+ #134)"
+     },
+     {
+      "result": "W 23–10",
+      "opponent": "vs Bowling Green",
+      "opp_record": "(3–9, SP+ #127)"
+     }
+    ],
+    "win_pct": 22,
+    "news": [
+     {
+      "text": "Brian Kelly has been introduced as the new head football coach for Western Michigan.",
+      "sources": [
+       {
+        "title": "Brian Kelly Sends Personal Message to Western Michigan Fans After Introduction",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOazd1MERaTkFUQy1rVTFNY1NXZC0zMElrTWJhaktUTnpiT3hzVkxRVlZhMHBYbGpYbTdOZGgyX0dEVWdvXzFHMFVyUmRjVVBCUFNUYk9ramMyeHFqdmtpMmtDQTdUMkkzeWUtZGVYa05PTGZUb0xlNkhsVWtEVy05UG9hc1JwcEdtRDdLeUpZSkFGQ3UzUXV1dE9PdG9OQjcyNVE?oc=5"
+       },
+       {
+        "title": "Brian Kelly - Western Michigan Broncos - Head Coach - Coach Profile - On3.Com",
+        "source": "On3",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE41S0hZQXFnV0l4eTUxZHI3eWdkN3dUQVc5blhFY3BhQUx6WWw3b3pCM0xjNG9QczJwR3MwSjI4Vk1aRFE0bkM3a2RrYmp6MjNacnRsYVNEaHRCeWFldUpkWnl3?oc=5"
+       },
+       {
+        "title": "Brian Kelly Arrives at Western Michigan in Ford Bronco as New Head Coach",
+        "source": "gadget.qoo10.co.id",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdmlXcVROWVRZV3VMMU55eUwwdEpCNnRfUk5IY29YSUZpVnJfZzVaSDViendQd2ZyLVlkbHJRaXZ6cVFoOU9PNlpOTXo5cjRUanc4c2ROQnB5cXBXWnF5Q052VUktT3B4TFgxeXcxMnNwTEZFYXJpQk1CN0drZ193UXIxcXl6VHA1MkZQMGlockNGdUdqa1E?oc=5"
+       },
+       {
+        "title": "Brian Kelly Arrives at Western Michigan in Ford Bronco",
+        "source": "Demokratis.co.id",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1WQUc4Q3p3dmxjMjFKOHNOeDAtSnVKZS16QUk5WnhIMER2RnJWMTJFVVFJd2RuTlk0NmNiZ1lMU2ZGSXBkTkROd0Z2cVNZTElQNWVQbDdGZXFENXdwQ0g3WUxjajVTdm9vdWZFRC1RdXo?oc=5"
+       },
+       {
+        "title": "Brian Kelly introduced as Western Michigan's head football coach",
+        "source": "www.bythebelt.com",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTC0yUkZDQ29KbDVqay12SDhIakpZOVd1NGFBMkRxRUFmYjAzbzlpdkljd2c3WGgxeVBPMDE1T3BVMXhzVTJxUHM4c1FPWmxoQW1fcldFc2xtcHQ0cWk1UEd3U3FBdzZYN1hUZWhKQUxVcmx3Tmd5a2J1TE16X1RXdVQ0VlpBSWdIZno2ZTdPeUR3TWU5c3BZS3dQbEo4QXVSbDBiYmUxdmowOHFXMFIyQWFWZ2Nsb2l6V2tv?oc=5"
+       },
+       {
+        "title": "Former LSU HC Brian Kelly Makes Bold Claim About Western Michigan Future",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQT29HdGhRdDVnUDdYWV9rNlVPbzRtY1BuUDZ1MGlYNUp0SHBmczR3ai1PSG9yM3lrN2tMSFNRcVViQTlGZzJObGxRVmtxdnBKeVhWTXowbUJaSWk5TjJJTHZmbWpnYzhDUUpaYS1kSHBKQkpaZXkxbEJpcUpncEREd0JSRmtMX1VZbHFqMkZMMDlQREZlSUE?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "There are rumors regarding a potential transfer of Michigan quarterback Bryce Underwood to Western Michigan.",
+      "sources": [
+       {
+        "title": "Michigan QB Bryce Underwood Transfer to WMU Rumors Have Some Truth",
+        "source": "Heavy.com",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOU0xYN2lyODhmRUtQNFVUZXlSVlMyaHBnelliQ2ZRSGRfSWhnV1RVTmNERHU1cjlhTWxPSTVSdnoxcXBZLWxoUGkta3dwV1pEckk2UVBnRkloN0todWRFbm81Zm1XSkt3enZsYl95RDRfMzcxLUNteTFZaFZ1RXY4Rjh2UUJYRU96LVFURldLYkFRcldYbGp6RTZmZ2tZdk8wcGZoRFF3aWcxb2hOS3hiZ1B5eEhMSjQ?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   "home": {
+    "name": "Texas State",
+    "rank": "",
+    "record": "7–5",
+    "ats": "ATS 6–6",
+    "sp": {
+     "overall": 43,
+     "offense": 12,
+     "defense": 92
+    },
+    "last": [
+     {
+      "result": "L 31–37",
+      "opponent": "at Utah State",
+      "opp_record": "(5–7, SP+ #97)"
+     },
+     {
+      "result": "W 42–14",
+      "opponent": "vs Washington State",
+      "opp_record": "(3–9, SP+ #117)"
+     },
+     {
+      "result": "W 37–35",
+      "opponent": "vs Fresno State",
+      "opp_record": "(7–6, SP+ #69)"
+     },
+     {
+      "result": "W 42–21",
+      "opponent": "at Oregon State",
+      "opp_record": "(7–5, SP+ #44)"
+     }
+    ],
+    "win_pct": 78,
+    "news": [
+     {
+      "text": "Texas State quarterback Brad Jackson is currently facing a decision regarding a potential transfer.",
+      "sources": [
+       {
+        "title": "Texas State QB Brad Jackson Faces Transfer Decision",
+        "source": "Heavy.com",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbE82Uk9LSVBMZ09YZzlSZkR5UGJKRnlkRnlSWmNVS0VwS1oyZzUtS2UwVkhwRENleE52dEZIYUNxRkdfYlZnVkpoaHlyODhhNU9KNmUtMHVxV0VONjhjUnZNQWpkYWRMaHlxN1UtdUQwczFDWFh3QjdRU3Jpdy1kQ2NsN0pKMHB4TUotUTM5RnJNSU5N?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 401874409,
+   "anchor": "game-401874409",
+   "start": "2026-12-22T18:30:00+00:00",
+   "day": "Tuesday, Dec 22",
+   "time": "12:30 PM CT",
+   "kickoff": "Tue, Dec 22 · 12:30 PM CT",
+   "neutral": true,
+   "venue": "Juan Ramón Loubriel Stadium, Bayamon",
+   "final": null,
+   "spread": "Delaware −3",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "Weather unavailable",
+   "flags": [],
+   "away": {
+    "name": "Delaware",
+    "rank": "",
+    "record": "6–6",
+    "ats": "ATS 7–5",
+    "sp": {
+     "overall": 100,
+     "offense": 64,
+     "defense": 119
+    },
+    "last": [
+     {
+      "result": "L 14–28",
+      "opponent": "vs Jacksonville State",
+      "opp_record": "(10–3, SP+ #48)"
+     },
+     {
+      "result": "W 42–30",
+      "opponent": "at New Mexico State",
+      "opp_record": "(3–9, SP+ #129)"
+     },
+     {
+      "result": "W 24–16",
+      "opponent": "vs Florida International",
+      "opp_record": "(5–7, SP+ #107)"
+     },
+     {
+      "result": "L 40–42",
+      "opponent": "at Kennesaw State",
+      "opp_record": "(6–7, SP+ #94)"
      }
     ],
     "win_pct": 57,
     "news": []
    },
    "home": {
+    "name": "Miami (OH)",
+    "rank": "",
+    "record": "8–4",
+    "ats": "ATS 7–5",
+    "sp": {
+     "overall": 77,
+     "offense": 83,
+     "defense": 64
+    },
+    "last": [
+     {
+      "result": "W 28–24",
+      "opponent": "at Western Michigan",
+      "opp_record": "(8–4, SP+ #60)"
+     },
+     {
+      "result": "W 20–3",
+      "opponent": "at Kent State",
+      "opp_record": "(3–9, SP+ #132)"
+     },
+     {
+      "result": "W 34–17",
+      "opponent": "vs Ohio",
+      "opp_record": "(8–4, SP+ #76)"
+     },
+     {
+      "result": "L 31–34",
+      "opponent": "vs Buffalo",
+      "opp_record": "(9–5, SP+ #93)"
+     }
+    ],
+    "win_pct": 43,
+    "news": []
+   }
+  },
+  {
+   "id": 401874410,
+   "anchor": "game-401874410",
+   "start": "2026-12-22T22:00:00+00:00",
+   "day": "Tuesday, Dec 22",
+   "time": "4:00 PM CT",
+   "kickoff": "Tue, Dec 22 · 4:00 PM CT",
+   "neutral": true,
+   "venue": "FBC Mortgage Stadium, Orlando, FL",
+   "final": null,
+   "spread": "Georgia Southern −10.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "76°F · Wind 9 mph · Rain or snow 17%",
+   "flags": [],
+   "away": {
+    "name": "Toledo",
+    "rank": "",
+    "record": "11–2",
+    "ats": "ATS 6–6–1",
+    "sp": {
+     "overall": 49,
+     "offense": 76,
+     "defense": 38
+    },
+    "last": [
+     {
+      "result": "W 17–16",
+      "opponent": "vs Buffalo (neutral)",
+      "opp_record": "(9–5, SP+ #93)"
+     },
+     {
+      "result": "W 34–31",
+      "opponent": "at Ohio",
+      "opp_record": "(8–4, SP+ #76)"
+     },
+     {
+      "result": "W 19–0",
+      "opponent": "vs Bowling Green",
+      "opp_record": "(3–9, SP+ #127)"
+     },
+     {
+      "result": "W 24–0",
+      "opponent": "vs Massachusetts",
+      "opp_record": "(6–6, SP+ #109)"
+     }
+    ],
+    "win_pct": 23,
+    "news": [
+     {
+      "text": "Toledo quarterback John Alan Richter plans to enter the transfer portal.",
+      "sources": [
+       {
+        "title": "Toledo QB John Alan Richter Makes Transfer Decision",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTnQ1bkJ2bHJkYW9xVHhFbl9TbVhEaS00VXRwZGJWeFd0NWVpRWNrcTV4ek1JbEwxLTdjWnVnZWVSX3QwU05wMURRTlh6djhLR0xrRXpKeXp6V1ljTmRxM1JjTWJmX2ppYlVQR05YSnJCeEo5bnRCUWcyYWZ5QjZ4OUR2SXFzYlo2YVdOQjFWU2x1OGpfRnZ6Rg?oc=5"
+       },
+       {
+        "title": "Toledo QB John Alan Richter plans to enter the transfer portal",
+        "source": "NewsBreak: Local News & Alerts",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTEFleVA5QWJIVXdzQjk2VE45dUFVS2wtOGxqTkdpQU9VeFlFV2h0N29NdGVFdmlDaDhQUGItOElvRmgzaTVRcXRJRHJRRllwWVBVN3JTMUp0WU9IaHBqQlBCMHQ1QkVMWVZYV2xLb2RNY2Znci1FcXlTa3VWeHhQaUxCQUU2LTE2NE85UlYtVXp6dFpXUHJDOGZncnVDWm53bHpPc0V0bzF6NGlVQ1lFVHpfWWtOZEJKX05MYTdPTHhKa1hKVVRj?oc=5"
+       },
+       {
+        "title": "College Football Transfer Portal, Bowl Opt-Outs Tracker: MAC Star QB Enters",
+        "source": "FOX Sports",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYmNfSWowYjRkRjRuQzFiRExwVDhYQVNXalBDOXdReWk5aGw0c1FaZVlaajBHcW5uSUt6SkNfQ3BMa1cyX3lRWERweGdOc3pCUTN4d1E3R093bzBQa2hMVjg1TEM2dGFwXzV0RmlHZExCSU1Nd0xETjFMSERYaFppd0Zka2Y2dVZQNzh5Q0FEdGZ4TWZLbmQ1R3EtVUsxcEVWR3pYc0JvblRVd9IBqgFBVV95cUxNY0RkNU84ZC1rNjdPYnNYenUwZUlyaXhad1B2VFVOMFh6ZDdseHBBUEw5R1dJTGxudVNkaUctb0R6ZG1PMjN4bW51R3h3NjVuaVVjRHBiZFE2bnRWbzBWOGwxVy12VUZQX05PbHhrU1EtNmNFNDZIV2JQWVN1UDdQRC1sdzRtWGlZSVl5MXdSeVZmU3I1QlhaT0ZUUXF1V1RWQzhtUnlaMG1jZw?oc=5"
+       },
+       {
+        "title": "Toledo QB John Alan Richter Makes Transfer Decision",
+        "source": "Heavy.com",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS2ZxbFFoVjY2TnhYNXE1aU5FYnRKOTJucGJxNjZDbWZ3UlcySkhWLU0yZFpoM3VYY2otRkFmZ01oZ0hESGNWOXdmVnV2d1FhLV9hNm9tTUFnZ3BJVUk3Sy1FbW81Zk5aUklWUU82SzBxdWhzdW5vYVJuMnBxOFdtMGNVOHgyRVNEZ0x0cXY4MWNVV01Ob280N0Rn?oc=5"
+       },
+       {
+        "title": "Toledo QB John Alan Richter plans to enter NCAA transfer portal",
+        "source": "On3",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdHZHWDZKRVBQUlZpcG5jb0diZVRjV1hSTDdBNWxCSUVwZ0U3SDVtcjBBb3RqcDBJNUpBY2FYd2t6UDU1WkJBSy1BclpjUGZ6QUdhNVlia1VvRlJsckV0Q3hLRUMzQUxVeGdUdG94a0Y2SG9DOUtoRjlCSUhvdVU2NG9tdzBlN0VYTTlTRnBpTkJwMGRJY09xX0pDbVB5NUp0cWh0eGRod0NaaVI2Mm8w?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   "home": {
+    "name": "Georgia Southern",
+    "rank": "",
+    "record": "9–4",
+    "ats": "ATS 12–1",
+    "sp": {
+     "overall": 37,
+     "offense": 31,
+     "defense": 38
+    },
+    "last": [
+     {
+      "result": "W 41–17",
+      "opponent": "vs Louisiana Tech",
+      "opp_record": "(9–4, SP+ #68)"
+     },
+     {
+      "result": "W 41–3",
+      "opponent": "vs Louisiana Tech",
+      "opp_record": "(9–4, SP+ #68)"
+     },
+     {
+      "result": "W 45–7",
+      "opponent": "at Troy",
+      "opp_record": "(4–8, SP+ #127)"
+     },
+     {
+      "result": "W 34–17",
+      "opponent": "at Georgia State",
+      "opp_record": "(5–7, SP+ #101)"
+     }
+    ],
+    "win_pct": 77,
+    "news": []
+   }
+  },
+  {
+   "id": 401874411,
+   "anchor": "game-401874411",
+   "start": "2026-12-23T01:30:00+00:00",
+   "day": "Tuesday, Dec 22",
+   "time": "7:30 PM CT",
+   "kickoff": "Tue, Dec 22 · 7:30 PM CT",
+   "neutral": true,
+   "venue": "Independence Stadium, Shreveport, LA",
+   "final": null,
+   "spread": "Washington −6",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "65°F · Wind 6 mph · Rain 39%",
+   "flags": [
+    "Washington: ranked #22 (CFP)"
+   ],
+   "away": {
+    "name": "Arizona State",
+    "rank": "",
+    "record": "6–6",
+    "ats": "ATS 7–5",
+    "sp": {
+     "overall": 72,
+     "offense": 82,
+     "defense": 59
+    },
+    "last": [
+     {
+      "result": "L 21–42",
+      "opponent": "at Arizona",
+      "opp_record": "(9–3, SP+ #17)"
+     },
+     {
+      "result": "L 27–30",
+      "opponent": "vs Oklahoma State",
+      "opp_record": "(8–4, SP+ #24)"
+     },
+     {
+      "result": "W 26–13",
+      "opponent": "at UCF",
+      "opp_record": "(6–6, SP+ #71)"
+     },
+     {
+      "result": "W 20–10",
+      "opponent": "vs Colorado",
+      "opp_record": "(5–7, SP+ #82)"
+     }
+    ],
+    "win_pct": 33,
+    "news": []
+   },
+   "home": {
+    "name": "Washington",
+    "rank": "#22",
+    "record": "8–4",
+    "ats": "ATS 6–6",
+    "sp": {
+     "overall": 34,
+     "offense": 48,
+     "defense": 25
+    },
+    "last": [
+     {
+      "result": "W 33–27",
+      "opponent": "at Oregon",
+      "opp_record": "(8–4, SP+ #15)"
+     },
+     {
+      "result": "W 27–24",
+      "opponent": "vs Indiana",
+      "opp_record": "(11–2, SP+ #10)"
+     },
+     {
+      "result": "W 21–14",
+      "opponent": "at Michigan State",
+      "opp_record": "(4–8, SP+ #88)"
+     },
+     {
+      "result": "L 25–28",
+      "opponent": "vs Penn State",
+      "opp_record": "(7–5, SP+ #29)"
+     }
+    ],
+    "win_pct": 67,
+    "news": [
+     {
+      "text": "Sophomore EDGE Devin Hyde will enter the transfer portal.",
+      "sources": [
+       {
+        "title": "Sophomore EDGE Devin Hyde to enter transfer portal",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPN0FFNXpTYXBEUVdqQ0VGcmNDaURxWnZsTTNHOC1mQVJqUFlfOTZpLTNyNjRhQXN3TDVoNXpGZGdhanFsN256SFlTUGpraWNpNlFTeU5CRGNjQTVuMDAxUHRVd2hlNlhBNHdLSk9PRXJwM2tmblVNYTFjdm1FNXhBa1cyZXNBQlhQWFpFS1hpZzM3b0RUTF9DMllEWkg0Zw?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "Running back Trey Cooley's season has ended due to an injury.",
+      "sources": [
+       {
+        "title": "Injury cuts Washington RB Trey Cooley's year on Montlake short",
+        "source": "Huskies Wire",
+        "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOcVg3Y1NtQ2NCdThkZU9IajJ0WUVxajhmZU1vWDcwM3JSbDRGdGNPd2ZWZzVjcjVRMW0wb3diTTlKYWhvVUloMkR2TEJYdUR0NnluOVlaRTlTdjdoYTljQUxRcFVuV25OaWxGTEV1QU5ndVJzMFh6a0Nydzk2d3B0dGxXZlU1MTJteF85eU1SaEtoUVNhRUlvM1VjVU9fU1NocS1FLVdOUHVSeWRrcmhMclJxT1V3ZHg0SDZiYWFrS1JzZEozcHdkRnpWU09aWkw5c3k1UHhwaFh3U0VJMldhYVJIMGxsd2xoY01KZ21HdTRKc2lWdTF3R3N3MS1haEdWbkZCZXlJbTlXNVRf?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 401874412,
+   "anchor": "game-401874412",
+   "start": "2026-12-23T19:00:00+00:00",
+   "day": "Wednesday, Dec 23",
+   "time": "1:00 PM CT",
+   "kickoff": "Wed, Dec 23 · 1:00 PM CT",
+   "neutral": true,
+   "venue": "Caesars Superdome, New Orleans, LA",
+   "final": null,
+   "spread": "Louisiana −3",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "Indoors (dome): weather not a factor",
+   "flags": [],
+   "away": {
+    "name": "Louisiana",
+    "rank": "",
+    "record": "9–3",
+    "ats": "ATS 7–4–1",
+    "sp": {
+     "overall": 47,
+     "offense": 30,
+     "defense": 69
+    },
+    "last": [
+     {
+      "result": "W 40–38",
+      "opponent": "at Georgia State",
+      "opp_record": "(5–7, SP+ #101)"
+     },
+     {
+      "result": "W 38–24",
+      "opponent": "vs Coastal Carolina",
+      "opp_record": "(4–8, SP+ #110)"
+     },
+     {
+      "result": "W 42–21",
+      "opponent": "at UL Monroe",
+      "opp_record": "(2–10, SP+ #133)"
+     },
+     {
+      "result": "W 28–26",
+      "opponent": "vs South Alabama",
+      "opp_record": "(7–6, SP+ #103)"
+     }
+    ],
+    "win_pct": 56,
+    "news": []
+   },
+   "home": {
+    "name": "Jacksonville State",
+    "rank": "",
+    "record": "10–3",
+    "ats": "ATS 7–5–1",
+    "sp": {
+     "overall": 48,
+     "offense": 54,
+     "defense": 49
+    },
+    "last": [
+     {
+      "result": "W 20–17",
+      "opponent": "at Liberty",
+      "opp_record": "(11–2, SP+ #16)"
+     },
+     {
+      "result": "W 28–14",
+      "opponent": "at Delaware",
+      "opp_record": "(6–6, SP+ #100)"
+     },
+     {
+      "result": "W 25–20",
+      "opponent": "vs Missouri State",
+      "opp_record": "(4–8, SP+ #122)"
+     },
+     {
+      "result": "L 24–34",
+      "opponent": "at Western Kentucky",
+      "opp_record": "(4–8, SP+ #120)"
+     }
+    ],
+    "win_pct": 44,
+    "news": [
+     {
+      "text": "Jacksonville State quarterback Caden Creel has been suggested as a potential transfer candidate.",
+      "sources": [
+       {
+        "title": "Oklahoma, Caden Creel Suggested Transfer Decision for Jacksonville State QB",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNekxWUmpqeU51Q3ZUeFNuQjlFcHhQYVRoWFVUdjFhRGZfWmdOanFpT3NjVVRFY2lBVk5GM0FjZGFEVmdXYVhHblR6dlY3ejZXQ0VLYjAzaS1RTDdMa2hlaF9GX2tfaURlN2ZUM2RHTWJPbWl5eURfNFZrcE9BT3l1MDJyaHpGcFZWNTNzWG55cFhJcEV5Y2F6QlpmUUgxeThYandlZTktcHE?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 401874413,
+   "anchor": "game-401874413",
+   "start": "2026-12-23T22:30:00+00:00",
+   "day": "Wednesday, Dec 23",
+   "time": "4:30 PM CT",
+   "kickoff": "Wed, Dec 23 · 4:30 PM CT",
+   "neutral": true,
+   "venue": "Amon G. Carter Stadium, Fort Worth, TX",
+   "final": null,
+   "spread": "Air Force −8.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "48°F · Wind 20 mph · Rain or snow 4%",
+   "flags": [],
+   "away": {
+    "name": "UTSA",
+    "rank": "",
+    "record": "11–2",
+    "ats": "ATS 7–6",
+    "sp": {
+     "overall": 58,
+     "offense": 37,
+     "defense": 82
+    },
+    "last": [
+     {
+      "result": "W 39–38",
+      "opponent": "vs North Texas",
+      "opp_record": "(9–5, SP+ #59)"
+     },
+     {
+      "result": "W 28–22",
+      "opponent": "vs Tulsa",
+      "opp_record": "(8–5, SP+ #50)"
+     },
+     {
+      "result": "W 19–17",
+      "opponent": "at UAB",
+      "opp_record": "(6–6, SP+ #91)"
+     },
+     {
+      "result": "W 35–16",
+      "opponent": "vs North Texas",
+      "opp_record": "(9–5, SP+ #59)"
+     }
+    ],
+    "win_pct": 27,
+    "news": [
+     {
+      "text": "UTSA is facing lingering roster questions as they prepare for their upcoming bowl game.",
+      "sources": [
+       {
+        "title": "UTSA aims to stay focused on bowl finish as roster questions linger",
+        "source": "San Antonio Express-News",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZVJpdXZBY3pSU3cyaW1JVVhnODk2R2ktNW8xY2pXTjY0TERTS1MyclZnWHhMdDVSZW1LQWozdHl5ZUQtSHl2aVpJR1Y2WXR6UWVlY2dUUTdzSXRGTUNwOVNGck4wbEhrdDNKcVR2WnZLOUJZRmpwMUFDUlBWb3E3eG01c3JfRjl2dWtBVzF2aXI3OTROVlRHRnpOMjhGWUk3eGd5OUtvQ21venRCOEtKZw?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   "home": {
+    "name": "Air Force",
+    "rank": "",
+    "record": "9–3",
+    "ats": "ATS 8–4",
+    "sp": {
+     "overall": 56,
+     "offense": 49,
+     "defense": 71
+    },
+    "last": [
+     {
+      "result": "L 19–42",
+      "opponent": "at New Mexico",
+      "opp_record": "(11–2, SP+ #23)"
+     },
+     {
+      "result": "W 52–3",
+      "opponent": "vs UTEP",
+      "opp_record": "(1–11, SP+ #138)"
+     },
+     {
+      "result": "W 24–3",
+      "opponent": "vs San José State",
+      "opp_record": "(5–8, SP+ #118)"
+     },
+     {
+      "result": "W 24–21",
+      "opponent": "at Army",
+      "opp_record": "(7–5, SP+ #77)"
+     }
+    ],
+    "win_pct": 73,
+    "news": [
+     {
+      "text": "Air Force offensive coordinator Mike Thiessen has departed the program.",
+      "sources": [
+       {
+        "title": "Exclusive: Air Force offensive coordinator Mike Thiessen explains exit",
+        "source": "Colorado Springs Gazette",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdkhFRG84bVRueFFEUC1FM2pKQUJNakFrY1JWQXFIZTFGTUlyeHB5OTVlWFk3N212U2NMZkRUY0tORTdiaTRBcFFscTdEZDg0NWFBdEJldXctajNoT2R0ektsaEI1RkxtaGI1akNJUmFiem1kUTVWcVlhU0E1SmlsREVKTFZSajA1c2EwMDEzYXN5S2kxVW94dENVMDkzS0h0R2k0?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 401915245,
+   "anchor": "game-401915245",
+   "start": "2026-12-24T00:30:00+00:00",
+   "day": "Wednesday, Dec 23",
+   "time": "6:30 PM CT",
+   "kickoff": "Wed, Dec 23 · 6:30 PM CT",
+   "neutral": true,
+   "venue": "Snapdragon Stadium, San Diego, CA",
+   "final": null,
+   "spread": "Oregon State −2.5",
+   "line_source": "DraftKings",
+   "tossup": true,
+   "prob_source": "betting odds",
+   "weather": "58°F · Wind 4 mph · Rain or snow 0%",
+   "flags": [],
+   "away": {
+    "name": "Stanford",
+    "rank": "",
+    "record": "7–5",
+    "ats": "ATS 6–6",
+    "sp": {
+     "overall": 97,
+     "offense": 78,
+     "defense": 110
+    },
+    "last": [
+     {
+      "result": "W 35–34",
+      "opponent": "vs SMU",
+      "opp_record": "(7–5, SP+ #42)"
+     },
+     {
+      "result": "W 44–28",
+      "opponent": "at California",
+      "opp_record": "(4–8, SP+ #119)"
+     },
+     {
+      "result": "W 40–22",
+      "opponent": "at Virginia Tech",
+      "opp_record": "(6–6, SP+ #73)"
+     },
+     {
+      "result": "L 24–52",
+      "opponent": "at Louisville",
+      "opp_record": "(8–4, SP+ #20)"
+     }
+    ],
+    "win_pct": 45,
+    "news": []
+   },
+   "home": {
+    "name": "Oregon State",
+    "rank": "",
+    "record": "7–5",
+    "ats": "ATS 9–3",
+    "sp": {
+     "overall": 44,
+     "offense": 21,
+     "defense": 77
+    },
+    "last": [
+     {
+      "result": "W 38–10",
+      "opponent": "at Fresno State",
+      "opp_record": "(7–6, SP+ #69)"
+     },
+     {
+      "result": "W 31–24",
+      "opponent": "vs Utah State",
+      "opp_record": "(5–7, SP+ #97)"
+     },
+     {
+      "result": "L 41–46",
+      "opponent": "at Boise State",
+      "opp_record": "(11–2, SP+ #22)"
+     },
+     {
+      "result": "L 21–42",
+      "opponent": "vs Texas State",
+      "opp_record": "(7–5, SP+ #43)"
+     }
+    ],
+    "win_pct": 55,
+    "news": [
+     {
+      "text": "Two Oregon State players are currently awaiting medical clearance to participate in the Poinsettia Bowl.",
+      "sources": [
+       {
+        "title": "2 Oregon State players await medical clearance to play in Poinsettia Bowl",
+        "source": "OregonLive.com",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQ0VBbDM3WmlBbTBJT1Q4RVQ0S3V2ME9qaXRrRjVsOE83VnB4RzE3ZHNaWlFwcERRLXFpazJqMEFsYjRzcGl4cVRxeHdXeG8zOGJBdmxCSnZIaXZZUUt2UzdaUlZveEFJekJsQVBuczRIU1lSelY0TUV2d3ZDQTFIWjlTYTliZ1oyemNHSzA5N2FERENadHlwazdNWE5aU0loY1RzY2tONDFxUkpJRGpCeVNPSWFFWUdBSkFVRXhn?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "Some key Oregon State football players may not return for the 2027 season.",
+      "sources": [
+       {
+        "title": "Key Oregon State football players may not return for 2027 season. Who?",
+        "source": "OregonLive.com",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbENUSGpyYmhkcndtRWpGb0JERHMzdXBscm5kOXhXSXFMUVpoX2lvTGN4UzJOazZEMDlfcjRrRHR4OEw1MC1iSkhCRTE5YUt2Mk4tQzNfWjdjdEYxMGljZXV3cFRrRF9YNjFRRmdHSzFGRUpFdXd1Q3dqQW5wRGYwenlEek9mbzY2Y2hoYkhpc3NfLVAwRnRQbE8tTHBxV0VJYnc0RFU2bnJ3T2phSDhhUS1FM21rQzJuaFVaWVdjbGVSM05oVXY0Ty13?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 401874414,
+   "anchor": "game-401874414",
+   "start": "2026-12-24T02:00:00+00:00",
+   "day": "Wednesday, Dec 23",
+   "time": "8:00 PM CT",
+   "kickoff": "Wed, Dec 23 · 8:00 PM CT",
+   "neutral": true,
+   "venue": "Ford Center At The Star, Frisco, TX",
+   "final": null,
+   "spread": "Liberty −3",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "Indoors (dome): weather not a factor",
+   "flags": [
+    "New Mexico: ranked #25 (AP)"
+   ],
+   "away": {
+    "name": "Liberty",
+    "rank": "",
+    "record": "11–2",
+    "ats": "ATS 9–4",
+    "sp": {
+     "overall": 16,
+     "offense": 18,
+     "defense": 20
+    },
+    "last": [
+     {
+      "result": "L 17–20",
+      "opponent": "vs Jacksonville State",
+      "opp_record": "(10–3, SP+ #48)"
+     },
+     {
+      "result": "W 52–29",
+      "opponent": "at Missouri State",
+      "opp_record": "(4–8, SP+ #122)"
+     },
+     {
+      "result": "W 45–14",
+      "opponent": "vs Western Kentucky",
+      "opp_record": "(4–8, SP+ #120)"
+     },
+     {
+      "result": "W 28–23",
+      "opponent": "vs Middle Tennessee",
+      "opp_record": "(7–5, SP+ #106)"
+     }
+    ],
+    "win_pct": 58,
+    "news": []
+   },
+   "home": {
+    "name": "New Mexico",
+    "rank": "#25",
+    "record": "11–2",
+    "ats": "ATS 8–5",
+    "sp": {
+     "overall": 23,
+     "offense": 57,
+     "defense": 8
+    },
+    "last": [
+     {
+      "result": "W 30–27",
+      "opponent": "vs North Dakota State",
+      "opp_record": "(10–3, SP+ #32)"
+     },
+     {
+      "result": "W 42–19",
+      "opponent": "vs Air Force",
+      "opp_record": "(9–3, SP+ #56)"
+     },
+     {
+      "result": "W 24–17",
+      "opponent": "at Wyoming",
+      "opp_record": "(7–5, SP+ #87)"
+     },
+     {
+      "result": "L 17–21",
+      "opponent": "vs UNLV",
+      "opp_record": "(8–4, SP+ #70)"
+     }
+    ],
+    "win_pct": 42,
+    "news": [
+     {
+      "text": "Sonny Cumbie has been hired as the new head coach for the New Mexico Lobos football team.",
+      "sources": [
+       {
+        "title": "First impressions of new Lobos football coach Sonny Cumbie, plus prep hoops talk",
+        "source": "Santa Fe New Mexican",
+        "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQOFB4S2YwNE1jN252bUd2NTc2MGtaLS1qVDd2QmZMTFF1SVFnVDc0ck5CdnVibW8zb0Vjc2JrLVl6czlMV3pHSG9mSERUV1pWbVRfMzJPdXgyaWVKR1oySTdXRUpxRDc1TFkydEMtMVFZaWM4MlhzVjZMbDBlWW9OVEo3aWZlYWR6NEtfYUpPWlY1X1ZRTUNOMzZtUzh3bjQxaEV0X2d1MGZlSWJWb1l1Q18xbWZYTE5SVy10V1lGSVB5bDBuME5xUkZ1eFpwMWwxcTA4RGJwdk8zNUFWMTJDUlRicjNxanhlejZRQXExMGhOYUYxVjhwd2xCSFZ1Wmc?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 401874415,
+   "anchor": "game-401874415",
+   "start": "2026-12-24T19:30:00+00:00",
+   "day": "Thursday, Dec 24",
+   "time": "1:30 PM CT",
+   "kickoff": "Thu, Dec 24 · 1:30 PM CT",
+   "neutral": true,
+   "venue": "University Stadium (NM), Albuquerque, NM",
+   "final": null,
+   "spread": "Wyoming −2.5",
+   "line_source": "DraftKings",
+   "tossup": true,
+   "prob_source": "betting odds",
+   "weather": "31°F · Wind 9 mph · Rain or snow 1%",
+   "flags": [],
+   "away": {
+    "name": "Wyoming",
+    "rank": "",
+    "record": "7–5",
+    "ats": "ATS 7–5",
+    "sp": {
+     "overall": 87,
+     "offense": 105,
+     "defense": 56
+    },
+    "last": [
+     {
+      "result": "L 10–17",
+      "opponent": "vs UConn",
+      "opp_record": "(7–5, SP+ #73)"
+     },
+     {
+      "result": "L 17–24",
+      "opponent": "vs New Mexico",
+      "opp_record": "(11–2, SP+ #23)"
+     },
+     {
+      "result": "W 27–15",
+      "opponent": "at UTEP",
+      "opp_record": "(1–11, SP+ #138)"
+     },
+     {
+      "result": "W 41–35",
+      "opponent": "at UNLV",
+      "opp_record": "(8–4, SP+ #70)"
+     }
+    ],
+    "win_pct": 54,
+    "news": [
+     {
+      "text": "The Cowboys are preparing for the New Mexico Bowl with the return of Hughes and the loss of several transfers.",
+      "sources": [
+       {
+        "title": "UW Cowboys prepare for New Mexico Bowl with return of Hughes and loss of transfers",
+        "source": "wyomingnewsnow.tv",
+        "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOd1B4dTExbFdtWlRqX3A4WnYzcmJzdEdWdzJhUlpyQ3RydUtFYjV3bkpKMU9KYi1JclhnRmFMaHNPaDRwRV91VWd0d1hTUkZlRVhsUEkySmZwY3VFQ1NUWEhFV0ZpdkdMTUkyTGtXUF9ULW5OZ00zNm9aY1c5R1NxSVVfdEFGMDhrUXdDNE9OVmJ5WUFQdDBTTEVjZG85c0xJWUJHR3d5RWE1bUhPVXhzMUt6cWxYQXlSLTRfZVJXR1JxN2xQSG45WEU5TXpSZzJ3M3NvU2l5SDFXUzRVSnR5R1F1c2hVNVdVTVVNYkpzZlE2YThKMV9jcDR4LTFEUQ?oc=5"
+       },
+       {
+        "title": "Pokes Insider: Resilient Tyler Hughes ready for one more ride",
+        "source": "University of Wyoming Athletics",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSnNCLUFjQ3ZrODVqUlY5ZGY1c1YwNzJKSUJzUi0wWWtRVHBfUDJxLWl3bHR4dlFPS0pwcXItT0F6QTZ1U3h6czhQaGUzbGI1dFJ6MDZ1YXJqN3ZTcERIV1d0dlE0ZHNiTUF6T08zcDd2Tkd3cjFpak43ZHVKc1NhMjVaZFpOM25jRGpGaEJIbW1wQ1Z3MEg1dmRPeEhJcVFYdWVSNG5R?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   "home": {
+    "name": "Tulane",
+    "rank": "",
+    "record": "6–6",
+    "ats": "ATS 5–7",
+    "sp": {
+     "overall": 105,
+     "offense": 104,
+     "defense": 95
+    },
+    "last": [
+     {
+      "result": "L 24–34",
+      "opponent": "at South Florida",
+      "opp_record": "(7–5, SP+ #67)"
+     },
+     {
+      "result": "W 28–24",
+      "opponent": "vs North Texas",
+      "opp_record": "(9–5, SP+ #59)"
+     },
+     {
+      "result": "W 20–17",
+      "opponent": "at Rice",
+      "opp_record": "(2–10, SP+ #124)"
+     },
+     {
+      "result": "L 10–60",
+      "opponent": "vs Tulsa",
+      "opp_record": "(8–5, SP+ #50)"
+     }
+    ],
+    "win_pct": 46,
+    "news": []
+   }
+  },
+  {
+   "id": 401874416,
+   "anchor": "game-401874416",
+   "start": "2026-12-25T00:00:00+00:00",
+   "day": "Thursday, Dec 24",
+   "time": "6:00 PM CT",
+   "kickoff": "Thu, Dec 24 · 6:00 PM CT",
+   "neutral": true,
+   "venue": "Clarence T.C. Ching Athletics Complex, Honolulu, HI",
+   "final": null,
+   "spread": "UNLV −2.5",
+   "line_source": "DraftKings",
+   "tossup": true,
+   "prob_source": "betting odds",
+   "weather": "76°F · Wind 12 mph · Rain or snow 6%",
+   "flags": [],
+   "away": {
+    "name": "San Diego State",
+    "rank": "",
+    "record": "6–7",
+    "ats": "ATS 6–7",
+    "sp": {
+     "overall": 92,
+     "offense": 100,
+     "defense": 92
+    },
+    "last": [
+     {
+      "result": "L 17–28",
+      "opponent": "at Boise State",
+      "opp_record": "(11–2, SP+ #22)"
+     },
+     {
+      "result": "L 14–20",
+      "opponent": "at Washington State",
+      "opp_record": "(3–9, SP+ #117)"
+     },
+     {
+      "result": "W 22–20",
+      "opponent": "at Boise State",
+      "opp_record": "(11–2, SP+ #22)"
+     },
+     {
+      "result": "W 30–13",
+      "opponent": "vs Utah State",
+      "opp_record": "(5–7, SP+ #97)"
+     }
+    ],
+    "win_pct": 46,
+    "news": [
+     {
+      "text": "Jaylon Hawkins has announced plans to enter the transfer portal.",
+      "sources": [
+       {
+        "title": "San Diego State's Jaylon Hawkins adds to historic All-America haul ahead of transfer portal move",
+        "source": "Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSFFfaHA5bnJYaXhuRlI4Mkt1U3AtOEJfNXpka0VyMWgtRmpNUXdqMjNyLU5ESTlYLXZReEdScEp3emU5Q29Qc0ZqbnZxYk9nWE03UFBWQm1mWWRDZlIwSEhRMG4tOXZEakdSZDBxZUdCeG5OVTRlWUhTVjByWjRMSDAwTThlcW5GSzBmdzBGYzFiMUZqbzhuZlVWRTZmVkVwcGlpOUczemdQWjlYajZFUHROQWYzLWlOSlBlQWg3YjQtNEIyWXp4dHRaZGQ5bFh6TWtXNWEzRFZlTUE?oc=5"
+       },
+       {
+        "title": "San Diego State's Jaylon Hawkins earns rare honor after announcing transfer portal plans",
+        "source": "Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOanVOdlVaald6RHJEVVRpRkpfT3A1eXIzbFpIN3dLY2Q4TzFkMXBJUE9GYVJ6M1JaWUh6SmFFTm9uRjJJRnVBdE1aaUljaENUSEN3WTFaV1ZINy1JN3dMLXNNbEhxYlVkU0ZOSmY2X3p2NDJtbmNnczQ1Y21LZXNkajZaTXBfd2p4Z3Y1OUJnWWFUNERPaXRoLXgwdldpWHAwNEVlME9aM2hmV21wQTlMZ2hLOXI3emtYNWFNTDZKNVU1QzgzYmsxeGNEenBSMkxneHRMaQ?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   "home": {
+    "name": "UNLV",
+    "rank": "",
+    "record": "8–4",
+    "ats": "ATS 6–6",
+    "sp": {
+     "overall": 70,
+     "offense": 76,
+     "defense": 74
+    },
+    "last": [
+     {
+      "result": "W 34–14",
+      "opponent": "vs Nevada",
+      "opp_record": "(5–7, SP+ #86)"
+     },
+     {
+      "result": "W 24–22",
+      "opponent": "at San José State",
+      "opp_record": "(5–8, SP+ #118)"
+     },
+     {
+      "result": "W 21–17",
+      "opponent": "at New Mexico",
+      "opp_record": "(11–2, SP+ #23)"
+     },
+     {
+      "result": "L 35–41",
+      "opponent": "vs Wyoming",
+      "opp_record": "(7–5, SP+ #87)"
+     }
+    ],
+    "win_pct": 54,
+    "news": [
+     {
+      "text": "Two UNLV football players have entered the transfer portal.",
+      "sources": [
+       {
+        "title": "UNLV football re-signs key lineman; 2 others to portal",
+        "source": "Las Vegas Review-Journal",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSmRKS0ZvX3NuUUVNNVU4RENmcXJQSjRlemhuOElrNGhxQXExLUE2OER4aHRIQng3WlpCZklKR2VrTjNCM1dxRURKeHUtR29TalNmbFBtUHBwbG0wOG9wUmp5ODYzT2UtZEVENXE3X2o1MTNZLXZqa3huWG9ibVVsSWRKR1Q1VVJQaEo5YTRoQ3V3dHFPRHc3QnBPMS1RNGJnZWxwWk92YWJfcHFBQ3dfSEdicG1lQ3dpQ1E?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 401874417,
+   "anchor": "game-401874417",
+   "start": "2026-12-26T17:00:00+00:00",
+   "day": "Saturday, Dec 26",
+   "time": "11:00 AM CT",
+   "kickoff": "Sat, Dec 26 · 11:00 AM CT",
+   "neutral": true,
+   "venue": "Yankee Stadium, New York, NY",
+   "final": null,
+   "spread": "Northwestern −1.5",
+   "line_source": "DraftKings",
+   "tossup": true,
+   "prob_source": "betting odds",
+   "weather": "38°F · Wind 14 mph · Rain or snow 5%",
+   "flags": [],
+   "away": {
+    "name": "Virginia",
+    "rank": "",
+    "record": "7–5",
+    "ats": "ATS 6–5–1",
+    "sp": {
+     "overall": 38,
+     "offense": 55,
+     "defense": 33
+    },
+    "last": [
+     {
+      "result": "W 37–13",
+      "opponent": "at Virginia Tech",
+      "opp_record": "(6–6, SP+ #73)"
+     },
+     {
+      "result": "W 41–24",
+      "opponent": "vs North Carolina",
+      "opp_record": "(6–6, SP+ #54)"
+     },
+     {
+      "result": "W 36–7",
+      "opponent": "vs California",
+      "opp_record": "(4–8, SP+ #119)"
+     },
+     {
+      "result": "L 7–51",
+      "opponent": "at Wake Forest",
+      "opp_record": "(12–1, SP+ #2)"
+     }
+    ],
+    "win_pct": 48,
+    "news": [
+     {
+      "text": "Defensive lineman Cazeem Moore is ineligible to play following a Kentucky court ruling.",
+      "sources": [
+       {
+        "title": "Virginia football DL Cazeem Moore ineligible again after Kentucky court ruling",
+        "source": "The Daily Progress",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQX2N0NFZCSV9ySWRkRnV1eWRSNXcySjFLcmdnYmNjMTVCcFBkb3ZLZTdmd1FPN2Y0YmFhQ2NMdWZDRlpEMTF0Um1udnJ5bGRxeklHZk9GMDhVMUwxWVU5TUtTMC1XUll0VTZxS1k1S1BYRFBmQ2pxaXU2QUk4YVY3ZkxqMjRkMXVMbjZLS2l5V1VNYlM2Y3lGWnEyc0ZPdHRhM1NDNjhlQWdCR3ZqS2dOTy1nSmp6M1BEcUE?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "Players are currently making decisions regarding whether to enter the NFL Draft or return to the team.",
+      "sources": [
+       {
+        "title": "Virginia Football NFL Draft Decision Tracker: Who's Staying, Who's Leaving?",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQanJLQkR0NzBIV0ZiNEhPVktJYk9odVNqNEVEaDlBY2ZQMDlqem1DMDFWcUpmS1V2UXp4dUd0cWZCRDlBTjhtZHVDTF9MRHludXZRbEJxdVRZd09nT1dVeUwxQ1Qzd0R0WHVnRzd5NlAwaEVENFE4Y2NyVzNXYlhQUjlLdjB2U3M3ZllpemdpV1RnbUctdnpiYUlPVHFFdWFNbWJUbg?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   "home": {
+    "name": "Northwestern",
+    "rank": "",
+    "record": "7–5",
+    "ats": "ATS 7–5",
+    "sp": {
+     "overall": 31,
+     "offense": 34,
+     "defense": 33
+    },
+    "last": [
+     {
+      "result": "W 31–17",
+      "opponent": "vs Illinois",
+      "opp_record": "(6–6, SP+ #52)"
+     },
+     {
+      "result": "L 17–20",
+      "opponent": "at Minnesota",
+      "opp_record": "(6–6, SP+ #84)"
+     },
+     {
+      "result": "L 19–28",
+      "opponent": "at Ohio State",
+      "opp_record": "(8–4, SP+ #4)"
+     },
+     {
+      "result": "L 10–24",
+      "opponent": "vs Iowa",
+      "opp_record": "(10–2, SP+ #13)"
+     }
+    ],
+    "win_pct": 52,
+    "news": [
+     {
+      "text": "Northwestern assistant Ryan Olson has departed the coaching staff to take a job at Iowa State.",
+      "sources": [
+       {
+        "title": "Northwestern's Ryan Olson Departs For Iowa State Job",
+        "source": "roundtable.io",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRmFWTzlWYzVSeTYzN1R5d1BMV0czS1JQMk5Rbk9pajRZc0hveVlRS0VHVTJhWVVtNkdVamdBT05CUXlkOXJydVZweWQ1ekJubjU4TzJFVFV5SHFrektmbUZxSzRDM1dQeWpjSFU4NmFFU05iUWpwa0w2NVVfb0UxV1ZCcG8tRTZwNmNFbE1BY1NCTURoN2tPbTJNX2FfaEVXb2ZXWkpqaHV3MGM?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 401874418,
+   "anchor": "game-401874418",
+   "start": "2026-12-26T19:00:00+00:00",
+   "day": "Saturday, Dec 26",
+   "time": "1:00 PM CT",
+   "kickoff": "Sat, Dec 26 · 1:00 PM CT",
+   "neutral": true,
+   "venue": "Fenway Park, Boston, MA",
+   "final": null,
+   "spread": "James Madison −3.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "39°F · Wind 10 mph · Rain or snow 3%",
+   "flags": [],
+   "away": {
+    "name": "James Madison",
+    "rank": "",
+    "record": "9–3",
+    "ats": "ATS 8–4",
+    "sp": {
+     "overall": 24,
+     "offense": 23,
+     "defense": 37
+    },
+    "last": [
+     {
+      "result": "W 66–10",
+      "opponent": "vs Coastal Carolina",
+      "opp_record": "(4–8, SP+ #110)"
+     },
+     {
+      "result": "L 22–46",
+      "opponent": "at UConn",
+      "opp_record": "(7–5, SP+ #73)"
+     },
+     {
+      "result": "W 54–23",
+      "opponent": "at Southern Miss",
+      "opp_record": "(4–8, SP+ #123)"
+     },
+     {
+      "result": "L 21–24",
+      "opponent": "vs Troy",
+      "opp_record": "(4–8, SP+ #127)"
+     }
+    ],
+    "win_pct": 62,
+    "news": [
+     {
+      "text": "Quarterback Camden Coleman is facing a transfer decision following the upcoming bowl game against Pittsburgh.",
+      "sources": [
+       {
+        "title": "James Madison QB Camden Coleman Faces Transfer Decision After Fenway Bowl vs. Pitt",
+        "source": "Heavy.com",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcXV4LTNUblRnOTNmTTAxMnpQOTBUamFXc2paOUtCZVNGYkZqMmVld1lVa1FOZ1QzQjFKYzlfNWMzREVoUFRxOHk3ZWpMbmFkUVh2emtnalk1enpYTXFrN2RRTC1QME1GQll2OWVXN2ZBWllVaTJfRTE2UXoyNlJaLUVVSzhoRlBPa3o4M0dJVlZwMW1iR25Yd2tGTmJlNEwtclhsOVljV1NaQ29XYWc?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   "home": {
+    "name": "Pittsburgh",
+    "rank": "",
+    "record": "6–6",
+    "ats": "ATS 5–7",
+    "sp": {
+     "overall": 53,
+     "offense": 83,
+     "defense": 44
+    },
+    "last": [
+     {
+      "result": "L 17–41",
+      "opponent": "at California",
+      "opp_record": "(4–8, SP+ #119)"
+     },
+     {
+      "result": "L 10–42",
+      "opponent": "at Louisville",
+      "opp_record": "(8–4, SP+ #20)"
+     },
+     {
+      "result": "L 10–16",
+      "opponent": "vs Florida State",
+      "opp_record": "(5–7, SP+ #66)"
+     },
+     {
+      "result": "W 34–11",
+      "opponent": "vs Georgia Tech",
+      "opp_record": "(3–9, SP+ #112)"
+     }
+    ],
+    "win_pct": 38,
+    "news": [
+     {
+      "text": "A star safety for the Pittsburgh Panthers has announced his departure to the transfer portal.",
+      "sources": [
+       {
+        "title": "Pitt's Star Safety Announces Departure to Transfer Portal",
+        "source": "Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaHNSYlV6MHBuc0h4SG5tQi1kd29WUXIzZUVzcURXUmczM2lMai1PYUJUcnFWWC1UTlNvUHphZVdNZWk1Z3NZVG1nYUZUT1JhRmlwdFBHN2hGcEQwWms5R1FtVDBhRDM4M2ZnZzlFc0tzZ3ZrcmN3LVhaWm5JaW1mVFAzOVNSa1d2bmdYNE1DWkhreEpmcGRlTHBxUkxVU0ZEM0d2OWdISTVNSkowQWFPRERjbXU?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 401874419,
+   "anchor": "game-401874419",
+   "start": "2026-12-26T20:30:00+00:00",
+   "day": "Saturday, Dec 26",
+   "time": "2:30 PM CT",
+   "kickoff": "Sat, Dec 26 · 2:30 PM CT",
+   "neutral": true,
+   "venue": "Bank of America Stadium, Charlotte, NC",
+   "final": null,
+   "spread": "North Carolina −6.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "48°F · Wind 3 mph · Rain or snow 3%",
+   "flags": [],
+   "away": {
+    "name": "Illinois",
+    "rank": "",
+    "record": "6–6",
+    "ats": "ATS 5–6–1",
+    "sp": {
+     "overall": 52,
+     "offense": 66,
+     "defense": 54
+    },
+    "last": [
+     {
+      "result": "L 17–31",
+      "opponent": "at Northwestern",
+      "opp_record": "(7–5, SP+ #31)"
+     },
+     {
+      "result": "L 17–34",
+      "opponent": "vs Iowa",
+      "opp_record": "(10–2, SP+ #13)"
+     },
+     {
+      "result": "L 14–22",
+      "opponent": "at UCLA",
+      "opp_record": "(10–3, SP+ #21)"
+     },
+     {
+      "result": "W 24–13",
+      "opponent": "vs Nebraska",
+      "opp_record": "(7–5, SP+ #28)"
+     }
+    ],
+    "win_pct": 31,
+    "news": []
+   },
+   "home": {
+    "name": "North Carolina",
+    "rank": "",
+    "record": "6–6",
+    "ats": "ATS 8–4",
+    "sp": {
+     "overall": 54,
+     "offense": 51,
+     "defense": 48
+    },
+    "last": [
+     {
+      "result": "W 35–6",
+      "opponent": "vs NC State",
+      "opp_record": "(5–7, SP+ #80)"
+     },
+     {
+      "result": "L 24–41",
+      "opponent": "at Virginia",
+      "opp_record": "(7–5, SP+ #38)"
+     },
+     {
+      "result": "L 14–16",
+      "opponent": "vs Louisville",
+      "opp_record": "(8–4, SP+ #20)"
+     },
+     {
+      "result": "W 38–21",
+      "opponent": "at UConn",
+      "opp_record": "(7–5, SP+ #73)"
+     }
+    ],
+    "win_pct": 69,
+    "news": [
+     {
+      "text": "Jaylen McGill has departed the North Carolina football program.",
+      "sources": [
+       {
+        "title": "What Losing Jaylen McGill Means For UNC Football",
+        "source": "Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZ3NoUGdFRVJXQkFtaHhVSHl0SkxIWTNqMlI5OU9ZNlNaclZqWmtNMFN5SW5zS2R3UnpMYlZ0Wl8ySW5SRHBOUWxfU0s3dVhtWHB3eVNraDktR1F4TGpwYVljZjIwY0FZN1BKa0RuZWwzVmNmbVI1Zldxbm45TkRHS0poMjZDbG8y?oc=5"
+       },
+       {
+        "title": "UNC football's future offensive plans take a hit with Jaylen McGill's departure",
+        "source": "Keeping It Heel",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcUIybzdJX2Q1RU0yU29XNm1uWlpNMWZMVnAyUlBadVhfYTI4anZWZzMxTXhFcUtwNkJvQjVMU1J1ZlA1SEZWLVhyWDNtMnBSWHJscVUwcVlXX2NiQVpNMkdtbjRPRGc0MzVKQW43UUVwc0ExaUk5VFhxQ2tQNUtCN00xRjg4Y2NDYzZyT3pocVAxNnVua0RSeERxWW9kcG1UV3BMSGhxcmE?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "The team is currently navigating player movement via the transfer portal.",
+      "sources": [
+       {
+        "title": "Who’s staying, who’s going from UNC football? Tar Heels transfer portal tracker",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdjVfSHdLTXpUQVRiTlZJcmtjcUIwOGtpLVZiX0hwM2Zub2ZXUkl6UGY3clo1VU1iVkFnVTI0YzdpRTFfNXdFTmpZbXNGSjVIX2ROVG8yRVcwOEcwWTdfdVk2VkFTdkdRSHpkNF9tVWl1dFJQX1ZPWF9HOFQxTUVsSDRBc05KVkFHY1k5Y0Q1bWktT0FCWk16MmxRVGc?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 401874420,
+   "anchor": "game-401874420",
+   "start": "2026-12-26T22:30:00+00:00",
+   "day": "Saturday, Dec 26",
+   "time": "4:30 PM CT",
+   "kickoff": "Sat, Dec 26 · 4:30 PM CT",
+   "neutral": true,
+   "venue": "Hancock Whitney Stadium, Mobile, AL",
+   "final": null,
+   "spread": "Marshall −3.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "52°F · Wind 4 mph · Rain or snow 3%",
+   "flags": [],
+   "away": {
+    "name": "Marshall",
+    "rank": "",
+    "record": "7–5",
+    "ats": "ATS 4–8",
+    "sp": {
+     "overall": 107,
+     "offense": 92,
+     "defense": 112
+    },
+    "last": [
+     {
+      "result": "W 27–17",
+      "opponent": "at UL Monroe",
+      "opp_record": "(2–10, SP+ #133)"
+     },
+     {
+      "result": "W 28–27",
+      "opponent": "vs Georgia State",
+      "opp_record": "(5–7, SP+ #101)"
+     },
+     {
+      "result": "L 16–20",
+      "opponent": "vs App State",
+      "opp_record": "(7–5, SP+ #90)"
+     },
+     {
+      "result": "L 13–49",
+      "opponent": "at Georgia Southern",
+      "opp_record": "(9–4, SP+ #37)"
+     }
+    ],
+    "win_pct": 60,
+    "news": [
+     {
+      "text": "Marshall expects its core players to participate in the 68 Ventures Bowl.",
+      "sources": [
+       {
+        "title": "Marshall football: Herd expects core to participate in 68 Ventures Bowl",
+        "source": "herald-dispatch.com",
+        "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNQWVoeXd4WEVKWmlLeEk0ZUl2Qi02dXZwNkVDd08tTjZuZmoySWRLYkZzU3NFOXE2bUdpdFFXWVJ5d1ROa3YwMTIxM3lPQ24yYU0yVi1RYlM4MTZjRV9LVnEzWTBHV3I0eGEtQzFvTVFGdDZDMUNrcnlSVW95ekphNGdSYXB4NUVZam5ISTEzVm9QMmxkRjlHcVppbzM1amladWZYaVdwdmpnWVo1U0hNNHpEVWpTLVBBLUdTYThOMUNrMFlrVFVLdnVvYWU2ZXRIbUZ0cTFOdEs2T2RSQ2xMX1JPWXBZZ3IzVWx0Ym1ybkRZcUJ3d0wyR1NsMWUtNzNTWm5ZbDNR?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   "home": {
+    "name": "Central Michigan",
+    "rank": "",
+    "record": "6–6",
+    "ats": "ATS 7–5",
+    "sp": {
+     "overall": 116,
+     "offense": 123,
+     "defense": 85
+    },
+    "last": [
+     {
+      "result": "W 17–10",
+      "opponent": "at Ball State",
+      "opp_record": "(3–9, SP+ #130)"
+     },
+     {
+      "result": "L 21–40",
+      "opponent": "at Buffalo",
+      "opp_record": "(9–5, SP+ #93)"
+     },
+     {
+      "result": "W 28–7",
+      "opponent": "vs Sacramento State",
+      "opp_record": "(2–10, SP+ #136)"
+     },
+     {
+      "result": "W 35–7",
+      "opponent": "vs Eastern Michigan (neutral)",
+      "opp_record": "(5–7, SP+ #126)"
+     }
+    ],
+    "win_pct": 40,
+    "news": []
+   }
+  },
+  {
+   "id": 401874422,
+   "anchor": "game-401874422",
+   "start": "2026-12-27T00:30:00+00:00",
+   "day": "Saturday, Dec 26",
+   "time": "6:30 PM CT",
+   "kickoff": "Sat, Dec 26 · 6:30 PM CT",
+   "neutral": true,
+   "venue": "Mountain America Stadium, Tempe, AZ",
+   "final": null,
+   "spread": "UCF −3.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "67°F · Wind 3 mph · Rain or snow 0%",
+   "flags": [],
+   "away": {
+    "name": "Minnesota",
+    "rank": "",
+    "record": "6–6",
+    "ats": "ATS 7–5",
+    "sp": {
+     "overall": 84,
+     "offense": 113,
+     "defense": 46
+    },
+    "last": [
+     {
+      "result": "L 5–28",
+      "opponent": "at Wisconsin",
+      "opp_record": "(8–4, SP+ #26)"
+     },
+     {
+      "result": "W 20–17",
+      "opponent": "vs Northwestern",
+      "opp_record": "(7–5, SP+ #31)"
+     },
+     {
+      "result": "L 14–42",
+      "opponent": "at Penn State",
+      "opp_record": "(7–5, SP+ #29)"
+     },
+     {
+      "result": "L 20–34",
+      "opponent": "vs UCLA",
+      "opp_record": "(10–3, SP+ #21)"
+     }
+    ],
+    "win_pct": 41,
+    "news": [
+     {
+      "text": "Minnesota is tracking player arrivals and departures through the transfer portal.",
+      "sources": [
+       {
+        "title": "Gophers football transfer portal tracker: Arrivals, departures and latest rumors",
+        "source": "Bring Me The News",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNEhka2VHZ3pHZHN6Z3otZy1EaG1TdkpPM3F6cmtqeFlacFpvaWxiNVdpX193RW50dWJYNUNFNXJnSkpDeWR3dnpmaWhoRUdISkM1YndXbTRwQzVvX011THZWOXBMUFFiU2Fnd0NZTWxRX3FKbzRLTmNfTEY3RlQzdmpSTC1hRTV3ZXJRVzVnVS1PczRKb3VWaGw3SElodW96Wnd0RHdtcmYzSmhBSFktVVN3cGI4RXBwWWlLQWQwMA?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "The Gophers' special teams coordinator is being hired by Lane Kiffin.",
+      "sources": [
+       {
+        "title": "Lane Kiffin Hiring Minnesota Special Teams Coordinator – 2 Down, 1 To Go",
+        "source": "TigerRag.com |",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQY3VVTVQxWm1UYUZjZWhlWUVZQUthaWNlQUNBLXZMLVZUMWhucm5aVDBuUVIyZUpyRzBoZ25ZUS1jazRrTzY0SUJUXzlrLWJEbHA5cmNjOV9wV2tnZGliVnhoZ1liZWxfaXlYbC01M1RfcER4clNFa0YtZjJtQ2ZGMnlUN3NhOXk4TlJpNkZLYTdxcGNCbDF4dVRoSQ?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   "home": {
+    "name": "UCF",
+    "rank": "",
+    "record": "6–6",
+    "ats": "ATS 7–5",
+    "sp": {
+     "overall": 71,
+     "offense": 65,
+     "defense": 80
+    },
+    "last": [
+     {
+      "result": "L 28–47",
+      "opponent": "at Colorado",
+      "opp_record": "(5–7, SP+ #82)"
+     },
+     {
+      "result": "W 48–17",
+      "opponent": "vs Iowa State",
+      "opp_record": "(6–6, SP+ #75)"
+     },
+     {
+      "result": "L 13–26",
+      "opponent": "vs Arizona State",
+      "opp_record": "(6–6, SP+ #72)"
+     },
+     {
+      "result": "W 33–32",
+      "opponent": "at Kansas",
+      "opp_record": "(4–8, SP+ #57)"
+     }
+    ],
+    "win_pct": 59,
+    "news": [
+     {
+      "text": "Felony charges against a starting UCF defensive end have been dropped.",
+      "sources": [
+       {
+        "title": "Felony charges against UCF starting defensive end dropped",
+        "source": "Orlando Sentinel",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTzJVb1hoNzU4RnJKYkVDZXZORUp5a0ZLcExLUjVfcEFnUDU0RjlNQWk3S3NfNkxIaU1kbDVhcEpibFVaaTVfVVRqeWk3cXJfdWt4YVRDbFktdTNnZDIxcTJmTlJBODExMUhfb1FTSXNvdzI5VjhITjNKLWNYdldkOEFnbjllX0UyTmIzaU9Jc2d2bkxMSmFkOTlQb0lmd0U?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "UCF has made a decision regarding their starting quarterback ahead of the upcoming bowl game.",
+      "sources": [
+       {
+        "title": "UCF Makes QB Decision Before Bowl Game",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdDlGT2JHSEhZRlJWX1VSRDVHTXZLVVRqV2EtbVZPY1dCcXphOGQ0RThmQ0hfV2JVLS1DNG1hdTRtSGlldnZlbXVIb2RicWRBZU1YcVo2Mi1Wc1ZQd19wODVrX2tXdTkxMjJRV2djc0FkckdKd1czMFpWckZuR2s0X0N2bGluMEhEclQzMUVlZ3J0eExEYnhv?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 401874423,
+   "anchor": "game-401874423",
+   "start": "2026-12-28T19:00:00+00:00",
+   "day": "Monday, Dec 28",
+   "time": "1:00 PM CT",
+   "kickoff": "Mon, Dec 28 · 1:00 PM CT",
+   "neutral": true,
+   "venue": "Navy-Marine Corps Memorial Stadium, Annapolis, MD",
+   "final": null,
+   "spread": "Virginia Tech −3.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "47°F · Wind 2 mph · Rain or snow 7%",
+   "flags": [],
+   "away": {
     "name": "Army",
     "rank": "",
-    "record": "6–5",
-    "ats": "ATS 4–6–1",
+    "record": "7–5",
+    "ats": "ATS 5–6–1",
     "sp": {
      "overall": 77,
      "offense": 55,
      "defense": 104
     },
     "last": [
+     {
+      "result": "W 27–24",
+      "opponent": "vs Navy (neutral)",
+      "opp_record": "(5–7, SP+ #80)"
+     },
      {
       "result": "W 35–17",
       "opponent": "at Rice",
@@ -88,15 +2827,1860 @@
       "result": "L 21–24",
       "opponent": "vs Air Force",
       "opp_record": "(9–3, SP+ #56)"
-     },
-     {
-      "result": "L 22–49",
-      "opponent": "at Memphis",
-      "opp_record": "(8–4, SP+ #38)"
      }
     ],
-    "win_pct": 43,
+    "win_pct": 40,
     "news": []
+   },
+   "home": {
+    "name": "Virginia Tech",
+    "rank": "",
+    "record": "6–6",
+    "ats": "ATS 6–6",
+    "sp": {
+     "overall": 73,
+     "offense": 73,
+     "defense": 77
+    },
+    "last": [
+     {
+      "result": "L 13–37",
+      "opponent": "vs Virginia",
+      "opp_record": "(7–5, SP+ #38)"
+     },
+     {
+      "result": "L 20–28",
+      "opponent": "at Miami",
+      "opp_record": "(11–2, SP+ #5)"
+     },
+     {
+      "result": "L 22–40",
+      "opponent": "vs Stanford",
+      "opp_record": "(7–5, SP+ #97)"
+     },
+     {
+      "result": "L 28–51",
+      "opponent": "at SMU",
+      "opp_record": "(7–5, SP+ #42)"
+     }
+    ],
+    "win_pct": 60,
+    "news": [
+     {
+      "text": "Virginia Tech is preparing for the Military Bowl while addressing questions regarding their defense.",
+      "sources": [
+       {
+        "title": "Biggest Questions Facing Virginia Tech's Defense Before the Military Bowl",
+        "source": "Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOS0Y0SzVHZWZpcy10TzFnTXZPVzBpT1RuRlBMQ0QtV2NKcWN4VzJuRGNxMWNkbzNRNHF5bTdEUzFFTmplR2lTZFhQY3V0XzlUM3FJT3RMZ3RzbThFZ1U5M0htT2lhM3VUU25DTWJSaTN1YkgxVzk0cnl5NVlXMFg2RGlWWUZ0aFVNYTVSYW5acG9jMHBYbGZnVmE3MDlVTUVnMk5PemNlZ1lGOE9qR1pJZTNoU3ZzUzhFQ0tUbGl2ekxIQUVMWjQ1VlY0TkljTm5K?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "The team is evaluating transfer portal needs and potential player departures.",
+      "sources": [
+       {
+        "title": "Virginia Tech Transfer Portal Preview: Top Needs, Who Plans to Depart?",
+        "source": "Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNnZsYUF5T255Q0hOYzdxODNLbEdVdTJtcDZHU0pnUVNxaTEwRGJMN3U1Um9ZQTJoc2Z0WG9QWGxQeVUtUGJtWC1YNjNHWmd0MFg4X0F0dmJ2ejRhaFptVERuRTk2UHNwRFlENDh6ek53Q0NLRzJ1cURrSnFkWGhfVkstQlF1UktKZVg3N2Q4MEs4T0ZaYWt1UjZwUWlpaWhhdGVHUE96Q0NDVVoxMzdqS283clhzSWF5d2ZjZzNKbGtpNl9YV1EtNg?oc=5"
+       },
+       {
+        "title": "Ranking Virginia Tech's Most Important Positions to Address in the Transfer Portal in January",
+        "source": "Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxONG1FRjNDZXM4RG1QeXZJSXVHUlJLVGNtbFYzWVBUZFVPaTBObjZIZjlhZWZfNV81V1VYc1ZXYnlsenBaellJck5SR1BkSjRHeVBNTUdpZFhpdDJmQmlRWkRfakpLNVBiX09nVUJBUmMwd0o5SE1ENElwTDRheWFZalo3RUhzanBld0ctYVhxeGxCejhvRTloU0ZMYWNUUU9WQ0RSemtlWWFLbW5ORUZ1bFNhSWxKeWU3cHVTU0JsUG1XNzB0YzJyMGVIdWw5ZThlZTJwSE5CQjE1S2tDcWVkUEpnazJFeDAxNUZV?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 401915453,
+   "anchor": "game-401915453",
+   "start": "2026-12-28T22:00:00+00:00",
+   "day": "Monday, Dec 28",
+   "time": "4:00 PM CT",
+   "kickoff": "Mon, Dec 28 · 4:00 PM CT",
+   "neutral": true,
+   "venue": "Snapdragon Stadium, San Diego, CA",
+   "final": null,
+   "spread": "Arizona −4.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "66°F · Wind 8 mph · Rain or snow 7%",
+   "flags": [
+    "Arizona: ranked #16 (CFP)"
+   ],
+   "away": {
+    "name": "Duke",
+    "rank": "",
+    "record": "7–5",
+    "ats": "ATS 8–4",
+    "sp": {
+     "overall": 46,
+     "offense": 59,
+     "defense": 38
+    },
+    "last": [
+     {
+      "result": "L 7–31",
+      "opponent": "at Wake Forest",
+      "opp_record": "(12–1, SP+ #2)"
+     },
+     {
+      "result": "L 10–20",
+      "opponent": "vs Clemson",
+      "opp_record": "(8–4, SP+ #61)"
+     },
+     {
+      "result": "L 25–36",
+      "opponent": "at Miami",
+      "opp_record": "(11–2, SP+ #5)"
+     },
+     {
+      "result": "W 41–3",
+      "opponent": "at NC State",
+      "opp_record": "(5–7, SP+ #80)"
+     }
+    ],
+    "win_pct": 36,
+    "news": [
+     {
+      "text": "Multiple Duke football players are being identified as potential candidates to enter the transfer portal.",
+      "sources": [
+       {
+        "title": "3 Duke Players Who Could Make Shocking Transfer Exit",
+        "source": "Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVVdVMmZyTE13RU51RUgzRXNvZWVJejcwMXp4aDRBaU1lN0ktOFZZb09zLW44MmdFMmpUREd4TkNXbFFqVlJFMkZCYnpnVkxxamoxUGx4aTRWTXNROXZfakJ6RDJQTU1KOXpWWnMyWjFCbnVwcEpOcHlkN193aEJvVnRudXBXNUI1MW5pdFpJemlxaXVhRVE?oc=5"
+       },
+       {
+        "title": "3 Duke Football Players Most Likely to Enter the Transfer Portal",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNc3owOWZySUl4X0NFd0dpLTI2VnZIdWFqZUZZckEyOElyTXVMMTlnR2NJdW80ZVdnMFhzOV9wRU5ySDZWQUJMV3JneVFvSUtlX1NIR2JlN19LUWtBZkFrR1ZMbmlXSjlRUmtZU1hsLTJtZjAwWXcyWEZabTlTRnFJQU9SekxHUEEwa21aZXZVV0NYQ2RmZ05MYkhB?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "Running back Nate Sheppard is being targeted by the Florida Gators as a potential transfer.",
+      "sources": [
+       {
+        "title": "Gators Making Strong Push for Duke Transfer RB Nate Sheppard",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN1BRQnJqbGdaOXk0SmVmRW14YjU0R2M1Vm1OYXBwYnNOUjVBS0EtQkZBTUF4UzFWSXIwUHFia0VocWdseVBOTHMtR3dkRnM5bm1JVzNpeUh6TmtSREhVb2pnVGt6dHVFS0NQMk1UQk9HV0xzRk9zNGRBaXQ3WW9pcTcxcmd1UW5xWHRWVUExbkNraTRrZWZvYkRUTks?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   "home": {
+    "name": "Arizona",
+    "rank": "#16",
+    "record": "9–3",
+    "ats": "ATS 5–7",
+    "sp": {
+     "overall": 17,
+     "offense": 11,
+     "defense": 41
+    },
+    "last": [
+     {
+      "result": "W 42–21",
+      "opponent": "vs Arizona State",
+      "opp_record": "(6–6, SP+ #72)"
+     },
+     {
+      "result": "W 35–28",
+      "opponent": "at Kansas State",
+      "opp_record": "(4–8, SP+ #62)"
+     },
+     {
+      "result": "L 39–40",
+      "opponent": "vs Utah",
+      "opp_record": "(13–0, SP+ #6)"
+     },
+     {
+      "result": "W 29–28",
+      "opponent": "vs TCU",
+      "opp_record": "(5–7, SP+ #64)"
+     }
+    ],
+    "win_pct": 64,
+    "news": [
+     {
+      "text": "Arizona is actively monitoring the transfer portal for both incoming and outgoing players.",
+      "sources": [
+       {
+        "title": "Arizona football transfer portal tracker: updated look at outgoing, incoming Wildcats",
+        "source": "Arizona Daily Star",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeHFvTlFOVTZ3Z0Nldm5zX3gyZmJHUUZ0Z1dJVE5jOEVOa3FDNFlRS3NiYllOLVR4SEc1MVFvQW5ibGJPZ3VKLVRBd1NmU3lycFBXUW5TcmtrLWk1RHdqNGtNOElLYXRDUVppWWVoWFh5WDJUeFd6VUI4bDctaWdUaG0wZkNmSkVTbjdDdnpzazVjMjhYYzloYnBETFRyZUpVa3c?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "The team is currently evaluating potential opt-outs ahead of their upcoming game.",
+      "sources": [
+       {
+        "title": "Arizona football notebook: On opt-outs, Nate Sheppard and hardwood history with Duke",
+        "source": "Arizona Desert Swarm",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVUtLLW94NHJFaTUxWkdFcHUxbXdndjZvOE9maTk2SXozbk1Qa2VrclVqcjNiX180NWJveFV5Ty1XMUdXaFRrbU01aXYwNmkzblhtVWtlbGZxUk93eE5YWUwzNF9WLWNnSlpGM2lTQXZZdzROaEhWZDNBZUxRa0JYVHFsRjdiMkF3dHdtdTh0WlZXaXlRQTFuMzN1M1F3QkExWXZja3JUb3VubDBXVGktRlhramNPWFRuTTk2bVZwQUtRTGd1QlBDcGdKeGpQTG1BV0hZbS1HZEdUWEQ0?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "Arizona plans to recruit a new quarterback to compete for the starting position.",
+      "sources": [
+       {
+        "title": "Arizona plans to bring in quarterback to compete to start",
+        "source": "On3",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTkFqMThhSG1SMS0wOU84bzJTcUNIVGUwYnhEZUctR2tmMTMyS3E1ekI4OEN4d3pJLU9iVGJ2LWlDbGxIWllGRXUzMmpmQkJDT0Q5STJYQ0EtQlkycXgzRnlaTDZ1QVVTS184dzY1U21YTjRrRlZDY0Q5S3RMNTRVa3Z4OHB0Sl8xRldBYjgtcTEtVFRabUV2ZS00aVNWMF9TekFnUF84STdJdw?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 401874424,
+   "anchor": "game-401874424",
+   "start": "2026-12-29T19:00:00+00:00",
+   "day": "Tuesday, Dec 29",
+   "time": "1:00 PM CT",
+   "kickoff": "Tue, Dec 29 · 1:00 PM CT",
+   "neutral": true,
+   "venue": "Protective Stadium, Birmingham, AL",
+   "final": null,
+   "spread": "South Carolina −14.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "62°F · Wind 7 mph · Rain or snow 5%",
+   "flags": [],
+   "away": {
+    "name": "East Carolina",
+    "rank": "",
+    "record": "7–5",
+    "ats": "ATS 6–6",
+    "sp": {
+     "overall": 89,
+     "offense": 116,
+     "defense": 49
+    },
+    "last": [
+     {
+      "result": "L 16–42",
+      "opponent": "vs Florida Atlantic",
+      "opp_record": "(8–4, SP+ #54)"
+     },
+     {
+      "result": "W 10–6",
+      "opponent": "at Army",
+      "opp_record": "(7–5, SP+ #77)"
+     },
+     {
+      "result": "W 17–16",
+      "opponent": "at Charlotte",
+      "opp_record": "(1–11, SP+ #135)"
+     },
+     {
+      "result": "W 20–17",
+      "opponent": "vs South Florida",
+      "opp_record": "(7–5, SP+ #67)"
+     }
+    ],
+    "win_pct": 18,
+    "news": []
+   },
+   "home": {
+    "name": "South Carolina",
+    "rank": "",
+    "record": "6–6",
+    "ats": "ATS 5–7",
+    "sp": {
+     "overall": 41,
+     "offense": 45,
+     "defense": 43
+    },
+    "last": [
+     {
+      "result": "L 17–21",
+      "opponent": "at Clemson",
+      "opp_record": "(8–4, SP+ #61)"
+     },
+     {
+      "result": "L 6–34",
+      "opponent": "vs Georgia",
+      "opp_record": "(12–1, SP+ #1)"
+     },
+     {
+      "result": "L 6–34",
+      "opponent": "at Arkansas",
+      "opp_record": "(4–8, SP+ #96)"
+     },
+     {
+      "result": "W 17–9",
+      "opponent": "vs Texas A&M",
+      "opp_record": "(4–8, SP+ #50)"
+     }
+    ],
+    "win_pct": 82,
+    "news": [
+     {
+      "text": "The team is currently holding practices in preparation for the Birmingham Bowl.",
+      "sources": [
+       {
+        "title": "Photos: Birmingham Bowl practice No. 5",
+        "source": "On3",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOWZJcTFnOFluWDJjOFFVMXpMNEJLblVyTDNfQnpWdnk2R1Flb0pVM1ZFcE9mRzhsdEVnMWJLS09iZVFxdzZTUVBmcDZ2dFpUMnZha0dyMF9KWWZ5NG5paTloSWg1bkVhLUdQMzFRb1dOcDRyMWRYdVIxNU5ueWF5YkVpTlB3a090ZzNHYXdIUUp4YzlVZi1kaA?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "Updates regarding the team's transfer portal activity are currently being tracked.",
+      "sources": [
+       {
+        "title": "South Carolina football transfer portal headquarters: The latest",
+        "source": "On3",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUDUxRnhibm85VVViMDV0SW5LSUV5RFppWE9TQUNJWEs4QlBpVVV3NFFQMnF0ZzdMQnotbkdVSWNEOG1vaXdQSWE3MG16MVZOdmtIWnFVSnBlUWdVTzhqTTVhSklSa1RyVHJfVkRBUnBTYWwzRDFFV0k3eF8xc0tYblhSZGh1RThQLXJPek1WQXE1NndzajhjMW41eEs5ZGhFSVRhUVcxOG5NSVdJZGVSLU0wUFpyeDgxczk3ZFNYb1JMQQ?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 401874425,
+   "anchor": "game-401874425",
+   "start": "2026-12-29T22:30:00+00:00",
+   "day": "Tuesday, Dec 29",
+   "time": "4:30 PM CT",
+   "kickoff": "Tue, Dec 29 · 4:30 PM CT",
+   "neutral": true,
+   "venue": "Camping World Stadium, Orlando, FL",
+   "final": null,
+   "spread": "Clemson −2.5",
+   "line_source": "DraftKings",
+   "tossup": true,
+   "prob_source": "betting odds",
+   "weather": "75°F · Wind 10 mph · Rain or snow 16%",
+   "flags": [],
+   "away": {
+    "name": "Oklahoma State",
+    "rank": "",
+    "record": "8–4",
+    "ats": "ATS 7–5",
+    "sp": {
+     "overall": 24,
+     "offense": 5,
+     "defense": 77
+    },
+    "last": [
+     {
+      "result": "W 49–47",
+      "opponent": "vs Kansas",
+      "opp_record": "(4–8, SP+ #57)"
+     },
+     {
+      "result": "W 30–27",
+      "opponent": "at Arizona State",
+      "opp_record": "(6–6, SP+ #72)"
+     },
+     {
+      "result": "L 27–52",
+      "opponent": "vs Texas Tech",
+      "opp_record": "(11–2, SP+ #11)"
+     },
+     {
+      "result": "W 66–28",
+      "opponent": "at Kansas State",
+      "opp_record": "(4–8, SP+ #62)"
+     }
+    ],
+    "win_pct": 46,
+    "news": [
+     {
+      "text": "LaDainian Fields is currently deciding whether to return to the team or enter the NFL Draft.",
+      "sources": [
+       {
+        "title": "Will LaDainian Fields return to Oklahoma State football or enter NFL Draft? DB has options",
+        "source": "The Oklahoman",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQzdKcVRKVC1NM3BTR2tRVm03SmV0VGR1UGhycWtUTE1WSVVxTzB6blNxUzV5b1U4bE1ZUlJ5SlRmSlZWRlVuQ3owMTZ4NE85RGlWSG41bm05aFZvTzVZUkdka21rbFRQcUlVRldKUTQtTXdKSzZfenZlYXg1X2lXVGhRT1lldnBrU2tDajVkYmRQdk9hUGlXRmpzTm1kV3pDZWFNWTdIMjVCR21DVTg5cjk4N0RmNG0xMV9ONVZYMFlSdFFBNkU0S243TnhsZ2xOY3pfM2VYWXExVkZu?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "Drew Mestemaker will be absent for the upcoming Pop-Tarts Bowl game.",
+      "sources": [
+       {
+        "title": "What Drew Mestemaker’s Absence Means for Oklahoma State's Pop-Tarts Bowl Game Plan",
+        "source": "Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbjVsUC1idHBFSnk3YjRUd3RVZnloNHZCY05hQy1qNm5udHpBYUhadHpYSjJhQUpLZFNodmFfSTlNSjlTVm81Zm56ejJzUjg1bEl3TzIySV9qN0luRHZQVmp6UXozTWlkLWNybVBpRDhBMHVDRENsclplZnhhRW41Q0ZEc196UDlOVDdIalNFelRkM01TS1N5WkRvVEQ5X0Y2azdFQ2N0X05iNndpbUo4aV9DZE84cUV4enp4NENld2lwLXhTdFEw?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   "home": {
+    "name": "Clemson",
+    "rank": "",
+    "record": "8–4",
+    "ats": "ATS 6–6",
+    "sp": {
+     "overall": 61,
+     "offense": 109,
+     "defense": 22
+    },
+    "last": [
+     {
+      "result": "W 21–17",
+      "opponent": "vs South Carolina",
+      "opp_record": "(6–6, SP+ #41)"
+     },
+     {
+      "result": "W 20–10",
+      "opponent": "at Duke",
+      "opp_record": "(7–5, SP+ #46)"
+     },
+     {
+      "result": "L 6–20",
+      "opponent": "vs Georgia Tech",
+      "opp_record": "(3–9, SP+ #112)"
+     },
+     {
+      "result": "W 18–13",
+      "opponent": "at Syracuse",
+      "opp_record": "(5–7, SP+ #99)"
+     }
+    ],
+    "win_pct": 54,
+    "news": [
+     {
+      "text": "Clemson is in the process of hiring a new offensive line coach.",
+      "sources": [
+       {
+        "title": "Clemson Moves Fast to Land Big Ten Offensive Line Coach Geep Wade",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbEFxeXV3TS1kbnBXWDhTTU5RbUQ0dzNQZUg1Y3dVeUh6WnRjZW5aMFQxT0E1cEJVbm1NZXhmanllajhULXVoQTFOcHVyQjZsaF9UOHpyUG5SQVJGWXFQOVNNZVFFQWxKWmNQRnlZVjJseC1HYjlPc2VLLXNfamZxMEx3cnQ0WTdHN0xDOGE3bmpxa1l5ZmdnWA?oc=5"
+       },
+       {
+        "title": "Clemson makes decision on Tigers’ new offensive line coach",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ2xlZ09maklrNTFVUUxjbEtYY0NYcjhKQW1Gdkh0NThaMFhyRTJ0aVViSkFEUkdBeVYyUTdiR3pycExMQ0NzOUZTbi1KRzZfM1l4SW16SFE0Vk42dHZieG5yUWhMUzgzZnNBaDlVay1HblJJbE92ZXRzNTVsOXZwSU43M3piaXkxVTBHRmpRZHUyYWpMcWFxQ1psdTFySG1zekZoTDJxdEc?oc=5"
+       },
+       {
+        "title": "Clemson Football Expected to Hire Nebraska Offensive Line Coach",
+        "source": "Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNm5ORlNpRngybjMyOV9odWtoTmVfcUtXS2VkcEtFT2ZaaGFCNHdFd29vS2RUQUtRdzl3WHpJZVN1RVg2STlrZHJZV0RsM1dKeFk2cG9ldVk5QmU1WFNCYTRKSGJHV3FSdWdZeTUzbnpRckRyZ3FtaWJPQ3FEcHVSSTZMNE4ycVowMGRWaHFucF9rRHducFZ6THFibGR6QXBEUzJ3czQ3U2F0c0I1a3ZEejBlMXhkc3RqTEE?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "Three Clemson football staff members are scheduled to leave the program in 2027.",
+      "sources": [
+       {
+        "title": "3 Clemson Football Staffers Set to Depart from Program in 2027",
+        "source": "Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQclVLdC0wMDUtNXZMTllRaHhQRUxnSmJScDJaZkRpYmkzT2lud2JOQTlwOGk3aHhVN1F5bnJWczNMWk9ackpxNG5SYURWR2RnYTBRcndfNzZtek52aFFVaE9ZUTQzZ3BHcWd0NFBvOUlPMDZVdTRRdmROODFTUTVUZGFrSU1YSlVRNWRJWmRvXzRSTzBWX0MyQkhfRXdYODVUZXNvWXVMT0NWMTQ?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 401874426,
+   "anchor": "game-401874426",
+   "start": "2026-12-30T02:00:00+00:00",
+   "day": "Tuesday, Dec 29",
+   "time": "8:00 PM CT",
+   "kickoff": "Tue, Dec 29 · 8:00 PM CT",
+   "neutral": true,
+   "venue": "Alamodome, San Antonio, TX",
+   "final": null,
+   "spread": "Oregon −3.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "Indoors (dome): weather not a factor",
+   "flags": [
+    "Houston: ranked #18 (CFP)",
+    "Oregon: ranked #17 (CFP)"
+   ],
+   "away": {
+    "name": "Houston",
+    "rank": "#18",
+    "record": "9–3",
+    "ats": "ATS 3–9",
+    "sp": {
+     "overall": 27,
+     "offense": 13,
+     "defense": 64
+    },
+    "last": [
+     {
+      "result": "W 30–27",
+      "opponent": "vs Baylor",
+      "opp_record": "(6–6, SP+ #40)"
+     },
+     {
+      "result": "W 34–31",
+      "opponent": "at West Virginia",
+      "opp_record": "(5–7, SP+ #94)"
+     },
+     {
+      "result": "L 32–42",
+      "opponent": "at Colorado",
+      "opp_record": "(5–7, SP+ #82)"
+     },
+     {
+      "result": "W 31–24",
+      "opponent": "vs Cincinnati",
+      "opp_record": "(6–6, SP+ #79)"
+     }
+    ],
+    "win_pct": 39,
+    "news": [
+     {
+      "text": "Houston is experiencing coaching staff departures to Florida State.",
+      "sources": [
+       {
+        "title": "Houston Football Set to Lose Yet Another Coach to Florida State",
+        "source": "شبكة تواصل الإخبارية",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1CekpPdDgtU0xtVnBKcGZScHliX25Ed09kZ2xNMXRMcUxxY0tPRUJJbWM4Tml2dUVfZkl3Tl9nZXhzV2x2cXoyWjh0bnJtWUdBQUVr?oc=5"
+       },
+       {
+        "title": "Houston Football Set to Lose Yet Another Coach to Florida State",
+        "source": "Yahoo",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWExGWVdibEhDLVNPTUNQSTdnVHptRTVrVTE2M184QUhPMW1jcGpTekhiNFpuNmphLVN6Q3RtTEVhNFNBQkhIVm92Zm9nSF9NVVRsYkU5WnB6LWc0d080Z3pjdlBuX2Y3Q25wekNRS2laeDJ6UHFueVF5UE4wckxlUEd2OA?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "Wide receiver Koby Young has made a decision regarding his future with the team.",
+      "sources": [
+       {
+        "title": "Houston Wide Receiver Koby Young Makes Big Decision Regarding His Future",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOa1hOelo5MXFKX0l3MEhndEZJZ0sxUk5kS01VcjFYSDRKQWNwdkFtNzJlX0x2Z242OG9MQUVHcmt0TDh6X0p2bmNZanBja3VFM3dSZ0s3WUYyNjRleGxMN096elVOSDJheThVWVJWWVFzY1VLT3RYSzZ1YkREMzVJekljc2FiTmFlRzRzRVFHaGJzcG5uQVotSmRIdWZuMXc?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "Players are actively working to keep the current roster together amid transfer portal concerns.",
+      "sources": [
+       {
+        "title": "UH players take recruiting into their own hands to keep roster together",
+        "source": "Houston Chronicle",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOVlJcHZkX19sYkhENk5Sb3BBd1RjWjRlY3d0ak9JWjZwOG1GVHpic0lEMjdJakl4Q0RZX2xFS1ZTeXBnejk4SUlIR3dmQzEtWjFYQ0ZIYXRkUzhFRGxHUUQ3NEstWjhqbnFUUkg3VXRRcUdWVTItek9GN1lzd1kwQXhFTkhENlluNEk2Q1VnTEVYa05vaE5NS1otUDZCdW9weExjSTZDcllLZw?oc=5"
+       },
+       {
+        "title": "PROTECTION: Houston Cougars Must DEFEND Keisean Henderson—Transfer Portal Upgrades NEEDED",
+        "source": "12newsnow.com",
+        "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPbGRDNHpnc3dZRzBBMXk2LUsyRnVndjVNR0JKc1dXREg1MWFLVm14eW9hRWJRRlpucmkyTml0TXRpeE4ybGZxUnktSWYwdFA1ZThldWh6N0xwTXdmam5BS1Zkc0NaUFR3ejFTQmNnaXJzSDZTN3Z3ODZNeklpOGN0N2d3cW5Gal84RUtOck1fcXNRU3FFQVdVQ1FXeEVWTUVlbko4WndGZWJnUVhsd0MwNXgwVnJCdjEwMEJCZGlENElsWkFSSHFsaTNnMU9wOEwwVXFJM1VCSlRZVDlGUmdkZm5JVGZEZUlQdXU5SWc5dVN3cXprMGl5VXJPamw1bU1PSVRhRmZsM3JtYmdjdWJjNklDeTFRdXBvek45ZG5IX01RVk5rSXFj?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   "home": {
+    "name": "Oregon",
+    "rank": "#17",
+    "record": "8–4",
+    "ats": "ATS 6–6",
+    "sp": {
+     "overall": 15,
+     "offense": 18,
+     "defense": 18
+    },
+    "last": [
+     {
+      "result": "L 27–33",
+      "opponent": "vs Washington",
+      "opp_record": "(8–4, SP+ #34)"
+     },
+     {
+      "result": "W 45–7",
+      "opponent": "at Michigan State",
+      "opp_record": "(4–8, SP+ #88)"
+     },
+     {
+      "result": "W 31–7",
+      "opponent": "vs Michigan",
+      "opp_record": "(6–6, SP+ #62)"
+     },
+     {
+      "result": "W 41–28",
+      "opponent": "at Ohio State",
+      "opp_record": "(8–4, SP+ #4)"
+     }
+    ],
+    "win_pct": 61,
+    "news": [
+     {
+      "text": "Three draft-eligible Oregon stars have confirmed they will play in the Alamo Bowl.",
+      "sources": [
+       {
+        "title": "Oregon's draft-eligible trio suiting up for Alamo Bowl: 'We've never backed down from a fight'",
+        "source": "On3",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSXU5UFlEdUFwNHAyWnRtSGFfV0k4bWljSnhfZGdLOVFETmxtR1BLODkwUnA0RG5CQWxIc0dDd19UbFdHRHoteTVnYWc5MEd1ckw3bVFhbmRzVE81cHBoaXlHRFgwUWs0YzJKSXhMNVNWUUxfeHRURUhxTWN6UXdRMFBuYWFBWDBnUU4ybk9lb1RvUFhHN2wxVExxejRrdzJUYnAwQmxlempBTVNNU3RKYjktQkhvWWxLamlUWmlmajktUWdTbkpIWUFRRFNITDg?oc=5"
+       },
+       {
+        "title": "Trio of likely NFL-bound Oregon football stars to play in Alamo Bowl",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNWpYYTJlSl8wTDZPRGdmZkZ2V3lFei1RcHdYZmhjSy1sOG1XWFYxcUFJSXhacUloVFVkM1dJWmdST3ZFYS1WRnFoM2dzWlVTZXE3MTRDN3NVVF91MUpPbFM5M3N3cFZXeTN4OVljbDVNZW1zRzRveklhY2g5TlVDSE80RzUwZE5VdzhuM1Z5SWpaMm5BVzFURi1n?oc=5"
+       },
+       {
+        "title": "Trio of likely NFL-bound Oregon football stars to play in Alamo Bowl",
+        "source": "OregonLive.com",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSWVGMlVZRU40R1ZYeEw2NHhxRFJBekZ1bkNHSHViV0k1Z3hjdXppT195MWVlY3VCd2I0SkVlRW8yTVoyQnlNMHdGbWZvQjBnalZzU1B4V0ozbzZhazF1WTZJRUZ0QUZlSjN0bTd5RllPdVBPYkI5aVVvVUc2WDhhTHQ4VzZWZzZCWnl5Y3Zaa2NRQVo5WVI2dWNpOGZoUERXekUxWUhR?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "Players have begun revealing their participation status for the upcoming Alamo Bowl.",
+      "sources": [
+       {
+        "title": "Oregon’s Bear Alexander Tells the Bigger Story Behind Alamo Bowl Participation",
+        "source": "Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOTBWTm81UERPdVVWVEdmaHdJdklYWEVLZUhaMVdOc25zTUpKTDEzcEVFVmdrVlo4a05VQkRyYXkzSlJtRnY3eW91QjNEYXFSTWRSMnRUWjFDb2FGemhZdXdqbVp3SWJNNXlEWDRjWXdsdnQ2c1RlUE81alNVV1pYdmRKR1BDNTU1b0dxVlFjLW1WTEo0U1hTUGlqbkhfRWRXcTh6NHRleC1uel9WdmhYNFdBYXk?oc=5"
+       },
+       {
+        "title": "Jamari Johnson, other Oregon Ducks reveal status for Alamo Bowl",
+        "source": "Ducks Wire",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQ1J6NDY5Mlg4VlNLTElmWlY4VzI5Qmg3Tm1LTVl1V29LOWFWSFRaR2sxZGJSX3dha3MxOWFka1hhSHdDeUJZYWY0YUM1WXB6cDBucE1lNmdReTJsZEQ5bndhZWFJckU2QVNaMmRJd3Zlck5XSEc5Zzg4Z3ZyakhnVGFtdldfU3VmSDc0WjhnZ3R6VDBxLXBaLVc4OEtyYlhxcUNVV0ItVWh1YXFVU2F2enBHejBCM3p1ZG5UcWoxN01qcUt4N3BpLUVOMEtpQmowaS0wdldB?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 401874427,
+   "anchor": "game-401874427",
+   "start": "2026-12-30T16:30:00+00:00",
+   "day": "Wednesday, Dec 30",
+   "time": "10:30 AM CT",
+   "kickoff": "Wed, Dec 30 · 10:30 AM CT",
+   "neutral": true,
+   "venue": "EverBank Stadium, Jacksonville, FL",
+   "final": null,
+   "spread": "Auburn −7",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "73°F · Wind 4 mph · Rain or snow 5%",
+   "flags": [
+    "Auburn: ranked #23 (CFP)"
+   ],
+   "away": {
+    "name": "Louisville",
+    "rank": "",
+    "record": "8–4",
+    "ats": "ATS 7–5",
+    "sp": {
+     "overall": 20,
+     "offense": 8,
+     "defense": 35
+    },
+    "last": [
+     {
+      "result": "L 21–24",
+      "opponent": "at Kentucky",
+      "opp_record": "(8–4, SP+ #45)"
+     },
+     {
+      "result": "W 42–10",
+      "opponent": "vs Pittsburgh",
+      "opp_record": "(6–6, SP+ #53)"
+     },
+     {
+      "result": "W 16–14",
+      "opponent": "at North Carolina",
+      "opp_record": "(6–6, SP+ #54)"
+     },
+     {
+      "result": "W 44–17",
+      "opponent": "at Georgia Tech",
+      "opp_record": "(3–9, SP+ #112)"
+     }
+    ],
+    "win_pct": 30,
+    "news": [
+     {
+      "text": "Three additional Louisville football players have announced their intentions to enter the transfer portal.",
+      "sources": [
+       {
+        "title": "Three more Louisville football players announce plans to enter the Transfer Portal",
+        "source": "Big Red Louie",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdllKbjd6UUN3RF8zVkdta01DYWpQSjBHQXJUM3NzXzRKWlZacnVCdWlwVFNwdXhNbloyRkJIaXBHQ05pRU8zb3ZaSDI4WTY5NHFnenVhUWFCZEt1RVJ1NUpXUlZZMXJkQ2E2WW9jSzViNjlXR2czeE9Ic2RiX3pHQ1hoQ1Y1NWl6amlJZHZBRUtodEdrMWVrcU12cndMZUxyMlBDM2JjVDE1M2s?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "Longtime ACC offensive line coach Garett Tujague is departing the Louisville staff to join Georgia Tech.",
+      "sources": [
+       {
+        "title": "Report: Longtime ACC OL Coach Garett Tujague Will Join Georgia Tech's Staff",
+        "source": "Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQc3F0b2ZEelNnaEVZcXBqaVBIWmZDUnNFWDZGeTh5ZTRLakV4WEF1ZEVob1R5ckJnZmVMbnlNTVBDUjl0ZFZXbWlVZ1RiOUdXMTltNzcxN25RS0hvUWtUSVNhSlgzRGNqczRiR3htYWJpN1FZb3o0aFJoZ1VEbnNDOFBFU0VBOFBWLV9CWUxUYUt6MjQ3UFMxNEtUN0VPYWZnV0hXWndlV1AzUUt6UE9yWUZocElURDAwNTc3ZVphaER0UHhmVmhha0tfYkt0SXpO?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   "home": {
+    "name": "Auburn",
+    "rank": "#23",
+    "record": "8–4",
+    "ats": "ATS 4–8",
+    "sp": {
+     "overall": 30,
+     "offense": 49,
+     "defense": 28
+    },
+    "last": [
+     {
+      "result": "W 30–23",
+      "opponent": "at Alabama",
+      "opp_record": "(9–3, SP+ #6)"
+     },
+     {
+      "result": "W 59–17",
+      "opponent": "vs Samford",
+      "opp_record": "(4–8)"
+     },
+     {
+      "result": "W 41–9",
+      "opponent": "at Mississippi State",
+      "opp_record": "(5–7, SP+ #64)"
+     },
+     {
+      "result": "W 26–23",
+      "opponent": "vs Arkansas",
+      "opp_record": "(4–8, SP+ #96)"
+     }
+    ],
+    "win_pct": 70,
+    "news": [
+     {
+      "text": "Quarterback Byrum Brown is currently seeking 6th-year eligibility for the upcoming season.",
+      "sources": [
+       {
+        "title": "Auburn QB Byrum Brown Shares Latest News on 6th-Year Eligibility",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVWppSExSZWpFdk9tNXYyOTNJXy16ZVVFWUpKYmk3TTBDdUlrN1M5dW9KRHlUQmxNdTQteE5wa05uRjVXQVVfU1JPX0xybURNSkFIand3Mkdjc2lhZE5UbDFKQWFDcnh2MGd5WGdhOU16ZkgwV3FLYmY0c2F2c21KUmo3TkFJenZDTFpxM0syZUtJdzc3QzVPcFdn?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "De'Marcus Riddick is returning to the Auburn football team.",
+      "sources": [
+       {
+        "title": "De'Marcus Riddick returning to Auburn",
+        "source": "On3",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUW9Kd1VLOWlERjFNd25NYzBFX3Y1UWN5UVRUNEhUQi1zb3lwbFc3OWl4RlFLSkh3X0lrOVdPaS1PR29QaVIxYUtoTWlyTUlUSHpWUE1ybEtJOEZGTlB6Vl9vT0xsXzI1Mk9DeHVDd1ZqMzRuVmdTNmR0bGxjU2U2c01Hdk81TGZCX1E?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 401874428,
+   "anchor": "game-401874428",
+   "start": "2026-12-30T20:00:00+00:00",
+   "day": "Wednesday, Dec 30",
+   "time": "2:00 PM CT",
+   "kickoff": "Wed, Dec 30 · 2:00 PM CT",
+   "neutral": true,
+   "venue": "Nissan Stadium, Nashville, TN",
+   "final": null,
+   "spread": "Kentucky −2.5",
+   "line_source": "DraftKings",
+   "tossup": true,
+   "prob_source": "betting odds",
+   "weather": "57°F · Wind 2 mph · Rain or snow 12%",
+   "flags": [
+    "Kentucky: ranked #24 (CFP)"
+   ],
+   "away": {
+    "name": "Penn State",
+    "rank": "",
+    "record": "7–5",
+    "ats": "ATS 6–6",
+    "sp": {
+     "overall": 29,
+     "offense": 44,
+     "defense": 23
+    },
+    "last": [
+     {
+      "result": "W 27–26",
+      "opponent": "at Maryland",
+      "opp_record": "(4–8, SP+ #83)"
+     },
+     {
+      "result": "L 24–25",
+      "opponent": "vs Rutgers",
+      "opp_record": "(3–9, SP+ #112)"
+     },
+     {
+      "result": "W 42–14",
+      "opponent": "vs Minnesota",
+      "opp_record": "(6–6, SP+ #84)"
+     },
+     {
+      "result": "W 28–25",
+      "opponent": "at Washington",
+      "opp_record": "(8–4, SP+ #34)"
+     }
+    ],
+    "win_pct": 44,
+    "news": []
+   },
+   "home": {
+    "name": "Kentucky",
+    "rank": "#24",
+    "record": "8–4",
+    "ats": "ATS 8–4",
+    "sp": {
+     "overall": 45,
+     "offense": 40,
+     "defense": 45
+    },
+    "last": [
+     {
+      "result": "W 24–21",
+      "opponent": "vs Louisville",
+      "opp_record": "(8–4, SP+ #20)"
+     },
+     {
+      "result": "L 14–28",
+      "opponent": "at Missouri",
+      "opp_record": "(7–5, SP+ #32)"
+     },
+     {
+      "result": "L 14–21",
+      "opponent": "vs Florida",
+      "opp_record": "(8–4, SP+ #35)"
+     },
+     {
+      "result": "L 6–34",
+      "opponent": "at Tennessee",
+      "opp_record": "(10–2, SP+ #8)"
+     }
+    ],
+    "win_pct": 56,
+    "news": []
+   }
+  },
+  {
+   "id": 401874429,
+   "anchor": "game-401874429",
+   "start": "2026-12-31T17:00:00+00:00",
+   "day": "Thursday, Dec 31",
+   "time": "11:00 AM CT",
+   "kickoff": "Thu, Dec 31 · 11:00 AM CT",
+   "neutral": true,
+   "venue": "Raymond James Stadium, Tampa, FL",
+   "final": null,
+   "spread": "Florida −2.5",
+   "line_source": "DraftKings",
+   "tossup": true,
+   "prob_source": "betting odds",
+   "weather": "77°F · Wind 12 mph · Rain 23%",
+   "flags": [
+    "Florida: ranked #19 (CFP)"
+   ],
+   "away": {
+    "name": "Florida",
+    "rank": "#19",
+    "record": "8–4",
+    "ats": "ATS 6–6",
+    "sp": {
+     "overall": 35,
+     "offense": 43,
+     "defense": 42
+    },
+    "last": [
+     {
+      "result": "W 26–10",
+      "opponent": "at Florida State",
+      "opp_record": "(5–7, SP+ #66)"
+     },
+     {
+      "result": "W 34–27",
+      "opponent": "vs Vanderbilt",
+      "opp_record": "(4–8, SP+ #84)"
+     },
+     {
+      "result": "W 21–14",
+      "opponent": "at Kentucky",
+      "opp_record": "(8–4, SP+ #45)"
+     },
+     {
+      "result": "L 7–23",
+      "opponent": "vs Oklahoma",
+      "opp_record": "(8–4, SP+ #35)"
+     }
+    ],
+    "win_pct": 56,
+    "news": [
+     {
+      "text": "Linebacker Ty Jackson has announced he will return to the Florida Gators for the 2027 season.",
+      "sources": [
+       {
+        "title": "Florida LB Ty Jackson announces he'll return to Gators in 2027 as Jon Sumrall's roster takes shape",
+        "source": "Hail Florida Hail",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTTFMdHFxWmx4cG44dllKd1RGRFh0ZVFyQWxEbTdBbUM4Y1JWOEhrZjJNS2l4NHVhOTlrQVRDUmZ4bDlsUngzZHNPcWlLVmE4M1JwdkFYX1dTaHdLdXdDVHc3VXcwb0p2V3pvMng4YWRiYllOM0hFQWNOS0xCRy0yVl9CNlRIUE84dURzbUVkUWJ2dm5wV2paek1yNEx3YmQ3OGdqRGxPOU1ZWmdrN1RqVHBXeWRRWlU3emU5MmhSTG1FbUtxUjhrNjJpSFVxS2txOXV1U21R?oc=5"
+       },
+       {
+        "title": "Seven Home Games… Still a Gauntlet? - Florida Gators 2027 Football Schedule | LB Ty Jackson is BACK!",
+        "source": "News4JAX",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSmtLMm5zSTk4MWZvTnpCcHNucGt6aTlTRm84bmlIM0FQa25FNnFrUVFmQ0VxQzFQLVR1T2ZuVVBUc0puX0R6VEFLdFUxdS01THYyWlNFWkxzMHpZTUZjMjU3bjlwQU4xem92OVh4TlEtN3hhdFdPSldHaHk5V0xyN3VKT3Z3LTY0SWlkYXhudHhXZEtHUS1sM0dfc1B6SVhLTG1paG5UX2U4UkUzLWlpTG90MWlEZXdwOGcwTHk2TDkwRmRHQm9SMkVxbkdSZmc3WEhR?oc=5"
+       },
+       {
+        "title": "Key Florida Gators Defender Announces Return for 2027",
+        "source": "Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbTliZHE1bFVjTENvVm9WendNWUstU0xoYi10VlQ0R0NKQ3MxbGpXeUZvUDRRb2dYeFNWZURNVDRYdmhuUEMyTG9DbGY1eWVKV1c3cG5YRTFkVG40dGYyT0JhZGEwdUctbURuMDJBMFh3ZGpZSXIwZzdaWDJxS1B5YUxVRE1wNWZvUnVIRFlCQ3NGaEJrVXZkWHZrU1E2UQ?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "The Florida Gators are currently pursuing Duke transfer running back Nate Sheppard.",
+      "sources": [
+       {
+        "title": "Gators Making Strong Push for Duke Transfer RB Nate Sheppard",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN1BRQnJqbGdaOXk0SmVmRW14YjU0R2M1Vm1OYXBwYnNOUjVBS0EtQkZBTUF4UzFWSXIwUHFia0VocWdseVBOTHMtR3dkRnM5bm1JVzNpeUh6TmtSREhVb2pnVGt6dHVFS0NQMk1UQk9HV0xzRk9zNGRBaXQ3WW9pcTcxcmd1UW5xWHRWVUExbkNraTRrZWZvYkRUTks?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   "home": {
+    "name": "Nebraska",
+    "rank": "",
+    "record": "7–5",
+    "ats": "ATS 8–4",
+    "sp": {
+     "overall": 28,
+     "offense": 42,
+     "defense": 16
+    },
+    "last": [
+     {
+      "result": "L 7–31",
+      "opponent": "at Iowa",
+      "opp_record": "(10–2, SP+ #13)"
+     },
+     {
+      "result": "W 31–28",
+      "opponent": "vs Ohio State",
+      "opp_record": "(8–4, SP+ #4)"
+     },
+     {
+      "result": "W 31–0",
+      "opponent": "at Rutgers",
+      "opp_record": "(3–9, SP+ #112)"
+     },
+     {
+      "result": "L 13–24",
+      "opponent": "at Illinois",
+      "opp_record": "(6–6, SP+ #52)"
+     }
+    ],
+    "win_pct": 44,
+    "news": [
+     {
+      "text": "Nebraska offensive line coach Geep Wade is departing the program.",
+      "sources": [
+       {
+        "title": "Heading off-road: Geep Wade’s surprising departure from Nebraska football",
+        "source": "kcentv.com",
+        "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQdG9scHlIc3FJSUY0S19HVDdOcVJjTVBrdlNTZ1lFTWtOazIxN1kyUTExaVRmMXdXTTB5WVd3dFFCVkttN3NSaVkyWnhMbVJ3Y2tlZkJVSEc2SkpFS3lTRWJCMnhtM0wyWGVUOEgyUHJBRUUzQjhRUm5mVlBVOEtpd1BHYzFDaGxOTlBPek04QlVaWUtXaURqUVQySVp3V2UtVnNZNlMzZnRFdXZRVklXRnZEWE5aVzlleG5ENTRKbnZYbFFpcU11eW9IMGNLWm9VeHhzbEFTTjJ1UDcwdWZlUzVXdXFvOWU4VUtxbmhJcERCaldUTHVqOGV5Q0ZJSkdpc0xxSjRSY1J5RHQwNU1sVkNJdXZKbWNJMG95dm1iMWk5QQ?oc=5"
+       },
+       {
+        "title": "Geep Wade's reported exit is the absolute last coaching change Nebraska needed",
+        "source": "Husker Corner",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQT1BnMzctR21pUVdqSUpKLV9PSEE4LUc4RjkwU25JT0pyWmY2SEp6dm9iQ0RFZ0hoOUhPZEJHd1NhckZMLVR5T3RZekthM2FKazh5MGQ4em9XOWlnRkZaNzJhVmFLREtRYmhnQl9xNWZvVkdlUGp3dW90eEF4Q3RvOVR2MXU3b3dxS3AyOThHNA?oc=5"
+       },
+       {
+        "title": "Nebraska Offensive Line Coach Geep Wade Expected to be Hired by an ACC School",
+        "source": "Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZnNXb2FOVk5ubXJLXzZIS29UYmFheEw1NmtzZnhINmhqazdra3ZsQ2NJcTZCRjJDeWhkeTZnbVdGa3doSEo1NlZiWUpIUFc1cDA5eUhJZ0pXdTI2SGN6YzJ3SWJfcjdKeEs3SVRJWUJqall3Q1ZNMGxvYjBmMF96SkVrbkhsRTRRam80Q2pOYWRpbUhzVDNkRjhMc1V4UEhIVm1Qa282YmNkT2RjdXdta1ZOR2RPbUFEdVJyNlF6Q1JBSWJQbnc?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "Christian Pace is an early candidate to replace the departing offensive line coach.",
+      "sources": [
+       {
+        "title": "Christian Pace Emerges as Early Candidate to Replace Geep Wade at Nebraska",
+        "source": "Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVW90Z2Q2akpVM3NvQ1lhSkJyOVBIOThDdjdQblRJTk1HVXJvYjVaaTV6elg4aVdwRDJZV1FzdlNvSU95WVNXSmJTbDZGbGY1d1oyZkxPUVpGVjFRRVlFN2JCSDEyM2xKRXRnMnJpZ1VCb0NacWJkNTh5MzEtaGlweFc3WHJFVFJNLURWcUwzZmRnaTdfeWZZaHJLSHBYVEk2NXlmNS1nZ1RBbnpaZ3dJUnFCWmNpWFpXSlVGb3MtT3BZUURKS1M0bQ?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "Former Nebraska quarterback Dylan Raiola has received a transfer update.",
+      "sources": [
+       {
+        "title": "Ex-Nebraska QB Dylan Raiola Gets Transfer Update From ESPN",
+        "source": "Heavy.com",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ09PX2RZNTY4QlFMbnlGUXkyaEpsQXJkclJjRW40YVhjbXNYOTAtaDB4RTlPYy1jUHN6VXZoa3FDS21xWFRyYUpxd1EwVXJDNTYxeWlialhsV1dqanM4dnpKYmU3U2VIcGRVNU5HYjYxbGJJX1VyVHQ1OWFaNFZVR0N0akdtVVlpeHc4NVB5ckhCWFEtNnZSMGhEbWJTWFF2T1BuRW9nN0lLX0RlWGU4UENB?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 401874396,
+   "anchor": "game-401874396",
+   "start": "2026-12-31T19:00:00+00:00",
+   "day": "Thursday, Dec 31",
+   "time": "1:00 PM CT",
+   "kickoff": "Thu, Dec 31 · 1:00 PM CT",
+   "neutral": true,
+   "venue": "Sun Bowl, El Paso, TX",
+   "final": null,
+   "spread": "UCLA −4.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "53°F · Wind 24 mph · Rain or snow 7%",
+   "flags": [
+    "UCLA: ranked #15 (CFP)"
+   ],
+   "away": {
+    "name": "SMU",
+    "rank": "",
+    "record": "7–5",
+    "ats": "ATS 3–7–2",
+    "sp": {
+     "overall": 42,
+     "offense": 29,
+     "defense": 52
+    },
+    "last": [
+     {
+      "result": "L 34–35",
+      "opponent": "at Stanford",
+      "opp_record": "(7–5, SP+ #97)"
+     },
+     {
+      "result": "L 3–24",
+      "opponent": "at Notre Dame",
+      "opp_record": "(11–1, SP+ #2)"
+     },
+     {
+      "result": "L 7–49",
+      "opponent": "vs Wake Forest",
+      "opp_record": "(12–1, SP+ #2)"
+     },
+     {
+      "result": "W 51–28",
+      "opponent": "vs Virginia Tech",
+      "opp_record": "(6–6, SP+ #73)"
+     }
+    ],
+    "win_pct": 36,
+    "news": [
+     {
+      "text": "SMU faces uncertainty heading into the Sun Bowl due to player injuries and pending staff changes.",
+      "sources": [
+       {
+        "title": "With injuries and pending staff changes, SMU has lots of question marks ahead of Sun Bowl",
+        "source": "Dallas News",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUVNUTmkxX0g1X0UtSGZ6R1ZXdU9GY0lhWlcwZTY4c251a3RGb1NlQjJoZXAtYVBqUzhNeVVkMTFMNjgtTlgyU2NlaFpRczNCWHBNMi1iLVdOY1Z2d0xaT09Ed00tNkZ5b2lyczZvLTcxYUFEM0oteTRnYkdGNGxPOGV5cGxXMVVXRGtDcFhkU243N09HYWlNVVhScnk2Slo1MVNvV3N3a0xTb24wNHMzeE5vSEE?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   "home": {
+    "name": "UCLA",
+    "rank": "#15",
+    "record": "10–3",
+    "ats": "ATS 10–3",
+    "sp": {
+     "overall": 21,
+     "offense": 45,
+     "defense": 10
+    },
+    "last": [
+     {
+      "result": "L 21–31",
+      "opponent": "vs Indiana (neutral)",
+      "opp_record": "(11–2, SP+ #10)"
+     },
+     {
+      "result": "L 10–45",
+      "opponent": "vs USC",
+      "opp_record": "(9–3, SP+ #18)"
+     },
+     {
+      "result": "L 16–18",
+      "opponent": "at Michigan",
+      "opp_record": "(6–6, SP+ #62)"
+     },
+     {
+      "result": "W 22–14",
+      "opponent": "vs Illinois",
+      "opp_record": "(6–6, SP+ #52)"
+     }
+    ],
+    "win_pct": 64,
+    "news": [
+     {
+      "text": "UCLA received a timely boost to their roster ahead of their upcoming bowl game.",
+      "sources": [
+       {
+        "title": "UCLA Receives Timely Boost Before Upcoming Bowl Game",
+        "source": "Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObzgyWlMwZFZOZjlGVkVnM3pXT01iQUxEaTNZVXg1RmFzLUV5bDlJWWd2aGxMV1gwakxyaVR3c045b3dRMTBoN3ZYQ011MEtUU2NVM1RlUm9KemFScGxoUzNWR01zTnJackNZazJZczk0M2xzMUxycGdtNkVjZUtLeTdQdi0xWUtXbkZ2VWd5RQ?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 401874430,
+   "anchor": "game-401874430",
+   "start": "2026-12-31T20:45:00+00:00",
+   "day": "Thursday, Dec 31",
+   "time": "2:45 PM CT",
+   "kickoff": "Thu, Dec 31 · 2:45 PM CT",
+   "neutral": true,
+   "venue": "Allegiant Stadium, Las Vegas, NV",
+   "final": null,
+   "spread": "USC −1.5",
+   "line_source": "DraftKings",
+   "tossup": true,
+   "prob_source": "betting odds",
+   "weather": "Indoors (dome): weather not a factor",
+   "flags": [
+    "USC: ranked #12 (CFP)",
+    "Ole Miss: ranked #21 (CFP)"
+   ],
+   "away": {
+    "name": "USC",
+    "rank": "#12",
+    "record": "9–3",
+    "ats": "ATS 4–8",
+    "sp": {
+     "overall": 18,
+     "offense": 13,
+     "defense": 31
+    },
+    "last": [
+     {
+      "result": "W 45–10",
+      "opponent": "at UCLA",
+      "opp_record": "(10–3, SP+ #21)"
+     },
+     {
+      "result": "W 35–21",
+      "opponent": "vs Maryland",
+      "opp_record": "(4–8, SP+ #83)"
+     },
+     {
+      "result": "L 13–27",
+      "opponent": "at Indiana",
+      "opp_record": "(11–2, SP+ #10)"
+     },
+     {
+      "result": "W 30–18",
+      "opponent": "vs Ohio State",
+      "opp_record": "(8–4, SP+ #4)"
+     }
+    ],
+    "win_pct": 52,
+    "news": [
+     {
+      "text": "USC quarterback Jayden Maiava has accepted a major pre-NFL draft opportunity.",
+      "sources": [
+       {
+        "title": "USC Quarterback Jayden Maiava Accepts Major Pre-NFL Draft Opportunity",
+        "source": "Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNDg0cjNLc0lQeFg2eXRGS3B3MVJTUGhpQXYtbm5WMTVWemRDNjFmWWxQeW9YcjZhWl9zZTZJaUdJclNyMVY0ME9JRlFSVWRLZ3BoUDBLZ2FEakxxZlVyWGdFMlZkQTdLSHhjdVcwWFJsbk9YLTExUlJTNnpTRk1wTDhMcktJaVdDU3dSY0I5TmtUNFUyWmxnOVp4eDVDLXJKa1diMUp6N0h3XzZyX3Y1eUlYRmw1aGk3?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   "home": {
+    "name": "Ole Miss",
+    "rank": "#21",
+    "record": "8–4",
+    "ats": "ATS 5–7",
+    "sp": {
+     "overall": 19,
+     "offense": 16,
+     "defense": 35
+    },
+    "last": [
+     {
+      "result": "W 41–17",
+      "opponent": "vs Mississippi State",
+      "opp_record": "(5–7, SP+ #64)"
+     },
+     {
+      "result": "W 59–17",
+      "opponent": "vs Wofford",
+      "opp_record": "(5–7)"
+     },
+     {
+      "result": "L 17–24",
+      "opponent": "at Oklahoma",
+      "opp_record": "(8–4, SP+ #35)"
+     },
+     {
+      "result": "L 7–42",
+      "opponent": "vs Georgia",
+      "opp_record": "(12–1, SP+ #1)"
+     }
+    ],
+    "win_pct": 48,
+    "news": [
+     {
+      "text": "Starting offensive tackle Connor Howes is entering the transfer portal and leaving the team early.",
+      "sources": [
+       {
+        "title": "Ole Miss Starting OT Connor Howes Entering Portal, Leaving Team Early",
+        "source": "Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONEowRmZnVTIzbDE1UWtYVGJ6VWExbWd3ZGMxYzRYWFM2aDl6TGwzU2ZLLUxubElyTmpsSXRHcDlkdjk2SG5QTTlmRC1VeDBBbThockl2MjRCUU5idmhkV3lVbjBUcFM3aXpKcTgyOGRpeWsyckRXNUNpZTVSeExnZXJEdHltbmdnaXRMNWk0SC1RZWRUd2FxZWlyZzNVTDB4V1NGX09MVkhGcGZKOWlEV2xR?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "Ole Miss is expected to hire quarterbacks coach Joe Judge as the new offensive coordinator.",
+      "sources": [
+       {
+        "title": "“No One Left to Save the Ole Miss Offense”: Fans React as Lane Kiffin Reportedly Targets Rebels QB Coach Joe Judge for LSU OC Role",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWlVPNEp5bGM4RGF5LV9ZRzc2bzMtNTNTRnllVDE3d0tIMFNSU3JXN29CSDVORWUwWnpUd0dlcWphZmR2ZERQRzFObGljMUhBOXdESXNqTHU4WlQ0M3hBZ1BKMk5CcXVwajZIMTJqbDJGWHpxRHY2Wkg5akJqRnRSNkdIYmw5R1E1QnlLWWlTVQ?oc=5"
+       },
+       {
+        "title": "Lane Kiffin Expected To Hire Ole Miss QBs Coach, Ex-Giants Head Coach Joe Judge As Offensive Coordinator",
+        "source": "TigerRag.com |",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQT00xTUJUWTNMenl4a1ZScjZhaEg3d3lIbHJNa0tMV2ZJZ2J1WkNKaUpVOWQ5cEd5ajlIN0J1dm4wZWs0N0Q0Y2ZGSWZVLVZSN2h2ZVN1ZVVFYVp0OWZvdVN1Z3pJdXc1cEVtNEVLaHlOTVE3MUlGYzgwLUVFTGxhOXlZNDFCS0J4bDRSOHhhUGdjYVhpbXBSQ2drbGFwckcwYVNBUF9HeG9UZ2p1SWJyd1daTnhaaGJhNnA3ZFBxaDlPVXgzQ1lOcA?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 401874431,
+   "anchor": "game-401874431",
+   "start": "2027-01-01T00:30:00+00:00",
+   "day": "Thursday, Dec 31",
+   "time": "6:30 PM CT",
+   "kickoff": "Thu, Dec 31 · 6:30 PM CT",
+   "neutral": true,
+   "venue": "NRG Stadium, Houston, TX",
+   "final": null,
+   "spread": "Missouri −3",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "Indoors (dome): weather not a factor",
+   "flags": [],
+   "away": {
+    "name": "Baylor",
+    "rank": "",
+    "record": "6–6",
+    "ats": "ATS 8–4",
+    "sp": {
+     "overall": 40,
+     "offense": 63,
+     "defense": 25
+    },
+    "last": [
+     {
+      "result": "L 27–30",
+      "opponent": "at Houston",
+      "opp_record": "(9–3, SP+ #27)"
+     },
+     {
+      "result": "L 10–20",
+      "opponent": "vs Texas Tech",
+      "opp_record": "(11–2, SP+ #11)"
+     },
+     {
+      "result": "L 7–28",
+      "opponent": "at BYU",
+      "opp_record": "(10–2, SP+ #12)"
+     },
+     {
+      "result": "W 42–31",
+      "opponent": "vs Iowa State",
+      "opp_record": "(6–6, SP+ #75)"
+     }
+    ],
+    "win_pct": 42,
+    "news": [
+     {
+      "text": "Baylor is currently searching for a new defensive coordinator.",
+      "sources": [
+       {
+        "title": "Baylor HC Jeff Traylor Talks Importance of Recruiting State of Texas, Finding New DC",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRkNZU1lUTzBscWpFNzN0eUsta3RsUkhfVU0tTGZ5NkR4dndxLVJuM1lzc0FycFdRQVpRVlFVeTRJeUx1ZDRRSmVaeHJnU3lsRHlZTmxRYVIxVzNpNkZ2STBEUG9OdFFTN0piUlNLMHJSQ2VyY2Ita19SNXN0dllIRUhPYmFienJHV1ZhVnY5bnJQVTVDZzEwTkhB?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "Head coach Jeff Traylor has made staff changes, including adding Andrew Acosta as chief of staff and promoting Jeff Grigus.",
+      "sources": [
+       {
+        "title": "Presser: More Baylor Football Players Talk Texas Bowl, Missouri, Staff Changes",
+        "source": "BVM Sports",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQalIzaDVOYUJvS0VfZW1sNVFWSDFfWUZhVWR2aWxodV9GVkFwUkdPeU9GaEttcHowaFp3dUFKeEt6UE1WV1JlcWNmRlR5RDlMMHZFOFU2bkZSWjFIWk45SUlSWk94dWMwNjU4NjVJUEpKVDB0RzdfcDBTV1BObnFrLUg0QkJCS01VUG5BN0c2d21hVGRrdC1TcmRtOUFQSVJHb2tOcjEySXpTZDBLeWc?oc=5"
+       },
+       {
+        "title": "Baylor football head coach Jeff Traylor adds Andrew Acosta as chief of staff, promotes Jeff Grigus",
+        "source": "KXXV",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVG1nZXVvUnlpaU1VdUtSaHNWVEtCRVduS0tGODhBbE1NdmVOdHRTNXdGczVad0VNM1lLQm83enpOZFZuc2pOcXBPOHE4cDRWRlViZFppbzFKR1EyQWFTbUZlVWpfQVdMbXZRQkxvWnZaTGNuRFIwYXNjMHJGemJRVmEtM1RVZlVaZV9DWG9nS1lSUWR4SlZETXY0QmhHZkV0eXVodnpwd1JjcGVlLWNWUkNOZ0ZPVUFRMGFwZ2VDY2daWkZtV2NxaEdPZllybWFMOWVyOQ?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "The team is looking for transfer portal quarterbacks to replace DJ Lagway.",
+      "sources": [
+       {
+        "title": "4 Transfer Portal QBs Baylor Could Target to Replace DJ Lagway",
+        "source": "Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONzB0S0taVUFNLW56REZlcGJHTS1aLWJJUjJ3UEdmbEVIdFpvQTdXRXd0SzdnUnJTbnlFVHZZdld3bUU0Q2VVTGxiajdRNjJNV3NuVXhZX2lDRGNjcEc1Q2twbHoxczduZ0RHOE1FM1JMcVVEQTljUHV6TS1rbjN3a0VDN2JfbzJYcGluUjIwUDViYlBLdUJNTW1jVFJzNV9KSXlkaEN4OUo?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   "home": {
+    "name": "Missouri",
+    "rank": "",
+    "record": "7–5",
+    "ats": "ATS 5–7",
+    "sp": {
+     "overall": 32,
+     "offense": 38,
+     "defense": 27
+    },
+    "last": [
+     {
+      "result": "L 31–34",
+      "opponent": "vs Oklahoma",
+      "opp_record": "(8–4, SP+ #35)"
+     },
+     {
+      "result": "W 28–14",
+      "opponent": "vs Kentucky",
+      "opp_record": "(8–4, SP+ #45)"
+     },
+     {
+      "result": "L 21–48",
+      "opponent": "at Georgia",
+      "opp_record": "(12–1, SP+ #1)"
+     },
+     {
+      "result": "L 20–34",
+      "opponent": "vs Texas",
+      "opp_record": "(10–3, SP+ #9)"
+     }
+    ],
+    "win_pct": 58,
+    "news": []
+   }
+  },
+  {
+   "id": 401874432,
+   "anchor": "game-401874432",
+   "start": "2027-01-02T17:00:00+00:00",
+   "day": "Saturday, Jan 2",
+   "time": "11:00 AM CT",
+   "kickoff": "Sat, Jan 2 · 11:00 AM CT",
+   "neutral": true,
+   "venue": "Camping World Stadium, Orlando, FL",
+   "final": null,
+   "spread": "Oklahoma −3.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "Forecast not out yet",
+   "flags": [
+    "Oklahoma: ranked #14 (CFP)",
+    "Wisconsin: ranked #25 (CFP)"
+   ],
+   "away": {
+    "name": "Oklahoma",
+    "rank": "#14",
+    "record": "8–4",
+    "ats": "ATS 7–5",
+    "sp": {
+     "overall": 35,
+     "offense": 87,
+     "defense": 15
+    },
+    "last": [
+     {
+      "result": "W 34–31",
+      "opponent": "at Missouri",
+      "opp_record": "(7–5, SP+ #32)"
+     },
+     {
+      "result": "W 28–7",
+      "opponent": "vs Texas A&M",
+      "opp_record": "(4–8, SP+ #50)"
+     },
+     {
+      "result": "W 24–17",
+      "opponent": "vs Ole Miss",
+      "opp_record": "(8–4, SP+ #19)"
+     },
+     {
+      "result": "W 23–7",
+      "opponent": "at Florida",
+      "opp_record": "(8–4, SP+ #35)"
+     }
+    ],
+    "win_pct": 62,
+    "news": [
+     {
+      "text": "The Oklahoma defense is facing depth challenges due to multiple player departures through the transfer portal.",
+      "sources": [
+       {
+        "title": "Oklahoma Must Find Depth Fast for Defensive Transfers Portal Departures",
+        "source": "Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWGp1c2JUeDMxRy1xenpoekpabkpaMWJsU2MwclBzWkFmTDMyZThvQnlnbTVjNUF1aUZmV19jMlRhbGRzV2cydXhoSjJQSXZnXzByVzlFSDQ5TThnaEFEQ2JBb0ZPSlJtS0ZKbU8zbjBId1pHR3lIVWRrbWlPWnNvRTU5WHZQQ2hRcHNpMmI5TTU3cXVYcE0zQ3R3V1lFTkV1RUJ6N3hmU0VXaGh4azZac2poeW5ZNVdBVkxFRVc2cldmbUE4?oc=5"
+       },
+       {
+        "title": "Oklahoma Sooners lose former spring and fall camp standout to the transfer portal as December departures continue to pile up",
+        "source": "A to Z Sports",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTW1SOGdnN3Y4WmRzaFZ0cWhDRXBRNDM4RmI4WF9xUlFMLUw3cTl2bm50MG1Ec2tETWh1Rjh3U0loX3NBOVVtUWlhYVhpQm1IWUJxV0lRQ0E2WjdHZENvbVN1eEVqdnVoSC1KNmx2d2I3bFJkNjFSU2lIV1NzSTdiZGRibFp6R1BRYXhvejJUekZQUG9tbDN4ZUJmNGxBa0NRY0M3OUhzdWZGMVg4emxMdnNBSDlpWXBvQVA5WkNvRGkzdktBX1JnQVo4UGc?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "Defensive back Jeremiah Newcombe is leaving the Sooners program after three seasons.",
+      "sources": [
+       {
+        "title": "OU football transfer portal tracker: DB Jeremiah Newcombe leaving Sooners after 3 seasons",
+        "source": "Tulsa World",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcWJWWkhGYXVKY01oS2lROUNOT1dDbDAtM3Mtb3dNSTNtbWhYSTJLSHlxQTVvdGVuV1g4UVVJSmYtVndkX0hfTTV2a2lkeGxQRkdrVHlpaXpxWWhBREtZcXhZZE1lZFZxRFFMakpCdjBHQnhIZXFkTWRhTklvWnhHaTBpRW02UjlCaVVIMWVHaU9ZLUgt?oc=5"
+       },
+       {
+        "title": "Oklahoma Sooners defensive back to enter transfer portal per report",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQalV5OGxCem5RenpDckE3blBtZlEwbUtnZ2V2RlBYVjVpWGE4V3k3c0ppcC12MVhUb0NGQnNoZGlZM1hyMXRfZ25heUdxZDdOaS1BYjBYSUFjdU4wUkZRWEZkRlBoSm1FVllsUXVoc3M1R2l3ZmRTUjM2M1BjNVdlb2tQMnV5RDkyeU9wMFRLRG5OelV3ZFJwR3RWSVFiM0ZJVEJ5bF9n?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   "home": {
+    "name": "Wisconsin",
+    "rank": "#25",
+    "record": "8–4",
+    "ats": "ATS 7–5",
+    "sp": {
+     "overall": 26,
+     "offense": 73,
+     "defense": 7
+    },
+    "last": [
+     {
+      "result": "W 28–5",
+      "opponent": "vs Minnesota",
+      "opp_record": "(6–6, SP+ #84)"
+     },
+     {
+      "result": "W 42–10",
+      "opponent": "at Purdue",
+      "opp_record": "(3–9, SP+ #102)"
+     },
+     {
+      "result": "L 21–24",
+      "opponent": "at Maryland",
+      "opp_record": "(4–8, SP+ #83)"
+     },
+     {
+      "result": "W 31–10",
+      "opponent": "vs Rutgers",
+      "opp_record": "(3–9, SP+ #112)"
+     }
+    ],
+    "win_pct": 38,
+    "news": [
+     {
+      "text": "Wisconsin will be without a top defensive player for the upcoming Citrus Bowl.",
+      "sources": [
+       {
+        "title": "Wisconsin Football Will be Without a Top Defensive Player in the Citrus Bowl",
+        "source": "Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbjlvaXc0Mm92enBzTF96dUVOSjI1MTJBRm9rZmlmeUpRUk1iZjFkSmU5THNXeTRLMGU0ZHVtUzIwVGt0R0xoSUdxc2I3eTg0REZPWERMaHFOR2RybGpIdjIxQ05Wb0FpbWp0RnF0dExvdHpqMTJidVR0LVQ4VXJvSW90M2F4d1dEQVcxbE9USWwzQ2hUeWFoeTl2Vk53MFNYSDlYc0EzY2pDVDRJb1o1MEZ6SWJ6aGNGVl9GOTNqUQ?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "A star Badgers player will not participate in the bowl game as he prepares for the Senior Bowl.",
+      "sources": [
+       {
+        "title": "Badgers star heading to Senior Bowl, won’t play in bowl game",
+        "source": "Bucky's 5th Quarter",
+        "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOMy1PdUtEOUJ5MVhtM3EwNzYyRTdyTG05dHNHbi1ualVuaE0tQ05fS2s4UlM0UWpFdnJWTVdnNDdoN2ctSzdpUHpveHBKM3FaZVZQTDJndmVwUVFScHhQbF8wbGFTb0xCVXh3b1o4UWI0dTllMVNFTlB3SV9JRTgtQlFCb1BLQkpmekF1ZHJjN3dwVTVoYjRUbnRiZEVaTHVXYlJydVhyUlJLTWJORWJqTmNNbnF3WHIzS0pQNjI3bDBQR29xWnBScWxnM3Z2MGFHcF9VWW0xWjFZeVdxNjF3V2w2c0pFTWFpVU15eV90LTlZVnI2M0owWEwxSE9YZw?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "Multiple defensive players, including an experienced lineman and two linebackers, have entered the transfer portal.",
+      "sources": [
+       {
+        "title": "Early Wisconsin Transfer Portal Departure Will Create Competition at Key Spot on Defense",
+        "source": "Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYkV0VE5raGFha0VXU1NpNWxHUWtuby05Mmk5ejFhVXl2dFlPUHcxN29lY3Atc21jRjIxUEdUbDRtdmV1U2lGQ043MVhpNXJaNVZ6b1A3cU1DWVdYc3IybDV6MloxUFhGenNhNXY5cG44dkFtQ0tDeVBtbDZIQk9acU4zUlYzcXBzTVhkRDlXSDFuV1NBM3ZqOWQyUlAyckVQYUtDa3VIQndKcFdXM2xUUUhPcEdJZUlQbmdvRXlUUlctR1BZVlA3Q29iSzB1VEU?oc=5"
+       },
+       {
+        "title": "Wisconsin Football Loses Experienced Defensive Lineman to Transfer Portal",
+        "source": "Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS1NfVFppS0dMVldqaW1YYnptSTE2ZVpvaDVmX2M2SUFpczN5YUxFRDBJTE9ubE9aOUJNaXU1YmpIMTAtY1Q4X1hWQXhVN2N0SHN4OUQ2WEdkMHZaN0Qtdm1wMEZzVEN0Tnd3a1hiajBlSXRUcU5jRWR4Z2NqRlNRMFF0QXFkeTBZNS1DY1lzdFhLTWxrYXpubGJSamRWSDVzSU8wYlZJeTlIbjY3dS13Yl80bExyWXVrUDJr?oc=5"
+       },
+       {
+        "title": "Badgers linebacker becomes 2nd to enter the transfer portal",
+        "source": "Bucky's 5th Quarter",
+        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNUkVLZ0lyQlQ2TVpMZEJiRnV4bXI5UXVCRXZRcjlNLWw2VlFIZFN1M2pBR0ZIVXd2OTFmQVVucmF5cUlGM1VIaXRXSWtVR3NoNG9OTTd3b1p1Q0VHaDhibGFMZmdEdEZJVWFPNVd5WENTNEJLdk50ZWY3a210bFdOZnBpaEFJTzNfVVlmb2N3V290WVB1WGxVQ3pfd1hFMUlLUWJHVGMzQnQyOXNmXzZGSkhUdlBDLXFqbUZyZkI5U1VCaTVzT29hNHZoTFFWMTVKcjgzY2tkU3ZBU0p6UUVtZFNzOGY2WXVmejUtWlMzUENyQQ?oc=5"
+       },
+       {
+        "title": "Wisconsin DL Dillan Johnson to Enter Transfer Portal",
+        "source": "On3",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPY3ZjNnpERlpCa0R4aHRTbWNuTjFySWE3bC1TTWtia0FkVG1HMXR2a25qbWNxaWQwUGZoTmsxNEpYT3gxR2tBSFBVU1dWWktZMldMcGZqTS1Va3g0MC1HbENVWThnWl90WVFXdWVyXzRBTE10eW5wRUhCbFhRbklyc245N05wbFNRenppY2JjbENNOXJIYTJWT3BlellFdU4zX1NpT0NLc0plV0w2cUswRg?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 401874433,
+   "anchor": "game-401874433",
+   "start": "2027-01-02T20:30:00+00:00",
+   "day": "Saturday, Jan 2",
+   "time": "2:30 PM CT",
+   "kickoff": "Sat, Jan 2 · 2:30 PM CT",
+   "neutral": true,
+   "venue": "Gerald J. Ford Stadium, University Park, TX",
+   "final": null,
+   "spread": "Memphis −7.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "Forecast not out yet",
+   "flags": [],
+   "away": {
+    "name": "Memphis",
+    "rank": "",
+    "record": "8–4",
+    "ats": "ATS 6–6",
+    "sp": {
+     "overall": 38,
+     "offense": 15,
+     "defense": 90
+    },
+    "last": [
+     {
+      "result": "L 31–35",
+      "opponent": "vs Temple",
+      "opp_record": "(3–9, SP+ #111)"
+     },
+     {
+      "result": "L 34–38",
+      "opponent": "at Navy",
+      "opp_record": "(5–7, SP+ #80)"
+     },
+     {
+      "result": "W 52–41",
+      "opponent": "at South Florida",
+      "opp_record": "(7–5, SP+ #67)"
+     },
+     {
+      "result": "W 49–22",
+      "opponent": "vs Army",
+      "opp_record": "(7–5, SP+ #77)"
+     }
+    ],
+    "win_pct": 71,
+    "news": [
+     {
+      "text": "The upcoming First Responders Bowl is considered critical for the future of quarterback Air Noland at Memphis.",
+      "sources": [
+       {
+        "title": "Why First Responders Bowl will be critical for Air Noland's future at Memphis",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb19pY0YtS3pSUDFRazg5aFpoRnFkTUdXTWFLVVhRTXVzRUNQWnZHdzFxS0RpZnlOb2M0YXVmellPamw3c2c4akc5bWRWRzlKOVBNeDFXLVBTUGZacWhLV1hybC1HdkViT29ub3ZjZDlsSWtlQ2l1TGJZdEVmNzFtSGFWdHNtVVVadU5kN250RjZZX3ZkQnBnbVhRVFQ5Y0h5UUE?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   "home": {
+    "name": "Louisiana Tech",
+    "rank": "",
+    "record": "9–4",
+    "ats": "ATS 10–3",
+    "sp": {
+     "overall": 68,
+     "offense": 57,
+     "defense": 70
+    },
+    "last": [
+     {
+      "result": "L 17–41",
+      "opponent": "at Georgia Southern",
+      "opp_record": "(9–4, SP+ #37)"
+     },
+     {
+      "result": "L 3–41",
+      "opponent": "at Georgia Southern",
+      "opp_record": "(9–4, SP+ #37)"
+     },
+     {
+      "result": "W 48–3",
+      "opponent": "vs Arkansas State",
+      "opp_record": "(5–7, SP+ #103)"
+     },
+     {
+      "result": "W 63–31",
+      "opponent": "vs Southern Miss",
+      "opp_record": "(4–8, SP+ #123)"
+     }
+    ],
+    "win_pct": 29,
+    "news": [
+     {
+      "text": "Louisiana Tech is currently searching for a new head coach.",
+      "sources": [
+       {
+        "title": "BleedTechBlue Hot Board 2.0: Updated Candidates for Louisiana Tech's Next Head Coach",
+        "source": "On3",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNS3BKdDNUNDNZSXZBaW9GSy1jNkx5ODR0SFg1RjRGeHNiUzhnS0lMaUU1eXRSVTdpYl90TEktVVZIVUUxenNPRHpPbWpGYmxGWmFyckdMbmhsdWJoWVVwR1RVT0ZaM1pvQURYdlUzTzZNdFdUMUFER0VfbjRWbVZraG1mZXZmaGdxOVdzWnhkUEJzN0xDUHRrcFpENWZGeFJiZHdpQUw0MEdXd01KV3huWU55RmNhNE8ySTMwWXhpcGdqdDUxM3lQcnB3?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 401923399,
+   "anchor": "game-401923399",
+   "start": "2027-01-02T21:30:00+00:00",
+   "day": "Saturday, Jan 2",
+   "time": "3:30 PM CT",
+   "kickoff": "Sat, Jan 2 · 3:30 PM CT",
+   "neutral": true,
+   "venue": "Arizona Stadium, Tucson, AZ",
+   "final": null,
+   "spread": "North Dakota State −10.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "Forecast not out yet",
+   "flags": [],
+   "away": {
+    "name": "Ohio",
+    "rank": "",
+    "record": "8–4",
+    "ats": "ATS 5–7",
+    "sp": {
+     "overall": 76,
+     "offense": 79,
+     "defense": 82
+    },
+    "last": [
+     {
+      "result": "L 31–34",
+      "opponent": "vs Toledo",
+      "opp_record": "(11–2, SP+ #49)"
+     },
+     {
+      "result": "W 35–28",
+      "opponent": "vs Ball State",
+      "opp_record": "(3–9, SP+ #130)"
+     },
+     {
+      "result": "L 17–34",
+      "opponent": "at Miami (OH)",
+      "opp_record": "(8–4, SP+ #77)"
+     },
+     {
+      "result": "W 28–20",
+      "opponent": "at Akron",
+      "opp_record": "(2–10, SP+ #134)"
+     }
+    ],
+    "win_pct": 23,
+    "news": []
+   },
+   "home": {
+    "name": "North Dakota State",
+    "rank": "",
+    "record": "10–3",
+    "ats": "ATS 5–8",
+    "sp": {
+     "overall": 32,
+     "offense": 70,
+     "defense": 19
+    },
+    "last": [
+     {
+      "result": "L 27–30",
+      "opponent": "at New Mexico",
+      "opp_record": "(11–2, SP+ #23)"
+     },
+     {
+      "result": "W 38–31",
+      "opponent": "at San José State",
+      "opp_record": "(5–8, SP+ #118)"
+     },
+     {
+      "result": "W 31–25",
+      "opponent": "vs Northern Illinois",
+      "opp_record": "(1–11, SP+ #137)"
+     },
+     {
+      "result": "W 21–13",
+      "opponent": "at Hawai'i",
+      "opp_record": "(4–8, SP+ #112)"
+     }
+    ],
+    "win_pct": 77,
+    "news": []
+   }
+  },
+  {
+   "id": 401874395,
+   "anchor": "game-401874395",
+   "start": "2027-01-03T00:30:00+00:00",
+   "day": "Saturday, Jan 2",
+   "time": "6:30 PM CT",
+   "kickoff": "Sat, Jan 2 · 6:30 PM CT",
+   "neutral": true,
+   "venue": "Simmons Bank Liberty Stadium, Memphis, TN",
+   "final": null,
+   "spread": "LSU −6.5",
+   "line_source": "DraftKings",
+   "tossup": false,
+   "prob_source": "betting odds",
+   "weather": "Forecast not out yet",
+   "flags": [],
+   "away": {
+    "name": "Iowa State",
+    "rank": "",
+    "record": "6–6",
+    "ats": "ATS 5–6–1",
+    "sp": {
+     "overall": 75,
+     "offense": 53,
+     "defense": 95
+    },
+    "last": [
+     {
+      "result": "W 38–20",
+      "opponent": "vs Kansas State",
+      "opp_record": "(4–8, SP+ #62)"
+     },
+     {
+      "result": "L 17–48",
+      "opponent": "at UCF",
+      "opp_record": "(6–6, SP+ #71)"
+     },
+     {
+      "result": "W 41–13",
+      "opponent": "vs Cincinnati",
+      "opp_record": "(6–6, SP+ #79)"
+     },
+     {
+      "result": "L 31–42",
+      "opponent": "at Baylor",
+      "opp_record": "(6–6, SP+ #40)"
+     }
+    ],
+    "win_pct": 32,
+    "news": [
+     {
+      "text": "Iowa State has hired Ryan Olson to serve as the team's new offensive line coach.",
+      "sources": [
+       {
+        "title": "Northwestern's Ryan Olson Departs For Iowa State Job",
+        "source": "roundtable.io",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRmFWTzlWYzVSeTYzN1R5d1BMV0czS1JQMk5Rbk9pajRZc0hveVlRS0VHVTJhWVVtNkdVamdBT05CUXlkOXJydVZweWQ1ekJubjU4TzJFVFV5SHFrektmbUZxSzRDM1dQeWpjSFU4NmFFU05iUWpwa0w2NVVfb0UxV1ZCcG8tRTZwNmNFbE1BY1NCTURoN2tPbTJNX2FfaEVXb2ZXWkpqaHV3MGM?oc=5"
+       },
+       {
+        "title": "Iowa State hires Ryan Olson as its new offensive line coach",
+        "source": "The Gazette",
+        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPR1BnV1QwdnZtUHJic3FjV0cwMUhVQ3VlRXByeGt3UnhoRHlTRDgzeE5YRU5GZGw3Q1VfZEJHZjVRWTJ6V2drQ01DTVU1REhLbkhZOHZTVUpfNmxuZVEtcjZnWTQ3UFlZLWlSaVE5RnRmNlkwaUFVVDRNV0tfOE9rRkptcTBsNW5IMEhrVTlvTnd1eDlvaF9rTlF1VjJJQlJ4RE43M3ZneHNYUlh6NDhxSHpjblZCU1dVLXljQ2lXbjdHYm5sbC1IYzYtRU5LS2p5Nllqd3lvVzhQV3pkS0NRT1RzM2ZNNlhsS0dMdkk2am9FUFRRdE1YNk5CTlN1YWx4?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "Jimmy Rogers has hired a new staff member to replace Jake Thornton.",
+      "sources": [
+       {
+        "title": "Jimmy Rogers Hires Familiar Face To Replace Jake Thornton on Iowa State Staff",
+        "source": "Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWW1DaEJCb3NjSm5fU2tEanVMbGstTWNTU0xtNkktX1h3NXhyc2lTZF9EMlJhQ0JqZ090X0hjQkhhdC1ieXFnY1lFNDRKdFlfVU5yclowUFR3RUhvR2VYWm5zX2ZOREE1ci0zd0JWcmFyekR3RXNRM0thb3RheTBhYWpzSkRHNFdDdFg5VjBWNmYwWGNzUHA5d1FucldyU09telVrVlM5ZklRV3VjVEMxMzdIUUFiZ251NGZFa3JfRTRNUQ?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   "home": {
+    "name": "LSU",
+    "rank": "",
+    "record": "7–5",
+    "ats": "ATS 5–7",
+    "sp": {
+     "overall": 14,
+     "offense": 23,
+     "defense": 6
+    },
+    "last": [
+     {
+      "result": "W 25–10",
+      "opponent": "at Arkansas",
+      "opp_record": "(4–8, SP+ #96)"
+     },
+     {
+      "result": "L 13–27",
+      "opponent": "at Tennessee",
+      "opp_record": "(10–2, SP+ #8)"
+     },
+     {
+      "result": "L 21–22",
+      "opponent": "vs Texas",
+      "opp_record": "(10–3, SP+ #9)"
+     },
+     {
+      "result": "L 13–31",
+      "opponent": "vs Alabama",
+      "opp_record": "(9–3, SP+ #6)"
+     }
+    ],
+    "win_pct": 68,
+    "news": [
+     {
+      "text": "LSU quarterback Sam Leavitt is expected to play in the Liberty Bowl despite rumors regarding an offseason departure.",
+      "sources": [
+       {
+        "title": "LSU QB Sam Leavitt expected to play in Liberty Bowl amid buzz about offseason split",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNb0NoX3BDdExHVmFkUHczanhveS1mdDJ6T0k2Nl9McGhJeGNCRU92OU56QXZhZ2xrVkR3Tkl4d3NWWlpwVjVDMkFUM3JXYVRfYUNwSmM3MnZVTnd0dW1YY1ZMSi1IQk1RcHBoSVB6Y3hfTmNFOTdncklQc2o2ODh4T0tkTkszMG4xaTQ5VzZ3TFpBbjhuRFNIbQ?oc=5"
+       }
+      ]
+     }
+    ]
    }
   }
  ]

@@ -1,5 +1,12 @@
 [
  {
+  "file": "2026-postseason-01.json",
+  "season": 2026,
+  "season_type": "postseason",
+  "week": 1,
+  "label": "2026 \u00b7 Bowl season"
+ },
+ {
   "file": "2026-regular-15.json",
   "season": 2026,
   "season_type": "regular",
