@@ -3,9 +3,9 @@
  "week": 1,
  "season_type": "postseason",
  "title": "Bowl season",
- "generated_at": "2026-12-17T13:55:38.234904+00:00",
- "generated_label": "Thu, Dec 17 at 7:55 AM CT",
- "news_status": "73 of 74 teams checked",
+ "generated_at": "2026-12-18T18:01:51.131525+00:00",
+ "generated_label": "Fri, Dec 18 at 12:01 PM CT",
+ "news_status": "74 of 74 teams checked (3 had no new headlines since the last run)",
  "sp_teams": 138,
  "games": [
   {
@@ -279,11 +279,11 @@
    "neutral": false,
    "venue": "FAU Stadium, Boca Raton, FL",
    "final": null,
-   "spread": "UConn −2.5",
+   "spread": "UConn −1.5",
    "line_source": "DraftKings",
    "tossup": true,
    "prob_source": "betting odds",
-   "weather": "72°F · Wind 15 mph · Rain or snow 10%",
+   "weather": "71°F · Wind 15 mph · Rain or snow 18%",
    "flags": [],
    "away": {
     "name": "UConn",
@@ -317,8 +317,19 @@
       "opp_record": "(6–6, SP+ #54)"
      }
     ],
-    "win_pct": 54,
-    "news": []
+    "win_pct": 51,
+    "news": [
+     {
+      "text": "The Florida Atlantic Owls face coaching changes ahead of the Boca Raton Bowl game against UConn.",
+      "sources": [
+       {
+        "title": "UConn vs. Florida Atlantic Prediction: Can the Owls Overcome Coaching Changes To Win the Boca Raton Bowl?",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN2ZaVXVNWVlsaFVjWXBDcEx2eWdiWGs5SDllbDBOYW5JTDhwWGZ5cmxBOU50WVJWdG8yNWtURWZQWjlSWHFtVzRxdGFJNjNJc3lzeTNNU0tvYTJsU18xY3RFQVpDSU90NE84MDZUSUtoUDZlaUFBLU9sVGtTUkRKSzFYQ18tSjQxcklRXzdXTzdtb0Y2QXN4MXBJb1h4d2lnb0ZkcA?oc=5"
+       }
+      ]
+     }
+    ]
    },
    "home": {
     "name": "Florida Atlantic",
@@ -352,7 +363,7 @@
       "opp_record": "(11–2, SP+ #58)"
      }
     ],
-    "win_pct": 46,
+    "win_pct": 49,
     "news": [
      {
       "text": "Shannon Dawson was introduced as the new head football coach for the Florida Atlantic Owls.",
@@ -377,11 +388,11 @@
    "neutral": true,
    "venue": "Raymond James Stadium, Tampa, FL",
    "final": null,
-   "spread": "Alabama −16.5",
+   "spread": "Alabama −14",
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "57°F · Wind 6 mph · Rain or snow 3%",
+   "weather": "71°F · Wind 6 mph · Rain or snow 0%",
    "flags": [
     "Alabama: ranked #13 (CFP)"
    ],
@@ -417,7 +428,7 @@
       "opp_record": "(9–3, SP+ #27)"
      }
     ],
-    "win_pct": 17,
+    "win_pct": 18,
     "news": [
      {
       "text": "Alabama will be missing 10 to 12 players for the Gasparilla Bowl matchup against Cincinnati.",
@@ -436,6 +447,26 @@
         "title": "Alabama will be missing starters against Cincinnati Bearcats",
         "source": "Yahoo Sports",
         "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPckdCUU9sTFhjbGdHSXRQOGxDTTVqR015VXZqd1ZPYjBoRDRPamRVRFZnZTFnR3VocXpMWG05UmRSbTZvV1o2T0pFRXJPNG5LbXdqWXF3dEFTZzNMVXB2VVlCTjk2X2FENVBzWjQxMnVhMkRBTnQ0WFZWV1Roa0x0QTRiOE1Fb3Vlc25LYUlkUGI1T1RodVltSFFlR3F2UmcxdkRHR1FMSUI5NmxnR0E?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "Jay Hill is the new head coach for Cincinnati Bearcats football.",
+      "sources": [
+       {
+        "title": "Can Jay Hill make Big 12 climb for Cincinnati Bearcats football?",
+        "source": "Cincinnati Enquirer",
+        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQcnlLT09VNTNfSWYxSWpIX1hWc1NLeThXZEx1cERCUEJIQXRyYmExekdSU3VfaUhrLU4wb3JwV1BoSmhWMHJVckhob0YwWHpNRk8tTmlEclVSbVJfUlNlNy0xYUlNNnhPRmhMZXZ4NHZQMDcyR2piS1FqMFZfeWU0dVJEMnEwaHlKZGVxdHBBajhSbVljSmM0enRUN2ozODJMdFpMdWUxVWRTYzVyUEU2d1VRUXVGcllsZGhGWm1rcklRSTYyWW1mdVRldjlya25pbjYyaUpmaC1NYzNQT0hfb250Y2Nxdkd1eEx5Mg?oc=5"
+       },
+       {
+        "title": "New UC head coach Jay Hill talks Bearcats football and more",
+        "source": "USA Today",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVEZlMnZVRFFNMU56Sjl5Um1lUTcyNVNEbVo1eFIxMmV4Vk90aGFDejR5WUtSX0dsVUlTbTVUN0lEUmpvdVZyTjdYa3J6Q3QyNDVNTHQ0OFdDRXBmUnZBWnV6X2F5WkxjXy1NUjFqM1BRYkpHVHFBWGw2RkVhaGxZdnktRC1rV0FtX2loMlZPbzRQMkRXWVNfMUNDRmMyYkE1V01HajJzTS1pT0dnUUp3Zno1Skg5azRKaXlZVEFBTHctOVZlUmd5YUdEMThQU0pxZmYwSkxBeW4yVzFHTFJHeXJWR295QQ?oc=5"
+       },
+       {
+        "title": "New UC head coach Jay Hill talks Bearcats football and more",
+        "source": "Cincinnati Enquirer",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWi1xcUVndWxtT0xyb19VV3I5dWYxQ1JuZ1hXNmt5SnpEVWZwa0VXcDQ4d0plSFRSSmZsOC1Xc3doVjcxNHllTE9GOU9nbld0bmRGY1JEczhROGJqNWVTd1Z5clFUdURWdGVnNGItVVlFTWl2aWhud2lnQVpDVHlNUy16TUJQaUc3cmlSTFhOangwUms4ZEdNaEw4ckY3a3B6S3lYem1TT3UzZ0Q4dlhpMzRjZ1ZPMHVxVnM0WHh6YkF6SmNVSDFSZ2d1LWNRM0pWQ1J6eUtMOWtIQ3dQLU44Wl9ncjJncnQy?oc=5"
        }
       ]
      }
@@ -473,7 +504,7 @@
       "opp_record": "(7–5, SP+ #14)"
      }
     ],
-    "win_pct": 83,
+    "win_pct": 82,
     "news": [
      {
       "text": "Alabama will be missing starters against the Cincinnati Bearcats.",
@@ -532,7 +563,7 @@
    "line_source": "DraftKings",
    "tossup": true,
    "prob_source": "betting odds",
-   "weather": "40°F · Wind 2 mph · Rain or snow 0%",
+   "weather": "38°F · Wind 1 mph · Rain or snow 0%",
    "flags": [
     "Indiana: ranked #9 (CFP)",
     "BYU: ranked #8 (CFP)"
@@ -570,7 +601,28 @@
      }
     ],
     "win_pct": 52,
-    "news": []
+    "news": [
+     {
+      "text": "The weather forecast for the Indiana-BYU game is taking shape following some controversy.",
+      "sources": [
+       {
+        "title": "Indiana-BYU Weather Forecast Takes Shape After Controversy",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTXJTSVVBbE5hbGJWRVRET0dxRjctT0VfLVhNQTZINkRmaHQwckFNN3JTa19XM2VGMVRhYUIyek1HTjlJanhGY2Mtbk14RnJveGlZNEVUdUZra1A4bzBmTVNpUFNqRDdfSGV1YVFRS0N5ekRBMGs1dEVuRTZhakxwTEdadVZPMGlpSUxQU29aZGNDRzhTMkhLTjZ4Y0x3ckI2NWc?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "Curt Cignetti stated that Josh Hoover is 100 percent entering Indiana's CFP opener.",
+      "sources": [
+       {
+        "title": "Curt Cignetti Says Josh Hoover is '100 Percent' Entering Indiana Football's CFP Opener",
+        "source": "Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSVV4UXdndGh2d2RHYjRIbFNTVmxER0dUU3VjTFZkc0tEMXRLRTgtMkJvdnJXd1FHSTZDZ0xHTDZfMWF1dXNBTFdwdHgteGlsajgtUEhZRnhBZ0d1RUg0ejNCR0lSdGVWWXZSZ2RRalF2X0tJc1U4c25FeVY0a2dYTGFlQm0wamtpOEEyRE5SdDJsanBJbUlqU1ljdU9ITEhpQmlxZ1NrRmw0aGVBeVdsR0lQempZN3o3Sk8yY1Q3YlMtTDNO?oc=5"
+       }
+      ]
+     }
+    ]
    },
    "home": {
     "name": "BYU",
@@ -629,11 +681,11 @@
    "neutral": false,
    "venue": "Neyland Stadium, Knoxville, TN",
    "final": null,
-   "spread": "Tennessee −4.5",
+   "spread": "Tennessee −4",
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "40°F · Wind 3 mph · Rain or snow 0%",
+   "weather": "38°F · Wind 7 mph · Rain or snow 0%",
    "flags": [
     "Iowa: ranked #11 (CFP)",
     "Tennessee: ranked #6 (CFP)"
@@ -766,11 +818,11 @@
    "neutral": false,
    "venue": "DKR-Texas Memorial Stadium, Austin, TX",
    "final": null,
-   "spread": "Texas −18.5",
+   "spread": "Texas −17.5",
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "62°F · Wind 3 mph · Rain or snow 0%",
+   "weather": "61°F · Wind 4 mph · Rain or snow 0%",
    "flags": [
     "Boise State: ranked #21 (AP)",
     "Texas: ranked #5 (CFP)"
@@ -807,8 +859,19 @@
       "opp_record": "(7–5, SP+ #44)"
      }
     ],
-    "win_pct": 12,
-    "news": null
+    "win_pct": 13,
+    "news": [
+     {
+      "text": "An injury report lists who is out for the Boise State and Texas College Football Playoff first-round game.",
+      "sources": [
+       {
+        "title": "Boise State vs Texas injury report: Who’s out for the College Football Playoff first-round game?",
+        "source": "Diario AS",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTUVHSmJ5WFNqRkhsQWJOaGZCMjNhTkJhdUNwVGVDUGV2YWtBeDh4N0NJTHp5Z3hfeGJRX1hxdEJ5YjVvWWZPaExFMmdNYS1zUlJ4Zm4tbm5YVldHWUFmTGpCamR0bWVxYUo2WmdjdXdSZTJEelgzTExzV1FqcnJpN1RJM0RUaW9aTXhsYnNKZFJmTFBWamNIRDZnSWNtSTNyR0FyMXEtSXV2b1o3QU44MFVHZjY1LUFiZjYtSFl2TkY4Q193V3fSAdoBQVVfeXFMTVAzdC1aekFoal9GMnBGT2Eyc2xyOFdRYV9ObkpNajEyT1BhYnN1bC1vY0NkcGRmMF9KTWhqVDBEd1BVZ0JwZXNhWTZidVNIckUzWXRqemNGU3FncE1tTDlGWXMyQ3pMbEkxLWwxZm1LMURhVXEyMF9CZEU2aVlURTFuVVF4bnRKRUZ6ejNhdzA4cENZV1RuaUpFN0dQUl9ZaWdrWEVEUWpqQVJNaDMtSWdzSk1Ya3EtZGcteVdDYm1SMkpiYkRsRW5MMUxyWW1odkFING81RE9hOEE?oc=5"
+       }
+      ]
+     }
+    ]
    },
    "home": {
     "name": "Texas",
@@ -842,7 +905,7 @@
       "opp_record": "(7–5, SP+ #14)"
      }
     ],
-    "win_pct": 88,
+    "win_pct": 87,
     "news": [
      {
       "text": "Hollywood Smothers is ruled out for the upcoming game against Boise State.",
@@ -892,11 +955,11 @@
    "neutral": false,
    "venue": "Hard Rock Stadium, Miami Gardens, FL",
    "final": null,
-   "spread": "Miami −8.5",
+   "spread": "Miami −7",
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "67°F · Wind 15 mph · Rain or snow 1%",
+   "weather": "60°F · Wind 6 mph · Rain or snow 0%",
    "flags": [
     "Texas Tech: ranked #10 (CFP)",
     "Miami: ranked #7 (CFP)"
@@ -933,7 +996,7 @@
       "opp_record": "(8–4, SP+ #24)"
      }
     ],
-    "win_pct": 26,
+    "win_pct": 29,
     "news": [
      {
       "text": "Texas Tech faces a potential forfeit if quarterback Thomas Castellanos plays in the upcoming game against Miami.",
@@ -1009,7 +1072,7 @@
       "opp_record": "(7–5, SP+ #46)"
      }
     ],
-    "win_pct": 74,
+    "win_pct": 71,
     "news": [
      {
       "text": "Three Miami players have returned to practice, but two remain out for the playoff opener.",
@@ -1018,6 +1081,16 @@
         "title": "Three Hurricanes have returned to practice, but two remain out for playoff opener",
         "source": "Miami Herald",
         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRFZtSk9tSkZUR1ZnZWdGZE9NazhTcmZnNTMyMmJUYWhzYWpXUmtvU2ZoZWdEdG5oTGxxVmw1UG9rVVRxR1JwY284dEMwTUVSM3RfYlNBZENSc3NCOGZ3Sk5ZSF9ERUVIY3dpTkREdTlBYjBxeGpZSGNKZ01vaDJFYUFqR2ozbGprbHNqVklrUzNyZ9IBkgFBVV95cUxOVk9hdWRSLWw3cnFzR2oyZkNPSDBDV2Y0aWlDTnpBaHpIZndaQ3o2TUdUM21WMDU1MHVadkdwTkF3Q3Z6RmNCZTBJWGhKNGloMTJWOVdWVXA2YmUyTmlPNHlpVHNkQXZoVEk4QW5tNHlxeVQxazB1aHpMZ20ta1BSaGV5SGh6NzFNd3NRSVlIZ2VCZw?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "Miami is finalizing a deal to make Mitch Dahlen the new offensive coordinator.",
+      "sources": [
+       {
+        "title": "Miami is finalizing the deal to make Mitch Dahlen ‘Canes new OC",
+        "source": "State of The U",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOamNKSXJsMjVwQ1pTNkZHSmV6VnNsQTdBRkFORFB1c2hxUHRPNVRacU11MkpuT3dITGNDRnJMSlJtanZaVDVoa1JMRFExLWFRQWY1S1BKQldXSldfUURtRlR3UTJCUWdTdmhkUTJNRDQ4SmlNNDI1cUtnbnNfMFRTX1M0dDg1aGFYdWgyZTRCR2FUZ0NEeWk2eXEtdkVZM0FpRjROdGl4NnZFby1ZbURNakRzVTBSazNxOTc1Rldfcw?oc=5"
        }
       ]
      }
@@ -1034,11 +1107,11 @@
    "neutral": true,
    "venue": "Brooks Stadium (SC), Conway, SC",
    "final": null,
-   "spread": "App State −6",
+   "spread": "App State −6.5",
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "55°F · Wind 8 mph · Rain or snow 0%",
+   "weather": "53°F · Wind 6 mph · Rain or snow 0%",
    "flags": [],
    "away": {
     "name": "App State",
@@ -1072,7 +1145,7 @@
       "opp_record": "(5–7, SP+ #101)"
      }
     ],
-    "win_pct": 66,
+    "win_pct": 68,
     "news": []
    },
    "home": {
@@ -1107,7 +1180,7 @@
       "opp_record": "(4–8, SP+ #120)"
      }
     ],
-    "win_pct": 34,
+    "win_pct": 32,
     "news": [
      {
       "text": "Middle Tennessee enters their upcoming game against UAB on a three-game losing streak.",
@@ -1116,6 +1189,16 @@
         "title": "Middle Tennessee faces UAB on 3-game skid",
         "source": "Yahoo Sports",
         "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPekRieVNKN2NyTFNWdWVyOFlWWjMyVWVMdnVUU19ydC1uazZhbV9aNDg4dGxiZkFEc0RkWDg0VTI0V2g3c0ZMRVFZR1NyYUJUM3Naa1l0UzJiNDNvdGtYcWs0RnQ1OHZ0c214WDRPMGc4NWJGa1NhM20xT2hWd29Va0ZiUmJVUjRXWjZDQUFGVmJPNFpHTE5mZnl3NUhsckdXUGhn?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "Middle Tennessee plays with a new quarterback under coach Derek Mason in the Myrtle Beach Bowl.",
+      "sources": [
+       {
+        "title": "Can Derek Mason, MTSU football win Myrtle Beach bowl with new QB? Our prediction",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVFBMZTh5YW9qaUpsRmlJUUR4eTZpWDhjTVA2TXFzUjdOSy1qZVBlTEt6TzlLaGdtWUM4Ny00Rzdfei1pTi1sMHZRTHVtWUdWdVRvNmhKbEFvUlpIaWVscVFMaktjdEVkbjRHM3Y3bVBxWnFmSXlOaDdJQTF0cU9DYUpNU2NWaC0zZDlTd2o4SElfaTdqdWMtSXNDSQ?oc=5"
        }
       ]
      }
@@ -1136,7 +1219,7 @@
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "35°F · Wind 3 mph · Rain or snow 19%",
+   "weather": "36°F · Wind 15 mph · Rain or snow 15%",
    "flags": [],
    "away": {
     "name": "Western Michigan",
@@ -1170,7 +1253,7 @@
       "opp_record": "(3–9, SP+ #127)"
      }
     ],
-    "win_pct": 22,
+    "win_pct": 21,
     "news": [
      {
       "text": "Brian Kelly has been introduced as the new head football coach for Western Michigan.",
@@ -1251,7 +1334,7 @@
       "opp_record": "(7–5, SP+ #44)"
      }
     ],
-    "win_pct": 78,
+    "win_pct": 79,
     "news": [
      {
       "text": "Texas State quarterback Brad Jackson is currently facing a decision regarding a potential transfer.",
@@ -1367,7 +1450,7 @@
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "76°F · Wind 9 mph · Rain or snow 17%",
+   "weather": "69°F · Wind 10 mph · Rain or snow 19%",
    "flags": [],
    "away": {
     "name": "Toledo",
@@ -1401,7 +1484,7 @@
       "opp_record": "(6–6, SP+ #109)"
      }
     ],
-    "win_pct": 23,
+    "win_pct": 22,
     "news": [
      {
       "text": "Toledo quarterback John Alan Richter plans to enter the transfer portal.",
@@ -1467,7 +1550,7 @@
       "opp_record": "(5–7, SP+ #101)"
      }
     ],
-    "win_pct": 77,
+    "win_pct": 78,
     "news": []
    }
   },
@@ -1481,11 +1564,11 @@
    "neutral": true,
    "venue": "Independence Stadium, Shreveport, LA",
    "final": null,
-   "spread": "Washington −6",
+   "spread": "Washington −8.5",
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "65°F · Wind 6 mph · Rain 39%",
+   "weather": "59°F · Wind 6 mph · Rain 84%",
    "flags": [
     "Washington: ranked #22 (CFP)"
    ],
@@ -1521,7 +1604,7 @@
       "opp_record": "(5–7, SP+ #82)"
      }
     ],
-    "win_pct": 33,
+    "win_pct": 28,
     "news": []
    },
    "home": {
@@ -1556,7 +1639,7 @@
       "opp_record": "(7–5, SP+ #29)"
      }
     ],
-    "win_pct": 67,
+    "win_pct": 72,
     "news": [
      {
       "text": "Sophomore EDGE Devin Hyde will enter the transfer portal.",
@@ -1629,7 +1712,7 @@
       "opp_record": "(7–6, SP+ #103)"
      }
     ],
-    "win_pct": 56,
+    "win_pct": 58,
     "news": []
    },
    "home": {
@@ -1664,7 +1747,7 @@
       "opp_record": "(4–8, SP+ #120)"
      }
     ],
-    "win_pct": 44,
+    "win_pct": 42,
     "news": [
      {
       "text": "Jacksonville State quarterback Caden Creel has been suggested as a potential transfer candidate.",
@@ -1689,11 +1772,11 @@
    "neutral": true,
    "venue": "Amon G. Carter Stadium, Fort Worth, TX",
    "final": null,
-   "spread": "Air Force −8.5",
+   "spread": "Air Force −9.5",
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "48°F · Wind 20 mph · Rain or snow 4%",
+   "weather": "50°F · Wind 13 mph · Rain or snow 2%",
    "flags": [],
    "away": {
     "name": "UTSA",
@@ -1727,7 +1810,7 @@
       "opp_record": "(9–5, SP+ #59)"
      }
     ],
-    "win_pct": 27,
+    "win_pct": 26,
     "news": [
      {
       "text": "UTSA is facing lingering roster questions as they prepare for their upcoming bowl game.",
@@ -1736,6 +1819,16 @@
         "title": "UTSA aims to stay focused on bowl finish as roster questions linger",
         "source": "San Antonio Express-News",
         "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZVJpdXZBY3pSU3cyaW1JVVhnODk2R2ktNW8xY2pXTjY0TERTS1MyclZnWHhMdDVSZW1LQWozdHl5ZUQtSHl2aVpJR1Y2WXR6UWVlY2dUUTdzSXRGTUNwOVNGck4wbEhrdDNKcVR2WnZLOUJZRmpwMUFDUlBWb3E3eG01c3JfRjl2dWtBVzF2aXI3OTROVlRHRnpOMjhGWUk3eGd5OUtvQ21venRCOEtKZw?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "Zach Kittley is on the move from FAU to San Antonio to become the UTSA head coach.",
+      "sources": [
+       {
+        "title": "BACK HOME: UTSA head coach Zach Kittley on the move from FAU to San Antonio",
+        "source": "BVM Sports",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQV0xpdUprSEx5WmVFSFAxT2VPZ2tDRDV1aUw0S1hIa1VaTklSOUJrOEFxVXlRWVlld0VCR01KRUJwb1AwMm5yVHpyZXh5aTlzN3V2VXI0czkyZW4ycG52by1RVGh1M3VETTdJRWN3Vl9NZnRKTFNYSzV4ZU9mV3hibnR0VDBDelc0cjAwbVRaekN3SXIxYjVIb1B3eFVnWkExb19TQWNhUkVXMVRj?oc=5"
        }
       ]
      }
@@ -1773,7 +1866,7 @@
       "opp_record": "(7–5, SP+ #77)"
      }
     ],
-    "win_pct": 73,
+    "win_pct": 74,
     "news": [
      {
       "text": "Air Force offensive coordinator Mike Thiessen has departed the program.",
@@ -1802,7 +1895,7 @@
    "line_source": "DraftKings",
    "tossup": true,
    "prob_source": "betting odds",
-   "weather": "58°F · Wind 4 mph · Rain or snow 0%",
+   "weather": "58°F · Wind 8 mph · Rain or snow 0%",
    "flags": [],
    "away": {
     "name": "Stanford",
@@ -1890,6 +1983,71 @@
         "title": "Key Oregon State football players may not return for 2027 season. Who?",
         "source": "OregonLive.com",
         "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbENUSGpyYmhkcndtRWpGb0JERHMzdXBscm5kOXhXSXFMUVpoX2lvTGN4UzJOazZEMDlfcjRrRHR4OEw1MC1iSkhCRTE5YUt2Mk4tQzNfWjdjdEYxMGljZXV3cFRrRF9YNjFRRmdHSzFGRUpFdXd1Q3dqQW5wRGYwenlEek9mbzY2Y2hoYkhpc3NfLVAwRnRQbE8tTHBxV0VJYnc0RFU2bnJ3T2phSDhhUS1FM21rQzJuaFVaWVdjbGVSM05oVXY0Ty13?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "Head coach JaMarcus Shephard agreed to a contract extension with Oregon State.",
+      "sources": [
+       {
+        "title": "Coach JaMarcus Shephard, Oregon State agree to contract extension",
+        "source": "SuperWest Sports",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOa1dpMTFuT2JONGxCSU1KcV9KYTFpaWNkanBPd19oaldpcEVFU2JCdmxRQjJiazVFaUlrU0NtUGVrVjZiLVFuNllCOXFpcWdDWUVtOWtqU011VklrbFNCM1dqbW1zbkMtaE5kTk52Rk9MV3VieWk1Y2ZueUVyYTg1OVN6Vk81aGtiOHkzb1l0RkQ0S2NtbUJWOA?oc=5"
+       },
+       {
+        "title": "Oregon State HC JaMarcus Shephard, former Alabama assistant, signs contract extension",
+        "source": "BVM Sports",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcmg1SndQa3IxMlBKRWpqTnVHMlZrMXFnYUdjZzdfck5DRmI2Q21QTVNSY0wwMTdiZHY4Z09qME03azJDWVNOd3ZmTmZ4VWFJaGxzOE9yOTZTLTJ2ZUVObkllTUxLTmJQU3ZZNFhJbzVKY09ZMmN2UkxBdlpaeUpIWS1pbHhZNExZbzNQXzBiSW0ydEFuNFlQa2ctTEw3MzdheUNNVzkwT3Z5cmRJSjlXenB5Mk5qMGs2?oc=5"
+       },
+       {
+        "title": "Beavers football coach signs 1-year extension with Oregon State",
+        "source": "OregonLive.com",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWV9leTI4bFFnVmFUOEhZdUUzQm9VemVkTTlsVHpyN0diVEZlT0g1ZjktZmFMOFRDNjhZcnBTcVQ2TTQ2dm5hMnRCZUlfTmZuZS1nN2Fmb3I3b1RlMUFSLVAzZzdrZWtHc3FlYVBZVmRCUy1mU2VpRnJhOUpFdHhtNUNzUVBDMmRpdzhrY0pfZnhsWEU1VEVlRUNPOVJRbFh5TW9HNmxaN2NuZw?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "Oregon State's offensive coordinator Mitch Dahlen is expected to be hired by Miami.",
+      "sources": [
+       {
+        "title": "Beavers football will lose its offensive coordinator. Where he's headed",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS015SGxiSUxwU2dWWFdVb3VsTU80NFJPVmRtTkJTLWE0WHVhMWJaNXZ2ZFNzTEtiTnlVQllNZ1N2d20xcDVvZnYySXpkSkNoNFQ4UmpBSnN4ZG1RUjV4T0szZ2JtdUJfeEhMa2hWQTN4M3NkQVI0VGo2S0hOMGx2YW1RRDBfWjdabjRHTHJtUWhfZ3F4MFdJR3Bpa0VTOXo2OTJycW8xeFFPZ0w5Mnc?oc=5"
+       },
+       {
+        "title": "Beavers football will lose its offensive coordinator. Where he's headed",
+        "source": "OregonLive.com",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZUl4SkNvUUpMMTFsajhYTUdhUlBNSVhTUVd2OWhYdC0xZ0VJQTduR1BDZm9GaFRjcHo0dFBiVWpUeU1ucWZRQjdHZTN1TUVhcDU5VUZkUVR1QTNFeG9FU19zaTBGSHV1akpWZWY0MWtrTVVDVlRMY0FaVFNubHR1Wi15d3picUxRbklEUFVLNmxqemhQSlBYVlZBemFkWVBvcWVXbjNLRC1KdFBhcnc0NQ?oc=5"
+       },
+       {
+        "title": "Miami to hire Oregon State’s Mitch Dahlen as new offensive coordinator",
+        "source": "SuperWest Sports",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOa3VMdFVBaS0tUFJ2X3dzSUU5WS10cXRwbXhhWGMxdXJFY3ZDX05GMTcxSDRtQ2ZITFh0RFJyOG1lTjFsa0lyOTlHY011VndfeTVlNEMzbVYwbGJjbHhWWG1UTUl5WmhFVEdvWjJ4Y0lSVkZZQ1I4Znl4U1BxTU9FUDhOcGJlMVlxVW9qSno5dEt3WFNiU3cxRFF2WnhvOWs?oc=5"
+       },
+       {
+        "title": "Sources: Miami is expected to hire Oregon State's Mitch Dahlen as its next offensive coordinator",
+        "source": "247Sports",
+        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNWDBGRE13Q0FjLWI4U3dRSkV6TkFVTlZfUkFUbEl5dGdDZ0hKZkNHampMMm9tYVp5c2pQY2VNeDFBZzdjTHI3SXZTVkl6d3RXVWg3TzFpT2ZzN1ZCMDF3c0Izdm5NR3RpaWMzYnk3T1AwOHZkWXlpTllGcWtOT3J2Q2RfS3FZbGkxUnFyTG5FbTVVZlNmV05sank4N25LWTBlbFM2aW53YjBGTzdDNHFWZDFrNkZEZ3VQWVo5dGdiWUItVnV4ZEhOVGdMSVVJSll2aEd4czBxUENuOGwwMVN0RTB4M1cyYlZBRGhEYm05TVp5WXdLYmJjVnpXYkg?oc=5"
+       },
+       {
+        "title": "Miami finalizing hire of Oregon State's Mitch Dahlen as next offensive coordinator",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSExxVUlWZzVaSGtRM3A1UHhqVE0wMnRoV1kxMG5RSnotNUN2MXh4Uno5aVZrRjNETjRWWmZlUTVSTVNlYTN6czJWOW54bHNMZ1VtaEVzaUg0MVZ5a29aYjZRT0NYT1R2OE9MbWx2a01lWi15NXJoT3lwUUc0VVFDVVhWeFBfaklrZlA0U2RpLVY4YW9FNGtpYUVlY2lJN3lHZ0xz?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "Miami might poach Jesse Legree and Braden Atkinson from Oregon State.",
+      "sources": [
+       {
+        "title": "Miami Might Poach Jesse Legree, Braden Atkinson From Oregon State",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZDNBZWNoLWliT0tVY2RVekR6T1ZaR0I4bzJNMGdIVFFsanlNTXlHeUQxNUx1ZEdRenBEdVRiNnl0elhxUG8xeTJFZXpOMmRNQXFoYm1zNy1DVGhZZnpPQXJjbFl1aWVjVDlMdU9DM2dwUzZIY1BDeGZyVGhhMG5pV1pCaWY4VkQ3Q0JUc1NpelpqV2JyRHRhMGhJM24?oc=5"
+       },
+       {
+        "title": "Miami Might Poach Jesse Legree, Braden Atkinson From Oregon State",
+        "source": "Heavy.com",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYUU4TXlUbV9BeW1qTkszZ2gtNFp4VVg0aXJscTBBU04ydXZXWG9zX0Z3Rl8xNEdVQ3hEY2JrRW1KTlJ0NjM1Yk9YYXpmRlcwUi00N29tQk9Vc29CUjdBdzZXT29NLUZtQjBnSWctaTgycVpXWkxPYmpTd0RNa2lpV1BJQld5c05DcnB4WklyU3NGckFWdG1yenpQWG0wN1g1XzQ2MS15aU5icXluU3E3dXJBaw?oc=5"
        }
       ]
      }
@@ -2010,7 +2168,7 @@
    "line_source": "DraftKings",
    "tossup": true,
    "prob_source": "betting odds",
-   "weather": "31°F · Wind 9 mph · Rain or snow 1%",
+   "weather": "30°F · Wind 20 mph · Rain or snow 0%",
    "flags": [],
    "away": {
     "name": "Wyoming",
@@ -2113,7 +2271,7 @@
    "line_source": "DraftKings",
    "tossup": true,
    "prob_source": "betting odds",
-   "weather": "76°F · Wind 12 mph · Rain or snow 6%",
+   "weather": "77°F · Wind 13 mph · Rain or snow 10%",
    "flags": [],
    "away": {
     "name": "San Diego State",
@@ -2227,7 +2385,7 @@
    "line_source": "DraftKings",
    "tossup": true,
    "prob_source": "betting odds",
-   "weather": "38°F · Wind 14 mph · Rain or snow 5%",
+   "weather": "41°F · Wind 17 mph · Rain or snow 7%",
    "flags": [],
    "away": {
     "name": "Virginia",
@@ -2261,7 +2419,7 @@
       "opp_record": "(12–1, SP+ #2)"
      }
     ],
-    "win_pct": 48,
+    "win_pct": 47,
     "news": [
      {
       "text": "Defensive lineman Cazeem Moore is ineligible to play following a Kentucky court ruling.",
@@ -2317,7 +2475,7 @@
       "opp_record": "(10–2, SP+ #13)"
      }
     ],
-    "win_pct": 52,
+    "win_pct": 53,
     "news": [
      {
       "text": "Northwestern assistant Ryan Olson has departed the coaching staff to take a job at Iowa State.",
@@ -2342,11 +2500,11 @@
    "neutral": true,
    "venue": "Fenway Park, Boston, MA",
    "final": null,
-   "spread": "James Madison −3.5",
+   "spread": "James Madison −5.5",
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "39°F · Wind 10 mph · Rain or snow 3%",
+   "weather": "43°F · Wind 12 mph · Rain or snow 7%",
    "flags": [],
    "away": {
     "name": "James Madison",
@@ -2380,7 +2538,7 @@
       "opp_record": "(4–8, SP+ #127)"
      }
     ],
-    "win_pct": 62,
+    "win_pct": 64,
     "news": [
      {
       "text": "Quarterback Camden Coleman is facing a transfer decision following the upcoming bowl game against Pittsburgh.",
@@ -2426,7 +2584,7 @@
       "opp_record": "(3–9, SP+ #112)"
      }
     ],
-    "win_pct": 38,
+    "win_pct": 36,
     "news": [
      {
       "text": "A star safety for the Pittsburgh Panthers has announced his departure to the transfer portal.",
@@ -2455,7 +2613,7 @@
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "48°F · Wind 3 mph · Rain or snow 3%",
+   "weather": "48°F · Wind 3 mph · Rain or snow 2%",
    "flags": [],
    "away": {
     "name": "Illinois",
@@ -2550,6 +2708,21 @@
         "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdjVfSHdLTXpUQVRiTlZJcmtjcUIwOGtpLVZiX0hwM2Zub2ZXUkl6UGY3clo1VU1iVkFnVTI0YzdpRTFfNXdFTmpZbXNGSjVIX2ROVG8yRVcwOEcwWTdfdVk2VkFTdkdRSHpkNF9tVWl1dFJQX1ZPWF9HOFQxTUVsSDRBc05KVkFHY1k5Y0Q1bWktT0FCWk16MmxRVGc?oc=5"
        }
       ]
+     },
+     {
+      "text": "A key North Carolina offensive playmaker has entered the transfer portal.",
+      "sources": [
+       {
+        "title": "Key North Carolina Tar Heels Offensive Playmaker Enters Portal",
+        "source": "roundtable.io",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNFRyQTdxWm54U2thYmFEN2JvRUdjdUVKZFZrVDR6ejFlTnFIZmxTNzhaa0UyNVRVVWMxaHNJRGllSENkWVJseUJHZENPNEhaQVQzMXZ6THNfMkZ6Y0Z3VU5zU2JnWXl1bllkcDUwZFpXYno5NGNGaG1iVWgwTU1LWnFtM0hCdFdUbVo1bWdzNkpOYTdOQWxyR3RjaE5TMEZZSTh5Q2drLVlpMkVUM2hwaHU3ZENyaDR6LXlObA?oc=5"
+       },
+       {
+        "title": "Key North Carolina Tar Heels Offensive Playmaker Enters Portal",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVlVRa1dkLWFPbi01TjdLazRRNnN3cC1JNnlVQW5aZEpOUnZjSlBibG9memwzOF9zaldvS1F1aGx6NWUwQmFvLWFNalNMLTlwRGFKZkUyX0kyeUtJaVV5VmprS2h5Y0RWajJCZkxERVNFUDdlclJZVkYxcWk5djJFSFRkZzBkYWNMcXpkTkdIb2M3M3NoX0htZHF3?oc=5"
+       }
+      ]
      }
     ]
    }
@@ -2568,7 +2741,7 @@
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "52°F · Wind 4 mph · Rain or snow 3%",
+   "weather": "52°F · Wind 6 mph · Rain or snow 2%",
    "flags": [],
    "away": {
     "name": "Marshall",
@@ -2662,11 +2835,11 @@
    "neutral": true,
    "venue": "Mountain America Stadium, Tempe, AZ",
    "final": null,
-   "spread": "UCF −3.5",
+   "spread": "UCF −3",
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "67°F · Wind 3 mph · Rain or snow 0%",
+   "weather": "65°F · Wind 7 mph · Rain or snow 0%",
    "flags": [],
    "away": {
     "name": "Minnesota",
@@ -2777,6 +2950,16 @@
         "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdDlGT2JHSEhZRlJWX1VSRDVHTXZLVVRqV2EtbVZPY1dCcXphOGQ0RThmQ0hfV2JVLS1DNG1hdTRtSGlldnZlbXVIb2RicWRBZU1YcVo2Mi1Wc1ZQd19wODVrX2tXdTkxMjJRV2djc0FkckdKd1czMFpWckZuR2s0X0N2bGluMEhEclQzMUVlZ3J0eExEYnhv?oc=5"
        }
       ]
+     },
+     {
+      "text": "Lewis Carter has returned from injury and is set for a strong finish in the bowl game.",
+      "sources": [
+       {
+        "title": "Back from injury, UCF’s Lewis Carter set for strong finish in bowl game",
+        "source": "Orlando Sentinel",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZGtWV21Kb1hZTUxEX2hsZGZzbVQtN2xlQkdxbXBlcGN5bk95eDY1UmNKRy15aGdKZC1IazFQcHJqcmVFcnM4V3ZRamg0Sll6TnRFMHNGNW95UVR5UkcyVVJjVVk5SjBZZTJrZ3VaelZwS3hrMGVub2hfWl96RmlfSGgyX1VQRGxBWVQwQnFHVTNZOWphdWlQaElaMkZVemZnWGsxcEVIWi1Bd3J6WWNVaE5vVERSMWMzYU9ROHNkWFkxV1VQRjdOOFdfY1pfV0k?oc=5"
+       }
+      ]
      }
     ]
    }
@@ -2791,11 +2974,11 @@
    "neutral": true,
    "venue": "Navy-Marine Corps Memorial Stadium, Annapolis, MD",
    "final": null,
-   "spread": "Virginia Tech −3.5",
+   "spread": "Virginia Tech −2.5",
    "line_source": "DraftKings",
-   "tossup": false,
+   "tossup": true,
    "prob_source": "betting odds",
-   "weather": "47°F · Wind 2 mph · Rain or snow 7%",
+   "weather": "44°F · Wind 6 mph · Rain or snow 11%",
    "flags": [],
    "away": {
     "name": "Army",
@@ -2829,7 +3012,7 @@
       "opp_record": "(9–3, SP+ #56)"
      }
     ],
-    "win_pct": 40,
+    "win_pct": 42,
     "news": []
    },
    "home": {
@@ -2864,7 +3047,7 @@
       "opp_record": "(7–5, SP+ #42)"
      }
     ],
-    "win_pct": 60,
+    "win_pct": 58,
     "news": [
      {
       "text": "Virginia Tech is preparing for the Military Bowl while addressing questions regarding their defense.",
@@ -2890,6 +3073,16 @@
         "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxONG1FRjNDZXM4RG1QeXZJSXVHUlJLVGNtbFYzWVBUZFVPaTBObjZIZjlhZWZfNV81V1VYc1ZXYnlsenBaellJck5SR1BkSjRHeVBNTUdpZFhpdDJmQmlRWkRfakpLNVBiX09nVUJBUmMwd0o5SE1ENElwTDRheWFZalo3RUhzanBld0ctYVhxeGxCejhvRTloU0ZMYWNUUU9WQ0RSemtlWWFLbW5ORUZ1bFNhSWxKeWU3cHVTU0JsUG1XNzB0YzJyMGVIdWw5ZThlZTJwSE5CQjE1S2tDcWVkUEpnazJFeDAxNUZV?oc=5"
        }
       ]
+     },
+     {
+      "text": "Five Virginia Tech players will not play in the Military Bowl.",
+      "sources": [
+       {
+        "title": "Virginia Tech football: 5 players won’t play in the Military Bowl for now",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSVF6bHZiVy11SHpJd3JCZkdWeGhNb2hiQkJLZEdBazdtQnIyX1NncElQN24ycXpndlJtbzg2MU5FbFZHSWlLd1lUcFlSV296UXE0M21RZ1J5azloUXVGMmJ2OEN5MkNyb2tRQXp3b01qY1NJUjZfRFpOdHZlLW9YTzFvZmhUQ3c3WmhLRTBLenBxZVVPQ0VsV3lnVElvVU0?oc=5"
+       }
+      ]
      }
     ]
    }
@@ -2904,11 +3097,11 @@
    "neutral": true,
    "venue": "Snapdragon Stadium, San Diego, CA",
    "final": null,
-   "spread": "Arizona −4.5",
+   "spread": "Arizona −5.5",
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "66°F · Wind 8 mph · Rain or snow 7%",
+   "weather": "71°F · Wind 6 mph · Rain or snow 12%",
    "flags": [
     "Arizona: ranked #16 (CFP)"
    ],
@@ -2944,7 +3137,7 @@
       "opp_record": "(5–7, SP+ #80)"
      }
     ],
-    "win_pct": 36,
+    "win_pct": 34,
     "news": [
      {
       "text": "Multiple Duke football players are being identified as potential candidates to enter the transfer portal.",
@@ -3005,7 +3198,7 @@
       "opp_record": "(5–7, SP+ #64)"
      }
     ],
-    "win_pct": 64,
+    "win_pct": 66,
     "news": [
      {
       "text": "Arizona is actively monitoring the transfer portal for both incoming and outgoing players.",
@@ -3054,7 +3247,7 @@
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "62°F · Wind 7 mph · Rain or snow 5%",
+   "weather": "54°F · Wind 4 mph · Rain or snow 12%",
    "flags": [],
    "away": {
     "name": "East Carolina",
@@ -3144,6 +3337,31 @@
         "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUDUxRnhibm85VVViMDV0SW5LSUV5RFppWE9TQUNJWEs4QlBpVVV3NFFQMnF0ZzdMQnotbkdVSWNEOG1vaXdQSWE3MG16MVZOdmtIWnFVSnBlUWdVTzhqTTVhSklSa1RyVHJfVkRBUnBTYWwzRDFFV0k3eF8xc0tYblhSZGh1RThQLXJPek1WQXE1NndzajhjMW41eEs5ZGhFSVRhUVcxOG5NSVdJZGVSLU0wUFpyeDgxczk3ZFNYb1JMQQ?oc=5"
        }
       ]
+     },
+     {
+      "text": "Quarterback LaNorris Sellers confirmed he is staying at South Carolina after receiving NFL Draft feedback.",
+      "sources": [
+       {
+        "title": "South Carolina QB Sellers Reveals NFL Draft Feedback",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRlBHS2oyckJCTk91dE81UXcyMkRWNWtfb0d0YVVrX2ZBV2pvQXNSN3hGQkx0bzl6Y1Y5Vlo0b25TVUh5cjlLU056REtlYTgxaG5aTVlGVTd1THlqbU1sWTc2a19HUU9RelB6a1VRSXY1Wi1HN05ydTIwMXNIYmhTam1PUlFGbUpKLWtfaV82cW9hU1otZDFYUHJyOHRrakRF?oc=5"
+       },
+       {
+        "title": "LaNorris Sellers Explains Why Mixed NFL Draft Feedback Kept Him At South Carolina",
+        "source": "FOX Sports",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaF95aW12TkxCT0ZXc1hZME9TYnBNb3d6c2tfaWR6TXdLODVnbXM4VXFEa0ZnaFNqaXk0NVY3U3ViY1hpN3ptWkg4VC03Smp5SmRGVl9JeVlHNkU4dFprb0xZbHhua3YxSEdwa1pQd0twRHFpZG1VcVpCb0RtY0ZJRnJudE0xQWNCdnhGWVFrdm9UbE1Va2VIblYyWlJZSW9YaUHSAaIBQVVfeXFMUDNHSU4wOTdrZXQ5R3E5Y3g4WEJYelRQM1NXV3A1WDJ5SUQ5bXdncVlDVG55SFpzb2xmRFYtYWtIYnJKenEwb2M4M3pCUGZzSkVFd1QycUo4ZWg4WmFMdkdqcWZ1RDFQT1FVbnJKaWt5WTJMcW9uamgyWGdMcjZaZFhWQWtaU2NQdmVPazVtWFUxdTFiQjRMS1U5LUlWcktWM3pB?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "The offensive line dealt with an injury wave during the season.",
+      "sources": [
+       {
+        "title": "Four newcomers, a freshman tackle, an injury wave: Randy Clements held the line anyway",
+        "source": "On3",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQN3QxTWRKQU1qR0NSclBuZXNjMW1ZX05LTDdjMzFUZTRNaUVjQm1tZF92dnBRelUtczAwZllnbl8zRFlUM2pKXzk0NFp1M1Y0QkcwT0pUMzFJdE9KSTFsOHQ2RXpYMmVSYWV2cDFraktrckN4Nnh3d3QyODFwRVpFUFlraW5NWjJ2dHdudk0yVWJoT0gyZjlkZGljeTZCSENycl83TnhtWnJ1Ynd4RkI5SWdUMWxfYngxWjZkS3gxNnFqaWVCOEMzeGUwRURxLXM?oc=5"
+       }
+      ]
      }
     ]
    }
@@ -3162,7 +3380,7 @@
    "line_source": "DraftKings",
    "tossup": true,
    "prob_source": "betting odds",
-   "weather": "75°F · Wind 10 mph · Rain or snow 16%",
+   "weather": "64°F · Wind 14 mph · Rain or snow 18%",
    "flags": [],
    "away": {
     "name": "Oklahoma State",
@@ -3283,6 +3501,16 @@
         "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQclVLdC0wMDUtNXZMTllRaHhQRUxnSmJScDJaZkRpYmkzT2lud2JOQTlwOGk3aHhVN1F5bnJWczNMWk9ackpxNG5SYURWR2RnYTBRcndfNzZtek52aFFVaE9ZUTQzZ3BHcWd0NFBvOUlPMDZVdTRRdmROODFTUTVUZGFrSU1YSlVRNWRJWmRvXzRSTzBWX0MyQkhfRXdYODVUZXNvWXVMT0NWMTQ?oc=5"
        }
       ]
+     },
+     {
+      "text": "The Pop-Tarts Bowl matchup against Oklahoma State includes reports on key injuries and projected starting lineups.",
+      "sources": [
+       {
+        "title": "Oklahoma State vs. Clemson: Key Injuries, Projected Starting Lineups for Pop-Tarts Bowl",
+        "source": "Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQ1RFT0xGRG50a0h0czVqcVFHZDVoeTVJY0NkbXgtN25yTTlCNkVyNTBsckNyYy1iVzVGOG50QVhpOXRTNWM5bktHOUktTExBRDFtX2ZjbVJTdTRTdEtxSmZXYW4tMmowa2pWcmlYdlEzdUhNdDZ6dmlJWjktVEUtUWdPR3JOUVRkbXpMTFc0WWdTNjhIV3BnM3VZanBlSmVZdXFVVzlzbDdrV21aV1JGTjQyM1llX25BRUluZjlGMl93dzJjT3JDYm9B?oc=5"
+       }
+      ]
      }
     ]
    }
@@ -3338,7 +3566,7 @@
       "opp_record": "(6–6, SP+ #79)"
      }
     ],
-    "win_pct": 39,
+    "win_pct": 40,
     "news": [
      {
       "text": "Houston is experiencing coaching staff departures to Florida State.",
@@ -3379,6 +3607,16 @@
         "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPbGRDNHpnc3dZRzBBMXk2LUsyRnVndjVNR0JKc1dXREg1MWFLVm14eW9hRWJRRlpucmkyTml0TXRpeE4ybGZxUnktSWYwdFA1ZThldWh6N0xwTXdmam5BS1Zkc0NaUFR3ejFTQmNnaXJzSDZTN3Z3ODZNeklpOGN0N2d3cW5Gal84RUtOck1fcXNRU3FFQVdVQ1FXeEVWTUVlbko4WndGZWJnUVhsd0MwNXgwVnJCdjEwMEJCZGlENElsWkFSSHFsaTNnMU9wOEwwVXFJM1VCSlRZVDlGUmdkZm5JVGZEZUlQdXU5SWc5dVN3cXprMGl5VXJPamw1bU1PSVRhRmZsM3JtYmdjdWJjNklDeTFRdXBvek45ZG5IX01RVk5rSXFj?oc=5"
        }
       ]
+     },
+     {
+      "text": "Houston has made a veteran coaching hire ahead of their upcoming game.",
+      "sources": [
+       {
+        "title": "Houston Set for Homecoming With Veteran Hire",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOa3FQVk5BNEFlc0JTeDViTTRqVU44X0NHdEN0T2tKc2dEQ2p6U21DbGo2QjdBZ2RKMHpfVVdYUUtpSTNjWXNFbTVYYjhydk4zT0xmaWtKa1laTnFZRGtRamRJbFpSQU9YMVVvR1RzS3l0WEptdGdINzVXdldpS3NtWXB5cWJDZk9EX0NON0NpNGhpWlJvWGQ2T2Z6VFNtSFhsSlNF?oc=5"
+       }
+      ]
      }
     ]
    },
@@ -3414,7 +3652,7 @@
       "opp_record": "(8–4, SP+ #4)"
      }
     ],
-    "win_pct": 61,
+    "win_pct": 60,
     "news": [
      {
       "text": "Three draft-eligible Oregon stars have confirmed they will play in the Alamo Bowl.",
@@ -3464,11 +3702,11 @@
    "neutral": true,
    "venue": "EverBank Stadium, Jacksonville, FL",
    "final": null,
-   "spread": "Auburn −7",
+   "spread": "Auburn −7.5",
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "73°F · Wind 4 mph · Rain or snow 5%",
+   "weather": "59°F · Wind 14 mph · Rain or snow 9%",
    "flags": [
     "Auburn: ranked #23 (CFP)"
    ],
@@ -3523,6 +3761,16 @@
         "title": "Report: Longtime ACC OL Coach Garett Tujague Will Join Georgia Tech's Staff",
         "source": "Sports Illustrated",
         "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQc3F0b2ZEelNnaEVZcXBqaVBIWmZDUnNFWDZGeTh5ZTRLakV4WEF1ZEVob1R5ckJnZmVMbnlNTVBDUjl0ZFZXbWlVZ1RiOUdXMTltNzcxN25RS0hvUWtUSVNhSlgzRGNqczRiR3htYWJpN1FZb3o0aFJoZ1VEbnNDOFBFU0VBOFBWLV9CWUxUYUt6MjQ3UFMxNEtUN0VPYWZnV0hXWndlV1AzUUt6UE9yWUZocElURDAwNTc3ZVphaER0UHhmVmhha0tfYkt0SXpO?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "Lincoln Kienholz will remain with the Louisville football program instead of entering the transfer portal.",
+      "sources": [
+       {
+        "title": "Louisville avoided a major Transfer Portal headache by keeping Lincoln Kienholz",
+        "source": "Big Red Louie",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQenRycmtfUmFMLTIySkFobWRndWFXenphMEtGLW1mSHh4cGtxejE5UVN2QWlKTUhfcTVFNzRLN0Y1NjdvOGx4ZVlTWDQ3X3NBXzZ1Y2tXRG9ZOC1HU1k4WEN3d1VuNElUYTZnT0NlUHRWQ05JUmVjZUs1U29ESVpOcGNXTUdXcWtSWmktVE9RRmNWYy0zWVZUYXhxZG03VDc2Q1VPTUVmYw?oc=5"
        }
       ]
      }
@@ -3599,7 +3847,7 @@
    "line_source": "DraftKings",
    "tossup": true,
    "prob_source": "betting odds",
-   "weather": "57°F · Wind 2 mph · Rain or snow 12%",
+   "weather": "55°F · Wind 2 mph · Rain or snow 1%",
    "flags": [
     "Kentucky: ranked #24 (CFP)"
    ],
@@ -3635,8 +3883,29 @@
       "opp_record": "(8–4, SP+ #34)"
      }
     ],
-    "win_pct": 44,
-    "news": []
+    "win_pct": 43,
+    "news": [
+     {
+      "text": "Penn State is managing bowl game injury statuses as they prepare for the Music City Bowl.",
+      "sources": [
+       {
+        "title": "The 'S' Zone - Penn State entering critical roster-building period, bowl injury status and more",
+        "source": "On3",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPNm1hOWdsbkF6MkpxMlZjTWhYWU81dVppa0kyZ09fZEJRY0hmdTBCeGRYSUN6Z2FPT0JmUk5BR0sxZHpLcnRLbVUxV2dIX0o1NEt1ckM3ZmkxU2U1UmlnN19EeUJUUjdfRERwSzk0d0ZmaXM2emxCcF9Ba1N4ZGtkMnczMXFNc2ZGd29vQ0pUQy1ya2lDd09pcmF4eHpFUlpVWExGNnZzX21maGVVYWdIX1oxMzZmY2JBcWN5VTNxR1JLUVJjZXFEQzE3YTByNXR6Zk9oeTkwcWhvcDFBUkRXMQ?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "The team is seeking defensive reinforcements for the upcoming Music City Bowl.",
+      "sources": [
+       {
+        "title": "Penn State Needs Defensive Reinforcements for the Music City Bowl — Meet the Candidates",
+        "source": "Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZE9lRkN2UVlWaTExNnhPOF9TdHFONFUyTnUzTnItWnU4MzdjUmVUUTl5SDhlUUdMdlBnMzVuaHFBaFhIZzJzWHZDSzRJMnN1ejl1WXJldU50RXJwV0tidTlCZUNlaERldlg2aTdfeDVjSGhScXB2WEpDUVdvM1JmeXFpR1BZZGxIOWxkLUN2U1JEQ0FrbkZqWlJSR3RMNEZTMFRGeGhpOTFxa0tzcXkteU1ScmF0bnNPaEVPc1d5R2VFdzVZNFQ4LVhFdw?oc=5"
+       }
+      ]
+     }
+    ]
    },
    "home": {
     "name": "Kentucky",
@@ -3670,8 +3939,19 @@
       "opp_record": "(10–2, SP+ #8)"
      }
     ],
-    "win_pct": 56,
-    "news": []
+    "win_pct": 57,
+    "news": [
+     {
+      "text": "Kentucky analyst Adam Kleffner has left the program to join New Mexico State.",
+      "sources": [
+       {
+        "title": "New Mexico State poaches Kentucky analyst Adam Kleffner, proving Will Stein’s blueprint is working",
+        "source": "A Sea Of Blue",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVFY0QjJxUUM0WllTMGg1VUtoNmJTNUpQVU5PR3c1QThlVjhzVXdHelNLNVdMeUxXU0QzdExSdkZtbU5SYXI0OGtVSk5NQmk1WUthdGprZjJETDlCN2RRbG1KMmg4dVU4WVFJSTl1M1JIWmNsNVlkaFBwTGlDRFJxdHJFWXczY0VhaWdtYm9KdlBhZzBaeGwtZHpRRFVXSkhRZ2NMbmhWSm4wLXNEWklnU1RCMS1BZlF3TWl3?oc=5"
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -3688,7 +3968,7 @@
    "line_source": "DraftKings",
    "tossup": true,
    "prob_source": "betting odds",
-   "weather": "77°F · Wind 12 mph · Rain 23%",
+   "weather": "68°F · Wind 12 mph · Rain or snow 0%",
    "flags": [
     "Florida: ranked #19 (CFP)"
    ],
@@ -3753,6 +4033,36 @@
         "title": "Gators Making Strong Push for Duke Transfer RB Nate Sheppard",
         "source": "Yahoo Sports",
         "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN1BRQnJqbGdaOXk0SmVmRW14YjU0R2M1Vm1OYXBwYnNOUjVBS0EtQkZBTUF4UzFWSXIwUHFia0VocWdseVBOTHMtR3dkRnM5bm1JVzNpeUh6TmtSREhVb2pnVGt6dHVFS0NQMk1UQk9HV0xzRk9zNGRBaXQ3WW9pcTcxcmd1UW5xWHRWVUExbkNraTRrZWZvYkRUTks?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "Defensive end Brendan Bett has announced he will return to the Florida Gators for his final collegiate campaign.",
+      "sources": [
+       {
+        "title": "Florida DE Brendan Bett will return for final collegiate campaign",
+        "source": "Gators Wire",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVGR4M2FqWDYxa3FPUmNqSlpYSkQ2NE85aGpITmNFakZJZDJVNlVXNEVuZjVaWThaSHRHN04wdk5SQkFqOFZXQk5jUEdBU2NnUHRsQ3V1Nzd6cG5RSThJODlNZXlPcjZ1MGFKSXlpeG1Danpkbmg0d0NHZF9FMV8tWEM4YUw4RDRMdDFnVm1CVmRtLW9EMWhnTjFiODg3Q0Nnckd3Z3ZzSmxCRWhNRlRJd1U4VloyNjFHQV9Ga05qLWdzWkRBaldEUXJxbEdJTmNDNDJvRTRyN0dWLWdfdlktNV96b2trZw?oc=5"
+       },
+       {
+        "title": "Florida football return tracker | DT Brendan Bett staying at UF",
+        "source": "Gainesville Sun",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVzNHUTRlTHVIU2phWWxIV1VsQVlHdUZmVFlLVUZyZmtsLUxBd3RPNmx2Vno3a2FTQ0M4dG5QcXBaWXNnV2EzSWZIMXFyX0FCdlRJcEVoaXNSWmIxdkEyS2VWd3QtempYcXJzUnQ2OTVTUWM0YjZ1emp5WF9RbmVBMDdOUTYzWTBWcWJTX2NZRE9JNmdFX1BNQnJRd0t2alJLTTRDTGZaVTVVRG9ZcW5qTkxiQXZ5bzJibVR0UGdIVk1HWTU0TGIxeGRibnV5M0JQb3YwN1pEWVFqeXY2RE9wbg?oc=5"
+       },
+       {
+        "title": "Florida football return tracker | DT Brendan Bett staying at UF",
+        "source": "The News-Press",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQODFxYTg4a05sanU3RTU4dkhfWU11T0xpRFJETjJTSG5wNUswZTFSWE5JLWpGSFpULS1valVLZjhCT3hTVGhHbndVMVpjVUhjVmQ2LTV5R0U5WHNUdXBmMnlRdW4yWFNxQ2p6UTM3S3NSUTJOZGRLSHZiOGx2NXM4ZEl6dWU1Zk84eDFCVWRoNWhOVlFPZG1qemdmVXE2Q2xTWWtRWEhMZERUMkJCVjVBQ1RTU2pIMEZ6VURQUXBySVczYkc0a1BiSXdpODdUQjlPQldYRFZReW5lUmZQQmgw?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "Wide receiver Marquez Daniel has re-signed with the Florida Gators for the 2027 season.",
+      "sources": [
+       {
+        "title": "Florida WR Marquez Daniel re-signs with Gators for 2027 campaign",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPc1lfWnBPNFZyWHo2cDUwS202OVJjSHJZVjAyWmdoUElEaTM3T0FiSWhjRE03bHVhaXNISVRWM0p0bHMwWFh0emlKQVNmdV9Nb3JBakNpRi00dm1uMmw4ZWpsaGtiNzJDeS11T2ZIc0tpcUpMSDN5WHd4eXlUc011U2w0dDEtQU50dHRiUnVJb0NremZhcXhHYUhqQlFQdw?oc=5"
        }
       ]
      }
@@ -3849,7 +4159,7 @@
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "53°F · Wind 24 mph · Rain or snow 7%",
+   "weather": "50°F · Wind 4 mph · Rain or snow 4%",
    "flags": [
     "UCLA: ranked #15 (CFP)"
    ],
@@ -3896,6 +4206,36 @@
         "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUVNUTmkxX0g1X0UtSGZ6R1ZXdU9GY0lhWlcwZTY4c251a3RGb1NlQjJoZXAtYVBqUzhNeVVkMTFMNjgtTlgyU2NlaFpRczNCWHBNMi1iLVdOY1Z2d0xaT09Ed00tNkZ5b2lyczZvLTcxYUFEM0oteTRnYkdGNGxPOGV5cGxXMVVXRGtDcFhkU243N09HYWlNVVhScnk2Slo1MVNvV3N3a0xTb24wNHMzeE5vSEE?oc=5"
        }
       ]
+     },
+     {
+      "text": "SMU is evaluating which younger players may receive increased playing time during Sun Bowl preparations.",
+      "sources": [
+       {
+        "title": "BREAKDOWN: SMU Mustangs’ Sun Bowl PREP Opens DOORS for Future—Which Young Guys Could Play MORE?",
+        "source": "KVUE",
+        "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOYlhwU21XbGstTWl4MUo5V0x1TWNCTy1ybW5yNmRzY2NXQjIyb09WdzlWd1M2MGh4M2dsY0RBRTNkOTRwY1RHRVpmLUg0VWJzdnlKN1ZWQkN0cnhmSjJwLVBVWmp1RHJYTlRHUTYwQXZ4dVYzV0pwRXJ6bGt4VEMyRHVXYXM4REc3bTFpX21LN0ttanYwRUp1Q1F0amVaR0U2eU9tdjVQMEwzQmtjQWl1aUFXUnlzcTh0b2NKWVFwLU8wWDJjVHRiWURoRmlIMjdjRVV5QnZ1TFVGMWlXVFVTM1FaV1RtRFFHbG9oNDNwanVOc19tRkVMWWdFUU5PU2J5emt3QjZzRFZ6TFlXOGYtNEZCMld3Q3JrQXA4MGozcFY?oc=5"
+       },
+       {
+        "title": "BREAKDOWN: SMU Mustangs’ Sun Bowl PREP Opens DOORS for Future—Which Young Guys Could Play MORE?",
+        "source": "kagstv.com",
+        "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQTGw0dmE3WGdnckhIWnZNS3hiWTVNeG5rZnhVV0tlQVBfUVJ2VVNzeEVqV0JmOERiZUhmdnpjWkExMVlqblhKX29aOUlnWkNaWnRzU251S1QwMWwwa1RNY0xyMEI1Rl9zMVhjamN0dUdDX1M2cUphVC1hNGZLOEZmVkdVZmt5cDg3d2RjSnVlbTlPSW5mc1NTV2FVQ2dyZXpBMmVuQk1TQ0JDdVd2SHluY0ZrcUJFQlRWeFNWLWFUX0VsTm1KY1BWUy1UX0dUT09Hc21jblp2Y2NpaW5PdW90NlptVnE0aEZ0ZGlCZEl5ZE8yQlVvNU9yTHFGZHpFNnR4d2hyczdGSVBGUHl6YnRXQWJVZ3BzWUZfMWJrSjRYZW9panc?oc=5"
+       },
+       {
+        "title": "BREAKDOWN: SMU Mustangs’ Sun Bowl PREP Opens DOORS for Future—Which Young Guys Could Play MORE?",
+        "source": "WGRZ",
+        "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPWElsZjBnOTdpN1VLYXExRU5OZ1pZUUlTc2xQNGYwZzAxQmhMX2Y3a0dtOFNrLTFBak1nWEsycG9OX3RoVGU5OXljUkJodXJlaG1nNEN2VmdSdmw5UDNvMHpkVVhxeEEzV1VhM04yU3I4WkVFWThoOUhhODhfdmJ4Qm85OVpkSWFTUXc1ZkdaQzNSLXNyUEtWTXQ0eVg3azNjdDVja2dLVGtlQWFLQ2JEUTRQRDZqc25ZSVJJNm9LRGdJUjdOYWRZdk11TW1RbEt6TUlqMDV4MW9tc2YxdnJoNFNMM1c5amFYSFdTNlVoVHpPc1NINE94bFhiS2JUUkJnUlF3S3NNWGQxMjNDRDd5WVQ1cVJ0X0ppallRYVJFWEQ?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "The team is actively searching for a new special teams coordinator.",
+      "sources": [
+       {
+        "title": "SMU special teams coordinator hot board, fixes for Mustangs",
+        "source": "On3",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMnRtRGQyUW1ZZXRxQ29hazNzZ1J1QkJzbXp2NGFiUHduSkN3RUp6VVY3dC0xRTdfU29INlEzSnliTVFkV2hfblVCS1NZTERFbDV1SUxaTXAybS1jQ05fMk5TcEJ3cllxLVFCRXpXN1NkSVNlYmFXbkpoQURFbGI4WmxoSzdQeWhFdi1SWUt5WGtSWlZQM1B1WWJ0bWJwaWhFbGVORld3?oc=5"
+       }
+      ]
      }
     ]
    },
@@ -3940,6 +4280,16 @@
         "title": "UCLA Receives Timely Boost Before Upcoming Bowl Game",
         "source": "Sports Illustrated",
         "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObzgyWlMwZFZOZjlGVkVnM3pXT01iQUxEaTNZVXg1RmFzLUV5bDlJWWd2aGxMV1gwakxyaVR3c045b3dRMTBoN3ZYQ011MEtUU2NVM1RlUm9KemFScGxoUzNWR01zTnJackNZazJZczk0M2xzMUxycGdtNkVjZUtLeTdQdi0xWUtXbkZ2VWd5RQ?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "A UCLA quarterback has announced his decision to enter the transfer portal before the Sun Bowl.",
+      "sources": [
+       {
+        "title": "UCLA Bruins QB Announces Transfer Portal Decision Before Sun Bowl",
+        "source": "Athlon Sports",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTWpuaU5GNzJ5WGVuQ044WENieTZXYW9Ca0U0RDZOMzkzSFpLOXFrVGhMeXZrOEdzLWlrSGRyRUppMTVHMmk0YVgteEtPVHFpZEk3a2xuNnRYMTFfMXdXVmJvalJrMWJzTlNCLWd4VEZORW1mREFDNzV2MWVNdXhuVTVTamQxa3lQbEZSS0tPNU1GOXAxd0tFcUo0SEVweF9XMjVR?oc=5"
        }
       ]
      }
@@ -4008,6 +4358,16 @@
         "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNDg0cjNLc0lQeFg2eXRGS3B3MVJTUGhpQXYtbm5WMTVWemRDNjFmWWxQeW9YcjZhWl9zZTZJaUdJclNyMVY0ME9JRlFSVWRLZ3BoUDBLZ2FEakxxZlVyWGdFMlZkQTdLSHhjdVcwWFJsbk9YLTExUlJTNnpTRk1wTDhMcktJaVdDU3dSY0I5TmtUNFUyWmxnOVp4eDVDLXJKa1diMUp6N0h3XzZyX3Y1eUlYRmw1aGk3?oc=5"
        }
       ]
+     },
+     {
+      "text": "A USC cornerback has entered the transfer portal.",
+      "sources": [
+       {
+        "title": "One USC Cornerback Presented With Golden Opportunity Trojans Transfer Departures",
+        "source": "Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUTdwYmlvYzBTMGFGX0w1V1RUT2NxUVhWdVM5MERWWmVZbGxTVnJJWVE3aC1tRUFJeWh1TGZkMkVBbUZvT0N5VHBqb3BPQlFSUG01cnJhdThiRFlvaUhLbVhCVTQ3WXJsUVpwa3ZqdFVUcEVER05ydmhnSDNLZjUzeWNzME11azRnRVJnNUJiUGwxa0ZyNFFLeXVqbFNKcWpaU2tzRVRUM28tMDRINnF4S0twZ3BBd0ZGQkxoQjVtbldlTG5YbDBoNg?oc=5"
+       }
+      ]
      }
     ]
    },
@@ -4067,6 +4427,16 @@
         "title": "Lane Kiffin Expected To Hire Ole Miss QBs Coach, Ex-Giants Head Coach Joe Judge As Offensive Coordinator",
         "source": "TigerRag.com |",
         "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQT00xTUJUWTNMenl4a1ZScjZhaEg3d3lIbHJNa0tMV2ZJZ2J1WkNKaUpVOWQ5cEd5ajlIN0J1dm4wZWs0N0Q0Y2ZGSWZVLVZSN2h2ZVN1ZVVFYVp0OWZvdVN1Z3pJdXc1cEVtNEVLaHlOTVE3MUlGYzgwLUVFTGxhOXlZNDFCS0J4bDRSOHhhUGdjYVhpbXBSQ2drbGFwckcwYVNBUF9HeG9UZ2p1SWJyd1daTnhaaGJhNnA3ZFBxaDlPVXgzQ1lOcA?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "Tosh Lupoi has been tasked with improving the Rebels' run defense.",
+      "sources": [
+       {
+        "title": "Tosh Lupoi’s First Task at Ole Miss: Fix the Rebels’ Run Defense",
+        "source": "Athlon Sports",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMXBnSzVGeU1EV3ozZ2RoZG5xWmpvWWdMRWxKRDd1TVNDZl8wTXZRRnVIWHFORDJQWG9neE1wZ0ZNWDFOa004WVdtTVlXY250dGFjc1BDalRsLU9veHh3UGREUTJYS0FucWNySGZRSXd6dURyT2swYlFMLVBCaExxcXVQcVVWdi1rWmROSzVtdGprZw?oc=5"
        }
       ]
      }
@@ -4193,7 +4563,18 @@
      }
     ],
     "win_pct": 58,
-    "news": []
+    "news": [
+     {
+      "text": "A Missouri football player recently underwent successful heart transplant surgery.",
+      "sources": [
+       {
+        "title": "Mizzou football player undergoes successful heart transplant surgery, coach says",
+        "source": "ABC7 Los Angeles",
+        "url": "https://news.google.com/rss/articles/CBMi5xJBVV95cUxNSVQyUmZQWmw3V3RfeTN2UmFWcHk3WUJVbkc0c0RLT3dpZU1nYWVfZldIS0VXc3FmVHdwbU0ta0QwaVJUXzZhVEdvSVJ6NzRTR3l5UTcyQmMySmZwbnlLWjg3TEJ6NVNZejR6bS0zSmgtanE1OGxZSHgxc28xMDZtY0tLUHE2cEV2MUFUcWRFY0NCTzBHMXotRWVXV3JEbTJreUt6a3pVSVdxQUVPcXptNGtIa2IyXzd6VGtLOFlZVTZ0OGJyQ1NpSGRYYWZhQXRHcVBFNWVxel9JclJFZlVXNEhJVzBKU2NyY0JSVDM3eU9YNjJIZGdEMjAwT21MbUtmR1Q0cGtGUng0WXczV24xNlJqbWZiZjdOZ1NFTDRWTzRJeERzN0l1ejZrcGV4c0tnQ0pRQ2l4dHNFcEZicnROcTRpZVA1SG1NR2hrenI3OXVqTzJYZG9OUEVyWEF3ZVZFUjd5U0xtaWRNX0kyWXVMZWRPbEl5VndPX0p3b1BFSlRzTlVjOGNUOURaZVRjSWduS0lWd2JrQU1ncW9HUzNyTWxfcjg5LXF4c0dXRWN0Z1IwVHhDTFBRRmViNlRpSFJ4VVJRUWxpSWZqOHB4UHJCNGxRYVNYTHlXcDJVd1BrS3VHM01uVE9sWEZtOG9HbVdWVEEyZU5GQlpTa0pyUWktaUN3ZWwydHU3eG5kR2JmTFlRNVNiU2Q0YXFySzl2Y1ZFM1d2SldfcUlKMjVTYjlXMEtNSlM2SWg3N2NDMGp1QndKZ1l0SDU3bjR6QWdMN196cUFDVjMzSnpuSFpfdEtyMTNkT1VVSGpSMHctb0haZFNEMGZ0R2c3SjlHZWFFRVRmdlpaMG1JX2RQT014U3BSR0xRS0NLenU0RUpGZDlfeFRRaE85d2Qtb1FHNExSM21HWlk4NVNHZkZuS3NVd2pLRkFFcnNNdGtoc0Ffcm94TS1vNEZaMEROMkhYczhaNWw3ZW1hRUdQUmNQaHAtVVhaRTRkUlNwN21mSEV3VmNOajFXU29rcUN1VlE1TGh3djZmTFYyMnA3RHZpTGwwcWlGOW5WaTMxbEdvd2pJMzllek1DTm4wUTF2Tm12Zk9QZFg2VjZzU0NRelRsZ0hKRFZ0bDZ2NzZKN0pJbW1ucmtFZTlkNC1oMFpzVThYd1k3XzFpTlFhZ1FTLXNrWkNpaUNTV2s2ZkU1R05iM25BWnBjVFFqdnlMT1RNWkxkbUthaHlYeHYzSWZMQVlMT1padmdqOFBoR2UzZDZyRGVIRllzZVQzLXFUdVZUN3I0ZUs2d3FreTJLaVpONkNnWlRsd0w2MXZyRWlUVG5HM0JiX1NURzllRE1IblFVUDVxcE1XdXhkZWYtYXZfdm9xN2pPWHVFX3IzYVNRUGJKaHVseXBqS3B5T2lEb0hDVzVhRDh2VU1ZUXpXcXRabE5vQ0hjbXFEZ0hGbDFUTHhWTnRMR0lndVZfSXRUSXpiQVBHZWU1bXhERWozc0FUYUVaSUIwVVBIMTRId3lzX2NKMHV2Z3dqaXFFV1I3VERGUVJQcnJiYTZSS3JocFJ6ZEJnY2Z0R3Y0YkwtNy1TaVNpLWJYbDhIWmlRYWtUT29NWVZ3SE5ZMWFWd2NpSm5JNkhNVk91SWtpbUx2NGJSMWd6bU5NUDJpOWlnelRUTFc3QnVHU1AzMWJIUUpDTmUyNHhFUktaRU9fNGdXM1ZkT3hmYWJISC1ydk9qX3dTajdGR2k1YkRhdlVZZjdzWUZlR2FvNWJIZDVnV010cmU0ajJrMGg3V2IzY3dUeTJqaVlCUnJwdENXRlYtR0J6Y2otbFItOXlZbzczV3lIaVI1amFYamJOdmktZ09HT19zaVJoRDJua19NQURQdnNveTZTMUVVZUpDbXJEWXhQak5RUlhnM2c5dEhnT0tVeWtlWkZUVHdoMHhyMEhIM3RaU1RLSWw4MzJoSWpmdEVFdF9ZdUxtSEhGN3ROc3FEWmhQSXJRT2dmZnFGTDVoelMwRXM0bXVPNEpnSVNvV0JYQ21mdDhJMU4zYUI1bExucG5vV3NJT1NMRUxfS2I2LXdSazZDR0JfN00tTnFKY1otT3BxU000RTRTLXhGTkJjQk92MDdrZEg0M1VleWtXeXpYRWpaRF9iZ21xTUc2M1J3NnNHbHRGRXNlZ0JJdG1zdEZGV21EaGwxMUJzQTFXOEtPVTlKMy15SzV2bDBPVGp3T3lwSWh5Y3JRTGNKQjgyWnJQOHFZQXdnQTYtOGNoRnhkbkNrS0c1aFhOclFtdzNYczkxbzBvUDZnR2p4NHA5aEVNc25wSzlpZTcyUFNkX3JNZ0FUQVZybkNNdjN0WjlCVTZnYnFqZHg0cEd0TFFYWTNzbWhqSHRPNV9SQk5DZFdIc2lVYTlWQnV5aTh3M0hDY3J2VjM5aWZYSktlZEpiWEwwdDlDM29JclpUS0Nfek1lSnNtUDNONFNrSFFTNVFtSDh3Y0RRZlAwQlJBUEppbnVCbW5Da09wdWxGRmN1WmE3a2hNdEJ2dVNFVTZWSkVZbl9VNldpTUltRC03OEtmbjJNMTFCSFQ1cHJycEQxR3hob3hmS21IdjctWnZFOXYyRGR6M0lTbEhNMlR3NVBYbk9LRVRxR1Jvc29PbXFMenZTdlpXb25VNDVqMnBmZW5HblRROTZVdUtoRUdOTEZob3lSMlN0RXV4dWpFUE9DV3dJQ2R3X3lpSm1kWWh0cUtqVWJCc09pMkc4SmFhX2NaekJyaDhLejkxaFBrN1RtbllhaGlaUlVVS2JsVzAtak16b05zRFl1WkxkV0lSLVh0YklITzdlM0hjand2MVVlYnJUSEVwR0VNZ2xBQ2xFVC14SkJkSTBqVnN1Zk1EZm1ubVBTOVBYQ1dEMUp2QW83NlU5RVM0RFhJUGlhX3BYb21OWjhKWmRBV093cnVfaF9yalh3X1JiblpFenExaFdDM2l4RW5La3VNcUZYOVVJRVUxV1lnNkoyd3FGclAxSS1JejdYSzZGYmpiaG93RnYwYVV0R0hsX3dEeElMczViTzNKUkg2TExqOVJnTU1pcThjSWpUTUJOM2pMejlXckdzVjZTS2VxQnFSZ1Z4T1k0UWIwXzRYNmdKeHZVeTlfT1Bhd3hlNUgwenVKTVVaWUFJNmpJYU9XQlpZSUtpcmlXNWVud1pLQ09KVlVQN3k4alJnOUJDRzNV?oc=5"
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -4206,11 +4587,11 @@
    "neutral": true,
    "venue": "Camping World Stadium, Orlando, FL",
    "final": null,
-   "spread": "Oklahoma −3.5",
+   "spread": "Oklahoma −3",
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "Forecast not out yet",
+   "weather": "72°F · Wind 14 mph · Rain or snow 14%",
    "flags": [
     "Oklahoma: ranked #14 (CFP)",
     "Wisconsin: ranked #25 (CFP)"
@@ -4247,7 +4628,7 @@
       "opp_record": "(8–4, SP+ #35)"
      }
     ],
-    "win_pct": 62,
+    "win_pct": 61,
     "news": [
      {
       "text": "The Oklahoma defense is facing depth challenges due to multiple player departures through the transfer portal.",
@@ -4276,6 +4657,26 @@
         "title": "Oklahoma Sooners defensive back to enter transfer portal per report",
         "source": "Yahoo Sports",
         "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQalV5OGxCem5RenpDckE3blBtZlEwbUtnZ2V2RlBYVjVpWGE4V3k3c0ppcC12MVhUb0NGQnNoZGlZM1hyMXRfZ25heUdxZDdOaS1BYjBYSUFjdU4wUkZRWEZkRlBoSm1FVllsUXVoc3M1R2l3ZmRTUjM2M1BjNVdlb2tQMnV5RDkyeU9wMFRLRG5OelV3ZFJwR3RWSVFiM0ZJVEJ5bF9n?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "Jason Witten is implementing the offense during Oklahoma's bowl practices.",
+      "sources": [
+       {
+        "title": "OU football bowl practices letting Jason Witten implement offense",
+        "source": "The Oklahoman",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNclI1c25IblFRa3dnZ1dPQUJmOFNmekdKakxBTFl0dVJDanZPX3huQ1R0bGZrVzJsMWNCTTZFSTZtX3N2SWdsMm93MThudFpXNUxlcE83cHhONDJsVk50cE9TMkpWVUNYcnVJNVFINUFXZFAzempzd2ZpaXRMR3AzN21QYUdYNnZVa3FoVTRNbWg1MGRMVElNamdQaEFkMHI0aHpyTWw3OG5uNm9vSXVpZzBjcVF5Z3RKVXNieHRYajhicHdOTzFaeXRfUE05ZjhqdU9KTTViSjBCUmhGOEtURzNWcFpBME1J?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "Brent Venables noted that player availability influenced the team's late-season improvement in the rushing game.",
+      "sources": [
+       {
+        "title": "Brent Venables Says 'Availability' Had Some Influence Over Late Rushing Improvement",
+        "source": "Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMkxWTnc3YUdQdXRsTTROd3lLTG8wcGR3aXF1R2YyODRibWJ0OEgwclJ1eWlON2ZWQ0dCM0stczRFYkRfUnRnNzAxOEg2bjJuZnF2aGJDMFNzb3hoTGhzVlBzLTNvWVBOblNDZi1aWDNveWxLQ3R6Qk0wNFJ1TFBDTzgwUmVNdVFFRm5aQ3paS1lTU3Y4N0dSMkxyUzJUZW1WWUdzNzBNcGlMY3dLbHFScjlpcEI3ZzNCZ3hBd2hZWFRPbjJzaDN6aEtaOXoyR01HM3o4c1NB?oc=5"
        }
       ]
      }
@@ -4313,7 +4714,7 @@
       "opp_record": "(3–9, SP+ #112)"
      }
     ],
-    "win_pct": 38,
+    "win_pct": 39,
     "news": [
      {
       "text": "Wisconsin will be without a top defensive player for the upcoming Citrus Bowl.",
@@ -4357,6 +4758,16 @@
         "title": "Wisconsin DL Dillan Johnson to Enter Transfer Portal",
         "source": "On3",
         "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPY3ZjNnpERlpCa0R4aHRTbWNuTjFySWE3bC1TTWtia0FkVG1HMXR2a25qbWNxaWQwUGZoTmsxNEpYT3gxR2tBSFBVU1dWWktZMldMcGZqTS1Va3g0MC1HbENVWThnWl90WVFXdWVyXzRBTE10eW5wRUhCbFhRbklyc245N05wbFNRenppY2JjbENNOXJIYTJWT3BlellFdU4zX1NpT0NLc0plV0w2cUswRg?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "A second Wisconsin quarterback has entered the transfer portal.",
+      "sources": [
+       {
+        "title": "The 2nd Badgers quarterback is entering the transfer portal",
+        "source": "Bucky's 5th Quarter",
+        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQVndBbHcyVzVHQW9CTEFyOE1lVTBrU20xN0NIaHRfTjlOdjFKWnJkd2pRODJ6Wk9kSlJJaTVySlhfZ0JzWi1yaGJWZVlhLXZoM2xYeER3bUNqZUlLRVlXWkJLVVNxeE1zZWFHYzZsR0d5RVNwMzVzaUEyX3VzMlFLSTlRUnNGZDF5em5FcTlEZFdRSEFCSkIybHBCZmM2YUdSRkF2cHUwaERyeC1TeDRsejhrMWVZYlVwU1RZUEVycHZXUnRZMHZ2bTFxRS11QkpBajZfQVp5RXdYLTdaemhHTXNHTFJKOEdXdl9PMkF3a0lET0I0d1E?oc=5"
        }
       ]
      }
@@ -4411,7 +4822,7 @@
       "opp_record": "(7–5, SP+ #77)"
      }
     ],
-    "win_pct": 71,
+    "win_pct": 72,
     "news": [
      {
       "text": "The upcoming First Responders Bowl is considered critical for the future of quarterback Air Noland at Memphis.",
@@ -4457,7 +4868,7 @@
       "opp_record": "(4–8, SP+ #123)"
      }
     ],
-    "win_pct": 29,
+    "win_pct": 28,
     "news": [
      {
       "text": "Louisiana Tech is currently searching for a new head coach.",
@@ -4466,6 +4877,26 @@
         "title": "BleedTechBlue Hot Board 2.0: Updated Candidates for Louisiana Tech's Next Head Coach",
         "source": "On3",
         "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNS3BKdDNUNDNZSXZBaW9GSy1jNkx5ODR0SFg1RjRGeHNiUzhnS0lMaUU1eXRSVTdpYl90TEktVVZIVUUxenNPRHpPbWpGYmxGWmFyckdMbmhsdWJoWVVwR1RVT0ZaM1pvQURYdlUzTzZNdFdUMUFER0VfbjRWbVZraG1mZXZmaGdxOVdzWnhkUEJzN0xDUHRrcFpENWZGeFJiZHdpQUw0MEdXd01KV3huWU55RmNhNE8ySTMwWXhpcGdqdDUxM3lQcnB3?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "Defensive coordinator Luke Olson has been elevated to the position of head coach.",
+      "sources": [
+       {
+        "title": "Louisiana Tech elevating defensive coordinator Luke Olson to head coach: Source - The Athletic",
+        "source": "The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTnVwRV9tcWt4YWRMdmQtSXI0bDctbm92c05QTlBSU1ZmdnBkbDhidEMwMm5PR1pTd0w3VkJENEl1bThOdFpqNGpUS0dOYWRFd09PQXI3WmlwZGJQOXM5TXc3X0NtLVFHWW5tRzQxdEJJeU96eW5CRTFRc3NSNVpWY3l4X0RLeGt6eXhDZ19rdGxmQ3AteGlR?oc=5"
+       },
+       {
+        "title": "Luke Olson to become LA Tech head coach",
+        "source": "Newsbug.info",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOFh0MFpaY2JpMy02NGhCUWxCSVpXclJCYnJLTGNJeDNvUWp3MlFQRGxEWXhDdmE0RExqRTVUYml2QXZsRzZGV1J5WUhhQnFtNDVjanB3QkdVcXVBaVVKMU1ka29EN0wtMmNoM0RCdDlEWDJtWTY1Uk9aamhZYXcwLWdmVGVjazNiM19nSDhzeGYyQi1rbnR6RFdpYmk4bGVnYTZKWWpXTThscjhESkZacWowbmFSNkNCbGJzcDFPVTJKdTBrNVRPV0xR?oc=5"
+       },
+       {
+        "title": "Luke Olson to become LA Tech head coach",
+        "source": "Mesabi Tribune",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcGF1MmFJTzI1TU1YZkhHRE9SY2FUbkh3SUFXZWVIcjFUZ1MzcXkyV0pSUGpsWjM5cnl3UVRWcWQ4QU5sclh1cnFRRWhnLWtaNWV0QXBPR0lRdlFmdm5ZQ3lSX1FXVF9IaU53ZFEzMjMtQ0dISXFnX0xsSGZqYlh6aUVEeU1fMkJYT0dWeGp5WlA2dTRXS0JJdmFwSjk4SlJWb19XVlBqOHllZWFmeXJDM2VJOC1aZnBkUjZvMmI4NUJHS01rOFdLVndvbTJGN1Vqa3p3czlDYWQ?oc=5"
        }
       ]
      }
@@ -4556,7 +4987,18 @@
      }
     ],
     "win_pct": 77,
-    "news": []
+    "news": [
+     {
+      "text": "North Dakota State has received an update regarding the future plans of quarterback Nathan Hayes.",
+      "sources": [
+       {
+        "title": "NDSU Receives Update on QB Nathan Hayes’ Future Plans",
+        "source": "Heavy.com",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPanZFZUxfTGN0a0QyZXB2TjVJbXFSTzRYbm96R3JYT2cxbkN4N1VmZ1l3anh0blgzTWdyLUxvYTY5dXlKNmdZaVdLUjNyaEhrYkVkeEVUclRDdDB0WG5OZzBPNDdaeHQ3WDc4SVBRZHNkY2tycXBNUEVPTlhwNEJwcVBXOU51Y2tnV2xTTnpVZERlYXhYRVc5OWtSeWN5NHl2cVhTUGhKOA?oc=5"
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -4569,7 +5011,7 @@
    "neutral": true,
    "venue": "Simmons Bank Liberty Stadium, Memphis, TN",
    "final": null,
-   "spread": "LSU −6.5",
+   "spread": "LSU −7",
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
@@ -4607,7 +5049,7 @@
       "opp_record": "(6–6, SP+ #40)"
      }
     ],
-    "win_pct": 32,
+    "win_pct": 30,
     "news": [
      {
       "text": "Iowa State has hired Ryan Olson to serve as the team's new offensive line coach.",
@@ -4631,6 +5073,36 @@
         "title": "Jimmy Rogers Hires Familiar Face To Replace Jake Thornton on Iowa State Staff",
         "source": "Sports Illustrated",
         "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWW1DaEJCb3NjSm5fU2tEanVMbGstTWNTU0xtNkktX1h3NXhyc2lTZF9EMlJhQ0JqZ090X0hjQkhhdC1ieXFnY1lFNDRKdFlfVU5yclowUFR3RUhvR2VYWm5zX2ZOREE1ci0zd0JWcmFyekR3RXNRM0thb3RheTBhYWpzSkRHNFdDdFg5VjBWNmYwWGNzUHA5d1FucldyU09telVrVlM5ZklRV3VjVEMxMzdIUUFiZ251NGZFa3JfRTRNUQ?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "Three Iowa State offensive linemen have announced their plans to return to the team.",
+      "sources": [
+       {
+        "title": "3 Iowa State Offensive Linemen Planning To Return to Team",
+        "source": "Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOb0JUelN6TGRsZFYxZzVBZXRzQXJUVkNFb1dab1RYQlVhN0xZMkdmWXU4WkVMWms2bnljLVpNZTJ3OXpNOFRIc0ZzN2hORk9pZGdwOTN0cXQ3cHdyZU1FaGk0ek9LTjBacHB4ZzVMc2w0WVpFX2JITURlRFFLdkw5NTZnT3V1czZYUjBLNHdxTFlsSW02WTNKNUJ1emZvUGdyNDR0RUM2aw?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "Quarterback Connor Moberly is returning to the Iowa State football program.",
+      "sources": [
+       {
+        "title": "Connor Moberly’s Return Is an Underrated Win for Iowa State Football",
+        "source": "roundtable.io",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQY2xGUmJKQ2g1WmFRLXBBZEtwZUhfMFJmSmU5Ukx0Y1B2Q0ZRcGZWaGFTN0NIQ0xsQXoyMFBGZVF0bkc3MktCMDhaSmFIOEdBZENTX3ZCSGt2azNfNlBERy0yenl3alBsNVg3NGNaQUwydExROTY1dUMzOFFld09YTUV1OWNPRkxzbVFiWUFSQmpVWnQ3azRRcjMzWkQwUjU1S0duaHVYUWlSNjJHVXZLakliXy1uU0RqeDFLX3ZRMA?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "Jaylen Raynor is returning to the team for the upcoming season.",
+      "sources": [
+       {
+        "title": "Jaylen Raynor Return Will Give Iowa State Edge on Offense",
+        "source": "Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQ0Z0YXNDTE55Qi05ZVJiZTkwYi1mWWl5Yk5hdS14b2djcUM1ajhSelpTbW5JQlg5UmxrS0IwNUlsdjIwamkyYmlsal9fWHdaVjRxN1hzdldxR0dvSzZBMGpzeEJhWUpMSEZ5MXNXSjdrLW9NYnFadjdKTDdVWWJUSmt2bG1BR2NHbGh4WlM5anBTOHk0OEV0SEwzaUlNVFRvUm5BaDZ5WQ?oc=5"
        }
       ]
      }
@@ -4668,7 +5140,7 @@
       "opp_record": "(9–3, SP+ #6)"
      }
     ],
-    "win_pct": 68,
+    "win_pct": 70,
     "news": [
      {
       "text": "LSU quarterback Sam Leavitt is expected to play in the Liberty Bowl despite rumors regarding an offseason departure.",
@@ -4677,6 +5149,41 @@
         "title": "LSU QB Sam Leavitt expected to play in Liberty Bowl amid buzz about offseason split",
         "source": "Yahoo Sports",
         "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNb0NoX3BDdExHVmFkUHczanhveS1mdDJ6T0k2Nl9McGhJeGNCRU92OU56QXZhZ2xrVkR3Tkl4d3NWWlpwVjVDMkFUM3JXYVRfYUNwSmM3MnZVTnd0dW1YY1ZMSi1IQk1RcHBoSVB6Y3hfTmNFOTdncklQc2o2ODh4T0tkTkszMG4xaTQ5VzZ3TFpBbjhuRFNIbQ?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "Defensive coordinator Blake Baker has departed the LSU football program.",
+      "sources": [
+       {
+        "title": "Blake Baker Says Thank You and Goodbye to LSU",
+        "source": "And The Valley Shook",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd2hibzluTVl3VTVBcU5vQ1Z3UzJ4eUVuRkhwTTVUQnVlSUVUY1NtdTRzQTNYa1NHMzhsalBESm1BTkxkam1zczVlcmZFUkx1eTVKNFdWQm5qMFBydzZrWlpabWRhaU9zTlBuTjBvdTFla3N6SU94TWtyaDRNNURrSE1SZ3NKOWtGZU1pWENyMVBobXEzV1U1dWg4YmpvQjlMMjRYanB3YnA?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "LSU has appointed Joe Judge and Joe Cox as co-offensive coordinators for the team.",
+      "sources": [
+       {
+        "title": "LSU Tigers Using Co-Offensive Coordinators for 2027 With Recent Hire and a Promotion",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYmRmM25uNUpUejN2d2JSSnpQanRDZ01tc1FwN1dEUGNUOTdTcnJ6VWttVVJlZlY5OXFBWm1UYWdYc1V5emMxdzNlWlJ0Wjg4YWpVU1kzSFFBakZyX2w1MXZTd01BSzZDQlVfRWhfSHFmYzJtUjJEYy1wTFJKajctMUhHd05SMGpfX2V4SHk3Ym1vQkpKdnM2a2lDaw?oc=5"
+       },
+       {
+        "title": "Lane Kiffin Names Joe Judge and Joe Cox as Co-Offensive Coordinators for LSU",
+        "source": "Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcldKRXJsaTZCbmF4YV9uMzRvb2J2TmVpc29RRzFZa2ZfWXlxOERnLUkzYmJIVEFCS2JncDdUWDhkSzI0a2FzQjNTYTJJMFBIWG9tbzczNlBxam1MSVBEYldaOFJsRk9HMEdEQWxiZU1MUlhsRzNUUVotUXBiRUpnTkVYZ2ZnT0N3cGlzWE1QcGFsUzZiWUN1TVpnSXoycDlCRkxzbDg1bUhSY3gtTGRyNzhhZEhQbGs?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "The quarterback situation for LSU has become more complex following a new development involving Demond Williams.",
+      "sources": [
+       {
+        "title": "LSU QB Decision With Sam Leavitt Just Took Demond Williams Twist",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWWhkdFd3dWtBS0JjUlVsbFN3UHM1aFRRRGhwU19zTW5kajAyM0tIWTdzeVFsM1plR0N1eFdEQnUwdUlkNEw5LVBVZzhmWk1pTzA0dUJ2V0pieWtERlQ5ZEJkTmpMOTRHbjBxakNjeFNiLVV6bEpRMENFTHc5MWZGRi16TEtiY1BEZmpxdk5LNkJ4MzFhckZ2UQ?oc=5"
        }
       ]
      }
