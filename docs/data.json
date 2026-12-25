@@ -3,9 +3,9 @@
  "week": 1,
  "season_type": "postseason",
  "title": "Bowl season",
- "generated_at": "2026-12-24T19:28:22.780156+00:00",
- "generated_label": "Thu, Dec 24 at 1:28 PM CT",
- "news_status": "52 of 52 teams checked",
+ "generated_at": "2026-12-25T19:16:06.364719+00:00",
+ "generated_label": "Fri, Dec 25 at 1:16 PM CT",
+ "news_status": "48 of 48 teams checked (1 had no new headlines since the last run)",
  "sp_teams": 138,
  "games": [
   {
@@ -88,7 +88,7 @@
      {
       "result": "W 60–10",
       "opponent": "at Tulane",
-      "opp_record": "(6–6, SP+ #105)"
+      "opp_record": "(6–7, SP+ #105)"
      }
     ],
     "win_pct": 62,
@@ -170,7 +170,7 @@
      {
       "result": "L 24–28",
       "opponent": "at Tulane",
-      "opp_record": "(6–6, SP+ #105)"
+      "opp_record": "(6–7, SP+ #105)"
      },
      {
       "result": "L 16–35",
@@ -299,7 +299,7 @@
      {
       "result": "W 17–10",
       "opponent": "at Wyoming",
-      "opp_record": "(7–5, SP+ #87)"
+      "opp_record": "(8–5, SP+ #87)"
      },
      {
       "result": "W 29–21",
@@ -667,6 +667,16 @@
         "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQmh1V1IwU0p1d0xxeHdvU1ZxTVNCX0NUekF2QUxESHdyM2tpMVB1cGVKQnVxZzNqN1hDVzh4V0thNVluTnAzZ1BWT0dBMFBuSERoQ2kzUTNXeG9ESnk0M3lJaGZTV1Z2bDhxdkZDZU4wMmhiSGZWbk9SOUl3NHBzT2RNWnM4NDZjRTcyMWZCSUFIa2RxaktxcDByY2xZRnNHMDFweUlvRzhvNkl0R3Q3QUNrMjA3OUg4UzltMW5sS1ZKcTJTaUxYN2ZBeEp1ME5aZmZ1TG40X25WRTJWY1UxMEtJa0lQZmhl?oc=5"
        }
       ]
+     },
+     {
+      "text": "An injury update has been revealed for Bodie Schoonover ahead of the Peach Bowl.",
+      "sources": [
+       {
+        "title": "BYU Injury Update: Bodie Schoonover’s Status Revealed Ahead of Peach Bowl Showdown",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ3VPazlGdVRHRFQ1eHlYUEJaU1VYMHpLek1vVHRscGlNVzU2anpSYlZ6ei1oWFY3X2JvZWpodW83WjhLRHdXNWs5bWczVjZISWU0Q0MyYjFPNTgwdEtrVEdPZGxOZHMzV0pub1dzSGtqSVh6M3NSOVNkVjJtR1AyM3piZ21vMFJScEFWQWtyUWpMVFo4bE53RjU3cXNjRDB1clE?oc=5"
+       }
+      ]
      }
     ]
    }
@@ -841,7 +851,7 @@
      {
       "result": "W 28–17",
       "opponent": "vs San Diego State",
-      "opp_record": "(6–7, SP+ #92)"
+      "opp_record": "(6–8, SP+ #92)"
      },
      {
       "result": "W 49–28",
@@ -851,7 +861,7 @@
      {
       "result": "L 20–22",
       "opponent": "vs San Diego State",
-      "opp_record": "(6–7, SP+ #92)"
+      "opp_record": "(6–8, SP+ #92)"
      },
      {
       "result": "W 46–41",
@@ -2146,12 +2156,12 @@
      {
       "result": "W 24–17",
       "opponent": "at Wyoming",
-      "opp_record": "(7–5, SP+ #87)"
+      "opp_record": "(8–5, SP+ #87)"
      },
      {
       "result": "L 17–21",
       "opponent": "vs UNLV",
-      "opp_record": "(8–4, SP+ #70)"
+      "opp_record": "(9–4, SP+ #70)"
      }
     ],
     "win_pct": 47,
@@ -2178,17 +2188,17 @@
    "kickoff": "Thu, Dec 24 · 1:30 PM CT",
    "neutral": true,
    "venue": "University Stadium (NM), Albuquerque, NM",
-   "final": null,
+   "final": "Final: Wyoming 34, Tulane 26",
    "spread": "Wyoming −1.5",
    "line_source": "DraftKings",
    "tossup": true,
    "prob_source": "betting odds",
-   "weather": "33°F · Wind 5 mph · Rain or snow 0%",
+   "weather": "Game finished",
    "flags": [],
    "away": {
     "name": "Wyoming",
     "rank": "",
-    "record": "7–5",
+    "record": "8–5",
     "ats": "ATS 7–5",
     "sp": {
      "overall": 87,
@@ -2214,7 +2224,7 @@
      {
       "result": "W 41–35",
       "opponent": "at UNLV",
-      "opp_record": "(8–4, SP+ #70)"
+      "opp_record": "(9–4, SP+ #70)"
      }
     ],
     "win_pct": 53,
@@ -2239,7 +2249,7 @@
    "home": {
     "name": "Tulane",
     "rank": "",
-    "record": "6–6",
+    "record": "6–7",
     "ats": "ATS 5–7",
     "sp": {
      "overall": 105,
@@ -2281,17 +2291,17 @@
    "kickoff": "Thu, Dec 24 · 6:00 PM CT",
    "neutral": true,
    "venue": "Clarence T.C. Ching Athletics Complex, Honolulu, HI",
-   "final": null,
-   "spread": "UNLV −5.5",
+   "final": "Final: San Diego State 25, UNLV 47",
+   "spread": "UNLV −7",
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "78°F · Wind 11 mph · Rain or snow 0%",
+   "weather": "Game finished",
    "flags": [],
    "away": {
     "name": "San Diego State",
     "rank": "",
-    "record": "6–7",
+    "record": "6–8",
     "ats": "ATS 6–7",
     "sp": {
      "overall": 92,
@@ -2320,7 +2330,7 @@
       "opp_record": "(5–7, SP+ #97)"
      }
     ],
-    "win_pct": 34,
+    "win_pct": 29,
     "news": [
      {
       "text": "Jaylon Hawkins has announced plans to enter the transfer portal.",
@@ -2342,7 +2352,7 @@
    "home": {
     "name": "UNLV",
     "rank": "",
-    "record": "8–4",
+    "record": "9–4",
     "ats": "ATS 6–6",
     "sp": {
      "overall": 70,
@@ -2368,10 +2378,10 @@
      {
       "result": "L 35–41",
       "opponent": "vs Wyoming",
-      "opp_record": "(7–5, SP+ #87)"
+      "opp_record": "(8–5, SP+ #87)"
      }
     ],
-    "win_pct": 66,
+    "win_pct": 71,
     "news": [
      {
       "text": "Two UNLV football players have entered the transfer portal.",
@@ -2400,7 +2410,7 @@
    "line_source": "DraftKings",
    "tossup": true,
    "prob_source": "betting odds",
-   "weather": "43°F · Wind 12 mph · Rain or snow 0%",
+   "weather": "41°F · Wind 11 mph · Rain or snow 2%",
    "flags": [],
    "away": {
     "name": "Virginia",
@@ -2501,6 +2511,16 @@
         "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRmFWTzlWYzVSeTYzN1R5d1BMV0czS1JQMk5Rbk9pajRZc0hveVlRS0VHVTJhWVVtNkdVamdBT05CUXlkOXJydVZweWQ1ekJubjU4TzJFVFV5SHFrektmbUZxSzRDM1dQeWpjSFU4NmFFU05iUWpwa0w2NVVfb0UxV1ZCcG8tRTZwNmNFbE1BY1NCTURoN2tPbTJNX2FfaEVXb2ZXWkpqaHV3MGM?oc=5"
        }
       ]
+     },
+     {
+      "text": "Head coach Braun ruled Chiles and Fitzgerald out for the bowl game.",
+      "sources": [
+       {
+        "title": "Notebook: Braun rules Chiles and Fitzgerald out for bowl game, talks influx of donor dollars",
+        "source": "On3",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQc3BKcV9kRlVvS3VSU29wbWJrUWd5R2pXZ2VWcXR1UTV0VWNTZ3lZb3ptb09uOV9rQ05hSG1keFE5NGtkWi1YSzVrUThSSG9RSUNvUTNtRVloc2E0ZlNhazN2N3B0aXBoZHBFbGhud0lFc1NPYWxYaDZ1NWlNZ0dQMzEtMnVReDRwY1RERnNvVER6ZFhuNjhEU3VkUUZHWHRFVmFWbUFBYnB4cTlURmNOdDRlWHNlQXNKTWZ4RExpaFNIQ2xUQ1lsalF1RWE3SDZnV1Zz?oc=5"
+       }
+      ]
      }
     ]
    }
@@ -2519,7 +2539,7 @@
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "45°F · Wind 10 mph · Rain or snow 0%",
+   "weather": "41°F · Wind 10 mph · Rain or snow 2%",
    "flags": [],
    "away": {
     "name": "James Madison",
@@ -2562,6 +2582,16 @@
         "title": "James Madison QB Camden Coleman Faces Transfer Decision After Fenway Bowl vs. Pitt",
         "source": "Heavy.com",
         "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcXV4LTNUblRnOTNmTTAxMnpQOTBUamFXc2paOUtCZVNGYkZqMmVld1lVa1FOZ1QzQjFKYzlfNWMzREVoUFRxOHk3ZWpMbmFkUVh2emtnalk1enpYTXFrN2RRTC1QME1GQll2OWVXN2ZBWllVaTJfRTE2UXoyNlJaLUVVSzhoRlBPa3o4M0dJVlZwMW1iR25Yd2tGTmJlNEwtclhsOVljV1NaQ29XYWc?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "JMU football has retained key players as they focus on the upcoming bowl game.",
+      "sources": [
+       {
+        "title": "JMU football retains key players, focuses on bowl game",
+        "source": "breezejmu.org",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaHhxOFZqUFVhd21xVy1xTXZqS0taazN0MlltTGZnUUtlZ0c3RlFGRXFIaXJ2elYyRUNmXzBXQkdGTTVJNDZtUUFSOGFzVjZ6YXE4N0Rja2R4dlNFMU1TanNacXJZU3JseHFYUXBFYm42Qml2X2hSVi1hSjdiZ2pqcW9fQ0pCYkZLT19HMEd0cmFXLWFZbG9uaXdSVHlXUnZTcXVXRmlFQnpyb2tlS2xNbVdYY2VmbjdSbnQyTVMyVHFVdTh2RnozYUlKOHhXWG5iYXc?oc=5"
        }
       ]
      }
@@ -2624,11 +2654,11 @@
    "neutral": true,
    "venue": "Bank of America Stadium, Charlotte, NC",
    "final": null,
-   "spread": "North Carolina −6.5",
+   "spread": "North Carolina −7",
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "49°F · Wind 8 mph · Rain or snow 0%",
+   "weather": "47°F · Wind 4 mph · Rain or snow 0%",
    "flags": [],
    "away": {
     "name": "Illinois",
@@ -2662,7 +2692,7 @@
       "opp_record": "(7–5, SP+ #28)"
      }
     ],
-    "win_pct": 31,
+    "win_pct": 30,
     "news": [
      {
       "text": "Head coach Bret Bielema plans to name the team's next defensive coordinator soon.",
@@ -2681,6 +2711,16 @@
         "title": "Illinois football transfer portal tracker: Where things stand on Dec. 23",
         "source": "Peoria Journal Star",
         "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZU9paEN4OWxDQnlzQzdPWkc1RlpYb2xldFlHNlRtYlNVVXl2Zzg5dkkyTUw4bGthTXR4bmIzSmhYUElKUkdNejZOWnhsQnFTZHJQRDA5YVlNOVltVmhNSDRwY0s4V21KdjhqZFgxMVdqaDg1QVppWjVhcWVHLTJRNEllOFptOV96Mm9zM3FOV194WWdJeEluSDlRWGNOTTBpcGZQVS11d2dJWWlNZkhObUpyZWNHdzJYOF9ESEhDZ3c1dXRUN096T05hRmZ5SXYzcGp1c1VB?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "An Illinois running back announced his return for the 2027 season after suffering a season-ending injury.",
+      "sources": [
+       {
+        "title": "Illinois Running Back Announces 2027 Return After Season-Ending Injury",
+        "source": "roundtable.io",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaEFWU0o0eTlWMjJSbDlFcko3NkVKRU5MaU51MHc4am5JTk1abmM2MkNIdFQ1LUVqNjZjeFBBZDRpRjFBb1FubVVPQmFYcmtFeUNmcjlJdlIwYWhuUTNhNEhSVjd1U1AxRTliR0xFMTVrTEs1Y1JDZGVfSzRYakJPU3JkbHluU2dHX0p4R2U2MFlUSGE1RWdsVXlxOVhCb1ZObWN1b0lKR0lFSmhNRUZUV2VLb2pqQ3NsVHRTTXdjaw?oc=5"
        }
       ]
      }
@@ -2718,7 +2758,7 @@
       "opp_record": "(8–5, SP+ #73)"
      }
     ],
-    "win_pct": 69,
+    "win_pct": 70,
     "news": [
      {
       "text": "Jaylen McGill has departed the North Carolina football program.",
@@ -2777,7 +2817,7 @@
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "56°F · Wind 4 mph · Rain or snow 3%",
+   "weather": "52°F · Wind 4 mph · Rain or snow 1%",
    "flags": [],
    "away": {
     "name": "Marshall",
@@ -2885,7 +2925,7 @@
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "64°F · Wind 2 mph · Rain or snow 0%",
+   "weather": "67°F · Wind 3 mph · Rain or snow 0%",
    "flags": [],
    "away": {
     "name": "Minnesota",
@@ -2919,7 +2959,7 @@
       "opp_record": "(10–3, SP+ #21)"
      }
     ],
-    "win_pct": 41,
+    "win_pct": 40,
     "news": [
      {
       "text": "Minnesota is tracking player arrivals and departures through the transfer portal.",
@@ -2985,7 +3025,7 @@
       "opp_record": "(4–8, SP+ #57)"
      }
     ],
-    "win_pct": 59,
+    "win_pct": 60,
     "news": [
      {
       "text": "Felony charges against a starting UCF defensive end have been dropped.",
@@ -3034,7 +3074,7 @@
    "line_source": "DraftKings",
    "tossup": true,
    "prob_source": "betting odds",
-   "weather": "45°F · Wind 13 mph · Rain or snow 7%",
+   "weather": "39°F · Wind 28 mph · Rain or snow 14%",
    "flags": [],
    "away": {
     "name": "Army",
@@ -3157,7 +3197,7 @@
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "71°F · Wind 0 mph · Rain or snow 0%",
+   "weather": "70°F · Wind 7 mph · Rain or snow 0%",
    "flags": [
     "Arizona: ranked #16 (CFP)"
    ],
@@ -3319,11 +3359,11 @@
    "neutral": true,
    "venue": "Protective Stadium, Birmingham, AL",
    "final": null,
-   "spread": "South Carolina −14.5",
+   "spread": "South Carolina −15.5",
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "43°F · Wind 4 mph · Rain or snow 1%",
+   "weather": "49°F · Wind 10 mph · Rain or snow 0%",
    "flags": [],
    "away": {
     "name": "East Carolina",
@@ -3469,6 +3509,16 @@
         "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbU5qSHF1LWZtWmFrNUxqbG5LMVFZMlVac0QwdmhseXlqcnRuc0NhbXBoM3h3Mm91UFZGWG1kNG9LajFMSVlQY1otQUlBb2xTN0R1cm1yNXgyQmZsR09uRllTeWJzSHIxR2JuYnhFSHJNa0RpUkJUUW5VcGI4c2NwdDhmRTRVOEJtbVlkMTlYa0pCaXduS084aW0xZGw1X0FDUlZHaHJNbEZWTzg0VlkwVVNkeUM0a2NuSkNSY000VUx1YUNjem4xb2dGcUQway03cVF3?oc=5"
        }
       ]
+     },
+     {
+      "text": "A South Carolina linebacker is planning to enter the transfer portal.",
+      "sources": [
+       {
+        "title": "South Carolina linebacker to enter transfer portal",
+        "source": "On3",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeGdNQ2puVkhrdk9RelZXSm53Y2dETHF1VVZBUGtYRlpNX3lMckl5c0lpZmdFMDRxT1cxRVE1NTBHUGluQm92ZmYxaEduQk9FNGNwOTlHTmtiQ200alY4dGdxNmFmb281MllrakJHWjhEMWNna2l4a2JackRhRldLMklQdm1pMW9sc0Nmd2EyMjc1SE1lek94YW9JYWo5cFJ2Vk1pWlBZTTczNEVW?oc=5"
+       }
+      ]
      }
     ]
    }
@@ -3487,7 +3537,7 @@
    "line_source": "DraftKings",
    "tossup": true,
    "prob_source": "betting odds",
-   "weather": "69°F · Wind 8 mph · Rain or snow 0%",
+   "weather": "61°F · Wind 12 mph · Rain or snow 1%",
    "flags": [],
    "away": {
     "name": "Oklahoma State",
@@ -3858,7 +3908,7 @@
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "58°F · Wind 4 mph · Rain or snow 0%",
+   "weather": "52°F · Wind 6 mph · Rain or snow 0%",
    "flags": [
     "Auburn: ranked #23 (CFP)"
    ],
@@ -3923,6 +3973,16 @@
         "title": "Louisville avoided a major Transfer Portal headache by keeping Lincoln Kienholz",
         "source": "Big Red Louie",
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQenRycmtfUmFMLTIySkFobWRndWFXenphMEtGLW1mSHh4cGtxejE5UVN2QWlKTUhfcTVFNzRLN0Y1NjdvOGx4ZVlTWDQ3X3NBXzZ1Y2tXRG9ZOC1HU1k4WEN3d1VuNElUYTZnT0NlUHRWQ05JUmVjZUs1U29ESVpOcGNXTUdXcWtSWmktVE9RRmNWYy0zWVZUYXhxZG03VDc2Q1VPTUVmYw?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "Louisville football is getting two key defensive pieces back for the Gator Bowl.",
+      "sources": [
+       {
+        "title": "Louisville football gets two key defensive pieces back for the Gator Bowl",
+        "source": "Big Red Louie",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOb0pzNVlOck9ka2MwekZHZDk1UEl0b1VGX0luMXBRUnA4SVhaUURYZEtWN1Vtdi1fUWUwZ0x2MlAyM1dHbGtyelVLTzRxVkdlQWZHYklhNUtGWVpVNWVYTjFXTk5jbW1yZzNCcHFMa280V1ZFa2lwRFBaR2hHQUg5c2FjTXVtelFsZ0pfVHV2eWkxUm1GeUx1R3Rmb3ZoNG8?oc=5"
        }
       ]
      }
@@ -3999,7 +4059,7 @@
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "43°F · Wind 7 mph · Rain or snow 1%",
+   "weather": "48°F · Wind 4 mph · Rain or snow 0%",
    "flags": [
     "Kentucky: ranked #24 (CFP)"
    ],
@@ -4306,7 +4366,7 @@
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "57°F · Wind 13 mph · Rain or snow 5%",
+   "weather": "64°F · Wind 5 mph · Rain or snow 1%",
    "flags": [
     "Florida: ranked #19 (CFP)"
    ],
@@ -4497,7 +4557,7 @@
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "53°F · Wind 3 mph · Rain or snow 0%",
+   "weather": "58°F · Wind 4 mph · Rain or snow 0%",
    "flags": [
     "UCLA: ranked #15 (CFP)"
    ],
@@ -4754,6 +4814,16 @@
         "title": "Former Coach of the Year Rises as Name to Watch for USC Offensive Coordinator",
         "source": "Yahoo Sports",
         "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUk41akpFVjdWQV8xblNYbVkxVlZTcERUb2Zvemh0WWt1YmNmS2YyLUMtV3NIZmprNUwtanljYjd5aTdWRFkxRi1LbVpTTUg0a2FXZnZhbm1jT3RRXzZ3SjNhR0xrQnpLY1ZObk9hTmdxQi13aTViQ3V2c1pCem5HWmdYU1dBS1pxbnNFLTZGOVZDaG03Ym1JNHlBWQ?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "Lincoln Riley revealed three USC players who are opting out of the Las Vegas Bowl.",
+      "sources": [
+       {
+        "title": "Lincoln Riley reveals three USC players opting out of Las Vegas Bowl",
+        "source": "Trojans Wire",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZ2J3a2ZiZU5Ca002emdyR3ZacUp4V3l1OTB5M2JxQU01eHNDVnU4X2g2SGNsSzVFRXJwMkFBSkE3RkVEazJxZEVIMEtPajBaWDJ0Y2dJZGxFR1N4VUt0bV9HMFZ1ZVllUGdFZWZYbF9ibjVrQ2gtbEZTdkdrOW5SbFMzckswVThfRE5JV0NUREsyZG9rZ0dBX251WU9tZFJPbzFiRzZTdDR5UGp4b1VBOU9ZbXlfRi1OaXFONVFhbl93elFYdGt6VGpMVGdBUndBZ2x4dnhNU29GWTg0bDdZ?oc=5"
        }
       ]
      }
@@ -5169,6 +5239,16 @@
         "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQmh1V1IwU0p1d0xxeHdvU1ZxTVNCX0NUekF2QUxESHdyM2tpMVB1cGVKQnVxZzNqN1hDVzh4V0thNVluTnAzZ1BWT0dBMFBuSERoQ2kzUTNXeG9ESnk0M3lJaGZTV1Z2bDhxdkZDZU4wMmhiSGZWbk9SOUl3NHBzT2RNWnM4NDZjRTcyMWZCSUFIa2RxaktxcDByY2xZRnNHMDFweUlvRzhvNkl0R3Q3QUNrMjA3OUg4UzltMW5sS1ZKcTJTaUxYN2ZBeEp1ME5aZmZ1TG40X25WRTJWY1UxMEtJa0lQZmhl?oc=5"
        }
       ]
+     },
+     {
+      "text": "An injury update has been revealed for Bodie Schoonover ahead of the Peach Bowl.",
+      "sources": [
+       {
+        "title": "BYU Injury Update: Bodie Schoonover’s Status Revealed Ahead of Peach Bowl Showdown",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ3VPazlGdVRHRFQ1eHlYUEJaU1VYMHpLek1vVHRscGlNVzU2anpSYlZ6ei1oWFY3X2JvZWpodW83WjhLRHdXNWs5bWczVjZISWU0Q0MyYjFPNTgwdEtrVEdPZGxOZHMzV0pub1dzSGtqSVh6M3NSOVNkVjJtR1AyM3piZ21vMFJScEFWQWtyUWpMVFo4bE53RjU3cXNjRDB1clE?oc=5"
+       }
+      ]
      }
     ]
    },
@@ -5243,7 +5323,7 @@
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "50°F · Wind 12 mph · Rain 54%",
+   "weather": "55°F · Wind 2 mph · Rain 71%",
    "flags": [
     "Texas: ranked #5 (CFP)",
     "Wake Forest: ranked #4 (CFP)"
@@ -5367,6 +5447,16 @@
         "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORmVkTWZRekRVVGFpVjd5WXU3REJXWk0wVHBsQkphMDJpbl9FYzFacl9RSGo0cUhXMnZoUERhUk5UVHdXU1RsUGYyS2hhT3pnSFBBeEN2dFJQM1d2UGlrN1ZfUGJpM0hScWRuWHY2U0hqSXVncEZlX0ROZHMyWFVGakg2WjJtZlFaMUlpcE9aREFPWHNXQ2VIWXo4d3Byd9IBngFBVV95cUxQTzM5blpFVmJmUnJNXzh4M0FONkdSZlBqRTJsQWFBQXlNVWw5UWVfYWwxYVF5X0NocjI4UjAyUzNJMFBHVW4yRUJ1N1dCVjFWaVM3RFBJVlQxaWV1cjRjMm9kbnlJWm0xMkNGNXNEU0FDS283bXZYMGNvY3U0RDRURndGaGQwVmdYanVvak1ERmFoSHJDZ2xQdFBZUS1zUQ?oc=5"
        }
       ]
+     },
+     {
+      "text": "Michigan OC Rob Ezell addressed the Wake Forest head coach job with a cryptic response.",
+      "sources": [
+       {
+        "title": "Michigan OC Rob Ezell Drops Cryptic Response on Wake Forest Head Coach Job",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZnQ4cmkyUjVSX08xOGlWVEtBaVUtdEhZUExDeDVCajhmTkxsSHhjUWliTUxJYTN5cFN5Y2E5WlRFeUxzUE0yeUFyVWM2Y0hkeUM5c3R0SUphRWtWY2FfM0xkal9NMGVjU2owelBvX1ZYRUtWdjNxdzc3dmF1RzBxOUdrNGVWem5yUWlRUU1BaHJfNmNreFEzVA?oc=5"
+       }
+      ]
      }
     ]
    }
@@ -5385,7 +5475,7 @@
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "59°F · Wind 8 mph · Rain or snow 6%",
+   "weather": "66°F · Wind 6 mph · Rain or snow 1%",
    "flags": [
     "Oklahoma: ranked #14 (CFP)",
     "Wisconsin: ranked #25 (CFP)"
@@ -5481,6 +5571,16 @@
         "title": "Oklahoma QB John Mateer Sends Unexpected Message After Peyton Bowen Announces NFL Draft Decision",
         "source": "Yahoo Sports",
         "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQjB1ZkdmMFMzOUpGR2JlWU5TYTJFQUZOd200NFhPY3pwWGUzay04RXlJRUZfdXdhMU9rYlpURkM4ZXFELVlvSjhxZ0JtTV9QRHotWVQ0RG14YlB1QlZzQjA2elhLZ29pMEhDS2lnR2Q5N3N5ZnZ0SXZ6ckk3N3oyVnRST05kaEc3ZFotV1VaTHlFYUZmLXJnQTZZTQ?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "Oklahoma is facing player opt outs for the Citrus Bowl game against Wisconsin.",
+      "sources": [
+       {
+        "title": "Oklahoma Sooners Citrus Bowl Opt Outs: Who Is Playing Against Wisconsin?",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNN0FONS0tVll0MHU0cDloUnhoZ1NZbi1rUFVsNS0zaXEwUERFaFNjNkdFb0U1REdPTFBFRjV5aVNrVXZLNFBzNjNDUHhDTWItMlVSdmNGaW9obUs4dkZaUDRuTE9XMjdoQ0dmczVqTUxHenF2THhtZ1pXUGc3ZVl2WnJSSEFsSGZHSzBoM29XTk5LU3ppcWJkdmlLM19JQW8?oc=5"
        }
       ]
      }
@@ -5627,7 +5727,7 @@
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "62°F · Wind 17 mph · Rain or snow 7%",
+   "weather": "68°F · Wind 10 mph · Rain or snow 15%",
    "flags": [],
    "away": {
     "name": "Memphis",
@@ -5766,7 +5866,7 @@
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "52°F · Wind 18 mph · Rain 27%",
+   "weather": "53°F · Wind 8 mph · Rain 54%",
    "flags": [],
    "away": {
     "name": "Ohio",
@@ -5889,7 +5989,7 @@
    "line_source": "DraftKings",
    "tossup": false,
    "prob_source": "betting odds",
-   "weather": "55°F · Wind 12 mph · Rain or snow 3%",
+   "weather": "54°F · Wind 7 mph · Rain or snow 5%",
    "flags": [],
    "away": {
     "name": "Iowa State",
@@ -6058,6 +6158,31 @@
         "title": "LSU QB Decision With Sam Leavitt Just Took Demond Williams Twist",
         "source": "Yahoo Sports",
         "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWWhkdFd3dWtBS0JjUlVsbFN3UHM1aFRRRGhwU19zTW5kajAyM0tIWTdzeVFsM1plR0N1eFdEQnUwdUlkNEw5LVBVZzhmWk1pTzA0dUJ2V0pieWtERlQ5ZEJkTmpMOTRHbjBxakNjeFNiLVV6bEpRMENFTHc5MWZGRi16TEtiY1BEZmpxdk5LNkJ4MzFhckZ2UQ?oc=5"
+       }
+      ]
+     },
+     {
+      "text": "An LSU offensive lineman and starting safety Jhase Thomas are planning to enter the transfer portal.",
+      "sources": [
+       {
+        "title": "LSU offensive lineman plans to enter transfer portal",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTG5Pb0RLNzZxTFFWZkRrNzdqRVhmMXdLbnFqOTU1RVpRbThVbmREZ2FwVXMtVFc1M1VHbWJ1NU1vX0hQVnFHRjdka0J3U24zMmFJRVN3YUFXTjhWT3F1WlhpQ0xMckVsQXJDazBKUHdhTjhyOW5yLXhSVFY3eU03dmllTGNKbktHTjNEUFQ2SGdNeDVHLTB4MWFsRmVhQlpQ?oc=5"
+       },
+       {
+        "title": "Jhase Thomas to enter the transfer portal",
+        "source": "And The Valley Shook",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWTdVZ3B3ZXdRUloydEo0Z3Z2RTZfY2JGdXF6cmstM2VlM1JmV2c0cEtQVVlvRW1aSWNYcWYtTHI3RWMxT2lzM1FDbms2ZXZ4aGdMWnFGLXJRZlZYWEJfQnBsY3JKMXpLekl0OVNRN0E3S1I0UmdUVlFLTllsSEh3S0dZTGpUS3AzVjAtd1RGZE9aR01BZXRSZUZmWlRWQVpya3hn?oc=5"
+       },
+       {
+        "title": "LSU football loses starting safety to transfer portal",
+        "source": "ClutchPoints",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQVc1RG5BdVZnRDNROFU1QWRyS2xtOHI3Nng5YWMzOVlCSzFGM0VuTHB1TVVyTjNwdmNVcU9nMmI4S1RuOW9OMFdrLUxtVk9GVU5TWDZaVnVDU3lyWHlzQnByVGtKNnphNFRtZWZZdkxrRjFiUF9QSDZqMkJRUnhSalFLS1RuX20ydld1SW53ZVFNTDFaNmpUWk9RNG5keXBiTHpxLVR3?oc=5"
+       },
+       {
+        "title": "LSU loses starting safety Jhase Thomas to transfer portal as defensive exits pile up",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdlQwN1E0NFBDWVhscG44RVd3a3VuN3h6SW40SHctS3FlVWxoTnRlSEFST1lxZ0FjN09NdmRKQkdkaHdta1Rnb3pidjFTdHpPNWZMZ3h5Mlp4UTlyeG4zQzJVQTFNc1JkTmdnVXZSZjkwV1JfbDdtVWZHS0xpZWNjeDZxYUlMVndQQVJzVzVWa1JhbHBWb3VWMGZidkJPdw?oc=5"
        }
       ]
      }
